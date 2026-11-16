@@ -1,0 +1,109 @@
+{
+ "fields": [
+  {
+   "name": "ANO",
+   "type": "integer",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "CODIGO_ESCOLA",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "ESCOLA",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "ENDERECO_BAIRRO",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "ENDERECO_LOGRADOURO",
+   "type": "string",
+   "sampleEmptyShare": 0.0552
+  },
+  {
+   "name": "ENDERECO_NUMERO",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "RPA",
+   "type": "integer",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "ANO_ENSINO",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "MODALIDADE_ENSINO_CODIGO",
+   "type": "integer",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "SERIE_CODIGO",
+   "type": "integer",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "MODALIDADE_ENSINO",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "SERIE",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "TURMA",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "TURNO",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "MATRICULA",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "SEXO",
+   "type": "integer",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "IDADE",
+   "type": "number",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "SITUACAO_CODIGO",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "SITUACAO_NOME",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  }
+ ],
+ "x5ltep": {
+  "status": "observed",
+  "observed_at": "2026-11-16T12:10:34+00:00",
+  "sha256": "8507987ffff04c78a2f20dc4d724ec55948c8099761eee8702a0b52d1ddc630d",
+  "encoding": "utf-8",
+  "delimiter": ";",
+  "sample_rows": 5000,
+  "tables": 1,
+  "distinct_headers": 1
+ }
+}
