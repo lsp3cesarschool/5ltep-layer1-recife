@@ -5,7 +5,7 @@
    "name": "Recife",
    "title": "Recife open data portal (Dados Recife)"
   },
-  "generated_at": "2026-11-16T12:14:36+00:00",
+  "generated_at": "2026-11-16T12:16:07+00:00",
   "census_at": "2026-11-16T11:53:56+00:00",
   "datasets": {
    "total": 223,
@@ -74869,8 +74869,8 @@
   },
   {
    "at": "2026-11-16T11:53:56+00:00",
-   "report_at": "2026-11-16T12:14:36+00:00",
-   "commit": "a83fa46",
+   "report_at": "2026-11-16T12:16:07+00:00",
+   "commit": "7ff97ad",
    "files": 1081,
    "read": 1081,
    "checked": 985,
