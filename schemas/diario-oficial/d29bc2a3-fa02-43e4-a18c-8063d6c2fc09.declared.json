@@ -15,16 +15,6 @@
    "declaredSize": 3
   },
   {
-   "name": "bairro",
-   "type": "string",
-   "description": "Bairro do serviço realizado",
-   "constraints": {
-    "maxLength": 80
-   },
-   "declaredType": "Char",
-   "declaredSize": 80
-  },
-  {
    "name": "data",
    "type": "date",
    "description": "Data",
@@ -93,10 +83,10 @@
   "status": "declared",
   "source": {
    "kind": "dictionary",
-   "dictionary_id": "3dfee877-f92a-4d0b-81f3-9f68fca9b227",
-   "dictionary_name": "Dicionário de Dados do Diário Oficial",
-   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial.json",
-   "sha256": "f295e9611215e1ea1004d2bb31400c7ed81a8aba871863d382336b305c5b82b3",
+   "dictionary_id": "6583b691-63de-463f-be9f-af14a41a0a36",
+   "dictionary_name": "Dicionário de Dados do Diário Oficial até 2016",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+   "sha256": "08e276a1e10b2cf42a740499479786ae95f2959c4eb88e9106a80987e1245d29",
    "reader": "json",
    "part": "metadados.campos",
    "link_method": "name"

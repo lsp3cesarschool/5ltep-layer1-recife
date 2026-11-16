@@ -7,8 +7,8 @@
   },
   {
    "name": "dataEdicao",
-   "type": "datetime",
-   "declaredType": "timestamp"
+   "type": "string",
+   "declaredType": "text"
   },
   {
    "name": "ano",
