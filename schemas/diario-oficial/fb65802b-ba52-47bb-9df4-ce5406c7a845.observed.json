@@ -32,19 +32,18 @@
    "sampleEmptyShare": 0.0
   },
   {
-   "name": "_column_7",
-   "type": "any",
-   "sampleEmptyShare": 1.0,
-   "headerWithoutName": true
+   "name": "edicao",
+   "type": "integer",
+   "sampleEmptyShare": 0.0
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-16T12:10:29+00:00",
-  "sha256": "10402810c2fc0098a41c3ef643a276fa3e86271e8b34f2800920617c18b9b549",
+  "observed_at": "2026-11-23T14:08:52+00:00",
+  "sha256": "79d9b93e95c53d4af755f40aecde7c144d4496d0561d91d85eaaa38d0f0c4bd2",
   "encoding": "utf-8",
   "delimiter": ",",
-  "sample_rows": 128,
+  "sample_rows": 135,
   "tables": 1,
   "distinct_headers": 1
  }

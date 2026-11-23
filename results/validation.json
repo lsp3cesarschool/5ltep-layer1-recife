@@ -39911,7 +39911,7 @@
  },
  "3da9fcb9-86fb-4912-9eb4-478390636deb": {
   "dataset": "censo-escolar-2020",
-  "checked_at": "2026-11-09T15:11:51+00:00",
+  "checked_at": "2026-11-23T14:08:38+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "249566f74975fba5",
   "ckan": {
@@ -39921,9 +39921,9 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.86,
-   "download_s": 13.08,
-   "network_s": 12.07
+   "first_byte_s": 0.74,
+   "download_s": 10.86,
+   "network_s": 9.95
   },
   "first_seen": "2026-10-03T16:01:28+00:00",
   "pass_history": [
@@ -39934,11 +39934,15 @@
    [
     "2026-11-09",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T15:11:51+00:00",
-  "seconds": 22.1,
+  "validated_at": "2026-11-23T14:08:38+00:00",
+  "seconds": 23.1,
   "sha256": "0c26f884ee7ebcb0377bc0152709bd19c7ff0efd44021fd74552c1fc7251e928",
   "bytes": 170028993,
   "kind": "csv",
@@ -40274,11 +40278,11 @@
    "TP_LOCALIZACAO_DIFERENCIADA",
    "IN_EDUCACAO_INDIGENA"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "bb4f941b-fe84-44d8-ad30-15ea03d232cc": {
   "dataset": "censo-escolar-2020",
-  "checked_at": "2026-11-09T15:11:52+00:00",
+  "checked_at": "2026-11-23T14:08:39+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "d53064a22c3bedef",
   "ckan": {
@@ -40288,8 +40292,8 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.82,
-   "download_s": 0.82,
+   "first_byte_s": 0.71,
+   "download_s": 0.72,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T16:01:30+00:00",
@@ -40301,11 +40305,15 @@
    [
     "2026-11-09",
     true
+   ],
+   [
+    "2026-11-23",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T15:11:52+00:00",
-  "seconds": 0.9,
+  "validated_at": "2026-11-23T14:08:39+00:00",
+  "seconds": 0.8,
   "sha256": "db976de4103b302355a2b2d62c1cd8b5863928ea35cc7e8f53502d4f2333fa8a",
   "bytes": 13993,
   "kind": "csv",
@@ -40351,11 +40359,11 @@
    "cod_curso",
    "curso_educacao_prof_tecnica"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "e4962183-1c23-40b9-a674-e8e3f7baa2d5": {
   "dataset": "censo-escolar-2020",
-  "checked_at": "2026-11-09T15:11:52+00:00",
+  "checked_at": "2026-11-23T14:08:40+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "0b68aa345883fc68",
   "ckan": {
@@ -40365,8 +40373,8 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.74,
-   "download_s": 0.74,
+   "first_byte_s": 1.32,
+   "download_s": 1.32,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T16:01:31+00:00",
@@ -40378,11 +40386,15 @@
    [
     "2026-11-09",
     true
+   ],
+   [
+    "2026-11-23",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T15:11:52+00:00",
-  "seconds": 0.8,
+  "validated_at": "2026-11-23T14:08:40+00:00",
+  "seconds": 1.4,
   "sha256": "ee272262e1c19ae2de083baaac5d53e352f6e3b2919568e6c7daa0cb49dbfb37",
   "bytes": 24582,
   "kind": "csv",
@@ -40430,11 +40442,11 @@
    "nome_atividade",
    "observacao"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "de66e2ca-1e8f-4f44-bcb7-ba215746199c": {
   "dataset": "censo-escolar-2020",
-  "checked_at": "2026-11-09T15:11:54+00:00",
+  "checked_at": "2026-11-23T14:08:42+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -40444,15 +40456,15 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.84,
-   "download_s": 1.03,
-   "network_s": 0.19
+   "first_byte_s": 1.1,
+   "download_s": 1.53,
+   "network_s": 0.44
   },
   "first_seen": "2026-10-03T16:01:33+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-09T15:11:54+00:00",
-  "seconds": 1.2,
+  "validated_at": "2026-11-23T14:08:42+00:00",
+  "seconds": 1.7,
   "sha256": "5767e6b009d1cf73eceb5de5d63a5347372aee761e444620858ffc08b8379728",
   "bytes": 108968,
   "kind": "csv",
@@ -40488,11 +40500,11 @@
    "grau_academico",
    "observacao"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "8cc0e6aa-40cb-4307-8fc4-0fbd2eff2ce2": {
   "dataset": "censo-escolar-2020",
-  "checked_at": "2026-11-09T15:11:55+00:00",
+  "checked_at": "2026-11-23T14:08:43+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "2f8217f1c50e2410",
   "ckan": {
@@ -40502,9 +40514,9 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 1.0,
-   "download_s": 1.75,
-   "network_s": 0.74
+   "first_byte_s": 0.79,
+   "download_s": 1.38,
+   "network_s": 0.59
   },
   "first_seen": "2026-10-03T16:01:36+00:00",
   "pass_history": [
@@ -40515,11 +40527,15 @@
    [
     "2026-11-09",
     true
+   ],
+   [
+    "2026-11-23",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T15:11:55+00:00",
-  "seconds": 1.9,
+  "validated_at": "2026-11-23T14:08:43+00:00",
+  "seconds": 1.6,
   "sha256": "02b8cbcc569f10a48a0de070e74da81b793c17795f06d4a202af3d5159531f78",
   "bytes": 587896,
   "kind": "csv",
@@ -40570,11 +40586,11 @@
    "tipo_instituicao",
    "condicao_funcionamento"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "c4d70ca5-b537-49f8-892b-d86f49414c24": {
   "dataset": "censo-escolar-2020",
-  "checked_at": "2026-11-09T15:11:56+00:00",
+  "checked_at": "2026-11-23T14:08:44+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "87fd53ffc7fb5a47",
   "ckan": {
@@ -40584,8 +40600,8 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.66,
-   "download_s": 0.66,
+   "first_byte_s": 0.78,
+   "download_s": 0.78,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T16:01:37+00:00",
@@ -40597,11 +40613,15 @@
    [
     "2026-11-09",
     true
+   ],
+   [
+    "2026-11-23",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T15:11:56+00:00",
-  "seconds": 0.7,
+  "validated_at": "2026-11-23T14:08:44+00:00",
+  "seconds": 0.8,
   "sha256": "9bc8d719f55cb8f57c1ac43d4b4f1d195e3611d0304d9a77a691272c4622142e",
   "bytes": 3593,
   "kind": "csv",
@@ -40647,11 +40667,11 @@
    "nome_etapa",
    "observacao"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "0dcd6a24-a357-4661-8bae-097053678933": {
   "dataset": "censo-escolar-2020",
-  "checked_at": "2026-11-09T15:11:57+00:00",
+  "checked_at": "2026-11-23T14:08:45+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "04448b42512ba036",
   "ckan": {
@@ -40661,8 +40681,8 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.81,
-   "download_s": 0.81,
+   "first_byte_s": 0.62,
+   "download_s": 0.62,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T16:01:39+00:00",
@@ -40674,11 +40694,15 @@
    [
     "2026-11-09",
     true
+   ],
+   [
+    "2026-11-23",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T15:11:57+00:00",
-  "seconds": 0.8,
+  "validated_at": "2026-11-23T14:08:45+00:00",
+  "seconds": 0.6,
   "sha256": "3f2d64317e4ef91920a923b754dd3312d48d6c22c6754ec1c5f12ccb832ff096",
   "bytes": 1268,
   "kind": "csv",
@@ -40724,11 +40748,11 @@
    "grupo",
    "area_conhecimento_componente_curricular"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "81d89823-ce2c-4fac-814f-7e233c18153d": {
   "dataset": "censo-escolar-2020",
-  "checked_at": "2026-11-09T15:11:58+00:00",
+  "checked_at": "2026-11-23T14:08:46+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "24eb1f0a208d7547",
   "ckan": {
@@ -40738,9 +40762,9 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.7,
-   "download_s": 0.89,
-   "network_s": 0.18
+   "first_byte_s": 0.62,
+   "download_s": 0.77,
+   "network_s": 0.15
   },
   "first_seen": "2026-10-03T16:01:50+00:00",
   "pass_history": [
@@ -40751,11 +40775,15 @@
    [
     "2026-11-09",
     true
+   ],
+   [
+    "2026-11-23",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T15:11:58+00:00",
-  "seconds": 0.9,
+  "validated_at": "2026-11-23T14:08:46+00:00",
+  "seconds": 0.8,
   "sha256": "691604f42845d9dc607c8d89220c48d8902bfbe28f1d7a4d396c143d23968390",
   "bytes": 33076,
   "kind": "csv",
@@ -40802,11 +40830,11 @@
    "cod_orgao_regional_ensino",
    "nome_orgao_regional_ensino"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "fea3f914-af55-4b85-bfa9-7286ecee06c5": {
   "dataset": "censo-escolar-2020",
-  "checked_at": "2026-11-09T15:12:00+00:00",
+  "checked_at": "2026-11-23T14:08:47+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "71cd771a3610646b",
   "ckan": {
@@ -40816,9 +40844,9 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.73,
-   "download_s": 1.66,
-   "network_s": 0.93
+   "first_byte_s": 0.76,
+   "download_s": 1.49,
+   "network_s": 0.73
   },
   "first_seen": "2026-10-03T16:01:58+00:00",
   "pass_history": [
@@ -40829,10 +40857,14 @@
    [
     "2026-11-09",
     true
+   ],
+   [
+    "2026-11-23",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T15:12:00+00:00",
+  "validated_at": "2026-11-23T14:08:47+00:00",
   "seconds": 1.8,
   "sha256": "adf08cf3fa8a5821ff0094a4e3f5f7432e979ef5df50f496e4403e77f62c53c0",
   "bytes": 596303,
@@ -40887,11 +40919,11 @@
    "cod_municipio",
    "nome_municipio"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "1eab74eb-d4c8-4262-9ba8-c4e4b55c5ed9": {
   "dataset": "censo-socioassistencial-2024",
-  "checked_at": "2026-11-09T15:12:01+00:00",
+  "checked_at": "2026-11-23T14:08:48+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "b304e2111c4a8046",
   "ckan": {
@@ -40901,8 +40933,8 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.96,
-   "download_s": 0.96,
+   "first_byte_s": 0.85,
+   "download_s": 0.85,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T16:02:11+00:00",
@@ -40914,10 +40946,14 @@
    [
     "2026-11-09",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T15:12:01+00:00",
+  "validated_at": "2026-11-23T14:08:48+00:00",
   "seconds": 1.0,
   "sha256": "3a983b5a42273873823b8f7bac0ceafb4ccc252be3d617097144503b84e0f613",
   "bytes": 17959,
@@ -41028,11 +41064,11 @@
    "d74_6bin5_SUPL_sum",
    "nu_conselheiros"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "6bfd807f-14e5-40b8-b706-dbbb934f2d7f": {
   "dataset": "censo-socioassistencial-2024",
-  "checked_at": "2026-11-09T15:12:02+00:00",
+  "checked_at": "2026-11-23T14:08:49+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "f0ed49d58af74481",
   "ckan": {
@@ -41042,8 +41078,8 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.73,
-   "download_s": 0.74,
+   "first_byte_s": 0.64,
+   "download_s": 0.64,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T16:02:26+00:00",
@@ -41055,11 +41091,15 @@
    [
     "2026-11-09",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T15:12:02+00:00",
-  "seconds": 0.8,
+  "validated_at": "2026-11-23T14:08:49+00:00",
+  "seconds": 0.7,
   "sha256": "f0476e4e1e94d7fbe8722b057a86f18b0038f85805fd0ef3b48ff0ccc39e4326",
   "bytes": 5602,
   "kind": "csv",
@@ -41494,11 +41534,11 @@
    "d73_3_2",
    "d73_3_3"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "c0fb1f67-152f-491a-8d57-9cb6100871ff": {
   "dataset": "censo-socioassistencial-2024",
-  "checked_at": "2026-11-09T15:12:03+00:00",
+  "checked_at": "2026-11-23T14:08:50+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -41508,15 +41548,15 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.87,
-   "download_s": 0.87,
-   "network_s": 0.0
+   "first_byte_s": 0.8,
+   "download_s": 0.95,
+   "network_s": 0.15
   },
   "first_seen": "2026-10-03T16:02:53+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-09T15:12:03+00:00",
-  "seconds": 1.2,
+  "validated_at": "2026-11-23T14:08:50+00:00",
+  "seconds": 1.4,
   "sha256": "c72cc5518403ac0dd2381333a6041f930c36025f8174fe8fd932441399243652",
   "bytes": 26009,
   "kind": "xlsx",
@@ -42329,7 +42369,7 @@
    "d9_1",
    "d9_2"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "dc31353b-c034-4433-b547-253a2ab6a3b4": {
   "dataset": "censo-socioassistencial-2024",
@@ -45980,7 +46020,7 @@
  },
  "8a8d0417-daf4-4859-af61-6c8848c73c4a": {
   "dataset": "censo-socioassistencial-2024",
-  "checked_at": "2026-11-09T15:12:13+00:00",
+  "checked_at": "2026-11-23T14:08:51+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "92ef2695fe1b208f",
   "ckan": {
@@ -45990,8 +46030,8 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.66,
-   "download_s": 0.66,
+   "first_byte_s": 0.67,
+   "download_s": 0.67,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T16:04:14+00:00",
@@ -46003,10 +46043,14 @@
    [
     "2026-11-09",
     true
+   ],
+   [
+    "2026-11-23",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T15:12:13+00:00",
+  "validated_at": "2026-11-23T14:08:51+00:00",
   "seconds": 0.7,
   "sha256": "d96ae3674d826ebbf222807cda38fd08fdc995a755333a90af11760feaa344cf",
   "bytes": 4205,
@@ -46098,11 +46142,11 @@
    "d13_10bin4_sum",
    "nu_trabalhador"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "acbc7a84-1cef-45bd-9c15-656fb67205cf": {
   "dataset": "censo-socioassistencial-2024",
-  "checked_at": "2026-11-09T15:12:14+00:00",
+  "checked_at": "2026-11-23T14:08:52+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "36057aaf274830f0",
   "ckan": {
@@ -46112,8 +46156,8 @@
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.9,
-   "download_s": 0.9,
+   "first_byte_s": 0.61,
+   "download_s": 0.61,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T16:04:19+00:00",
@@ -46125,11 +46169,15 @@
    [
     "2026-11-09",
     true
+   ],
+   [
+    "2026-11-23",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T15:12:14+00:00",
-  "seconds": 0.9,
+  "validated_at": "2026-11-23T14:08:52+00:00",
+  "seconds": 0.6,
   "sha256": "75b9329178a7397193d76438ded34b9fa86d4ee710c5845ba09b7bd773fa16a7",
   "bytes": 2427,
   "kind": "csv",
@@ -46312,7 +46360,7 @@
    "q6_99_velha",
    "q7_velha"
   ],
-  "reason": "rotation"
+  "reason": "changed"
  },
  "6487e035-6c2f-470b-a154-dbd5a6a26f92": {
   "dataset": "censo-socioassistencial-2024",
@@ -62777,18 +62825,18 @@
  },
  "33018403-f6f7-4773-b257-b7e95fccba31": {
   "dataset": "diario-oficial",
-  "checked_at": "2026-11-16T12:11:37+00:00",
+  "checked_at": "2026-11-23T14:08:59+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "dc5656715890a72d",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/33018403-f6f7-4773-b257-b7e95fccba31/download/diario-oficial-2017.csv",
-   "last_modified": "2026-03-02T14:38:20.328451",
-   "size": 27685
+   "last_modified": "2026-11-19T18:26:25.502229",
+   "size": 30875
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.77,
-   "download_s": 0.77,
+   "first_byte_s": 0.76,
+   "download_s": 0.76,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T16:16:43+00:00",
@@ -62804,24 +62852,28 @@
    [
     "2026-11-16",
     true
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:11:37+00:00",
+  "validated_at": "2026-11-23T14:08:59+00:00",
   "seconds": 0.8,
-  "sha256": "c2db0d95e2fed706c1b917d5b4435b29bf1979edbc2433e49d5f63b93b265734",
-  "bytes": 27685,
+  "sha256": "fb2543505de1c25e2e1bbea50d380b30e358e6988a32ad81434bb26ee30af40f",
+  "bytes": 30875,
   "kind": "csv",
   "http": {
    "etag": null,
    "last_modified": null,
-   "content_length": 27685,
+   "content_length": 30875,
    "content_type": "application/octet-stream",
    "served_by": "ckan-storage-download.app.emprel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 147,
+   "rows": 148,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -62830,7 +62882,7 @@
     "utf-8"
    ],
    "delimiters": [
-    ";"
+    ","
    ],
    "formats": [
     "csv"
@@ -62838,15 +62890,30 @@
    "conformance": {
     "declared_fields": 6,
     "missing": [],
-    "undeclared": [],
+    "undeclared": [
+     "edicao"
+    ],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 882,
-    "cells_with_errors": 0,
-    "error_rate": 0.0,
-    "errors_by_field": {},
+    "cells_checked": 888,
+    "cells_with_errors": 148,
+    "error_rate": 0.166667,
+    "errors_by_field": {
+     "download": {
+      "maxLength": {
+       "count": 148,
+       "rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     }
+    },
     "inferred_formats": {},
-    "pass": true
+    "pass": false
    }
   },
   "header": [
@@ -62855,25 +62922,26 @@
    "ano",
    "nome",
    "file",
-   "download"
+   "download",
+   "edicao"
   ],
-  "reason": "schema"
+  "reason": "changed"
  },
  "0939e31d-75fe-497e-a966-01dfcb157756": {
   "dataset": "diario-oficial",
-  "checked_at": "2026-11-16T12:11:36+00:00",
+  "checked_at": "2026-11-23T14:08:58+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "dc5656715890a72d",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/0939e31d-75fe-497e-a966-01dfcb157756/download/diario-oficial-2018.csv",
-   "last_modified": "2026-03-02T14:38:21.504075",
-   "size": 27309
+   "last_modified": "2026-11-23T11:10:56.457506",
+   "size": 29995
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.71,
-   "download_s": 0.74,
-   "network_s": 0.01
+   "first_byte_s": 1.19,
+   "download_s": 1.19,
+   "network_s": 0.0
   },
   "first_seen": "2026-10-03T16:16:49+00:00",
   "pass_history": [
@@ -62888,18 +62956,22 @@
    [
     "2026-11-16",
     true
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:11:36+00:00",
-  "seconds": 0.8,
-  "sha256": "6b4b41f491da849f4a54fae89bd42325d8a8d51abf9b3f03c25ac6960aa1d6e3",
-  "bytes": 27309,
+  "validated_at": "2026-11-23T14:08:58+00:00",
+  "seconds": 1.2,
+  "sha256": "363f1f9299425376f006e95a7b6bf9723665788a15cc6b3de29454f8012ea9c7",
+  "bytes": 29995,
   "kind": "csv",
   "http": {
    "etag": null,
    "last_modified": null,
-   "content_length": 27309,
+   "content_length": 29995,
    "content_type": "application/octet-stream",
    "served_by": "ckan-storage-download.app.emprel.gov.br"
   },
@@ -62914,7 +62986,7 @@
     "utf-8"
    ],
    "delimiters": [
-    ";"
+    ","
    ],
    "formats": [
     "csv"
@@ -62922,15 +62994,30 @@
    "conformance": {
     "declared_fields": 6,
     "missing": [],
-    "undeclared": [],
+    "undeclared": [
+     "edicao"
+    ],
     "spelling": {},
     "similar_names": {},
     "cells_checked": 870,
-    "cells_with_errors": 0,
-    "error_rate": 0.0,
-    "errors_by_field": {},
+    "cells_with_errors": 145,
+    "error_rate": 0.166667,
+    "errors_by_field": {
+     "download": {
+      "maxLength": {
+       "count": 145,
+       "rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     }
+    },
     "inferred_formats": {},
-    "pass": true
+    "pass": false
    }
   },
   "header": [
@@ -62939,9 +63026,10 @@
    "ano",
    "nome",
    "file",
-   "download"
+   "download",
+   "edicao"
   ],
-  "reason": "schema"
+  "reason": "changed"
  },
  "dad55da6-d905-4d6a-a9e8-2c8d157c428e": {
   "dataset": "diario-oficial",
@@ -63029,19 +63117,19 @@
  },
  "d29bc2a3-fa02-43e4-a18c-8063d6c2fc09": {
   "dataset": "diario-oficial",
-  "checked_at": "2026-11-16T12:11:46+00:00",
+  "checked_at": "2026-11-23T14:09:03+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "aac21fd559815c18",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/d29bc2a3-fa02-43e4-a18c-8063d6c2fc09/download/diario-oficial-2017-completo.zip",
-   "last_modified": "2026-03-02T14:38:26.845359",
-   "size": 120016245
+   "last_modified": "2026-11-19T18:27:01.815098",
+   "size": 35653599
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.85,
-   "download_s": 7.54,
-   "network_s": 6.55
+   "first_byte_s": 0.62,
+   "download_s": 3.58,
+   "network_s": 2.78
   },
   "first_seen": "2026-10-03T16:17:01+00:00",
   "pass_history": [
@@ -63056,36 +63144,42 @@
    [
     "2026-11-16",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:11:46+00:00",
-  "seconds": 9.3,
-  "sha256": "7de37e1b4e751c4e8c72b1bfc3a356344625d1ab1947a18a79601eb9433d25ae",
-  "bytes": 120016245,
-  "kind": "csv",
+  "validated_at": "2026-11-23T14:09:03+00:00",
+  "seconds": 10.1,
+  "sha256": "6337380a02e834f9c928dcbd2a11a41cd2909778071fbd7ee5365b1bd7241777",
+  "bytes": 35653599,
+  "kind": "zip",
   "http": {
    "etag": null,
    "last_modified": null,
-   "content_length": 120016245,
+   "content_length": 35653599,
    "content_type": "application/octet-stream",
    "served_by": "ckan-storage-download.app.emprel.gov.br"
   },
   "summary": {
-   "tables": 1,
-   "rows": 962092,
-   "ragged_rows": 781489,
+   "tables": 3,
+   "rows": 150,
+   "ragged_rows": 0,
    "decode_errors": 0,
-   "distinct_headers": 1,
+   "distinct_headers": 3,
    "columns_without_name": 0,
    "encodings": [
     "utf-8"
    ],
    "delimiters": [
-    ";"
+    ","
    ],
    "formats": [
-    "csv"
+    "csv",
+    "json",
+    "xml"
    ],
    "conformance": {
     "declared_fields": 9,
@@ -63101,12 +63195,20 @@
      "titulo"
     ],
     "undeclared": [
-     "PK(M‰[LgûÚ/¿»LÛ",
-     "diario-oficial-2017.jsonUT\tì8i€8iuxééì}Mo#əæ}E `cªJÍ}–±–D©X+‰jR*½Œ3Ee9™ÉÎdª«k0ïŒ50§Ù½ÌiÊ}0ºhûÒGóíó¼oDf'¢ª«mÏîÆ»ZEFFF¼ŸÏû¡¿ÿ/Æ<ÉÂ|ž&yø2´A˜=yþ÷øç»(ò'ϛ"
+     "content",
+     "contentType",
+     "dataEdicao",
+     "doc",
+     "download",
+     "file",
+     "id",
+     "int",
+     "lst",
+     "nome"
     ],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 0,
+    "cells_checked": 296,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -63115,26 +63217,33 @@
    }
   },
   "header": [
-   "PK(M‰[LgûÚ/¿»LÛ",
-   "diario-oficial-2017.jsonUT\tì8i€8iuxééì}Mo#əæ}E `cªJÍ}–±–D©X+‰jR*½Œ3Ee9™ÉÎdª«k0ïŒ50§Ù½ÌiÊ}0ºhûÒGóíó¼oDf'¢ª«mÏîÆ»ZEFFF¼ŸÏû¡¿ÿ/Æ<ÉÂ|ž&yø2´A˜=yþ÷øç»(ò'ϛ"
+   "id",
+   "dataEdicao",
+   "ano",
+   "nome",
+   "file",
+   "download",
+   "edicao",
+   "contentType",
+   "content"
   ],
-  "reason": "schema"
+  "reason": "changed"
  },
  "ab1c29fe-767a-47d4-a3b4-679a27f89230": {
   "dataset": "diario-oficial",
-  "checked_at": "2026-11-16T12:11:49+00:00",
+  "checked_at": "2026-11-23T14:09:06+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "aac21fd559815c18",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/ab1c29fe-767a-47d4-a3b4-679a27f89230/download/diario-oficial-2018-completo.zip",
-   "last_modified": "2026-03-02T14:38:29.801720",
-   "size": 53631489
+   "last_modified": "2026-11-23T11:11:10.413843",
+   "size": 37623495
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.72,
-   "download_s": 3.51,
-   "network_s": 2.73
+   "first_byte_s": 0.71,
+   "download_s": 3.1,
+   "network_s": 2.17
   },
   "first_seen": "2026-10-03T16:17:05+00:00",
   "pass_history": [
@@ -63149,36 +63258,42 @@
    [
     "2026-11-16",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:11:49+00:00",
-  "seconds": 4.3,
-  "sha256": "0d155a836c36c422403dc581220043adf3995897622811675a1db2727155e479",
-  "bytes": 53631489,
-  "kind": "csv",
+  "validated_at": "2026-11-23T14:09:06+00:00",
+  "seconds": 9.6,
+  "sha256": "2466972181e98e5b6e710920b343345108634da6c4bd22960a35fc8638bd7b55",
+  "bytes": 37623495,
+  "kind": "zip",
   "http": {
    "etag": null,
    "last_modified": null,
-   "content_length": 53631489,
+   "content_length": 37623495,
    "content_type": "application/octet-stream",
    "served_by": "ckan-storage-download.app.emprel.gov.br"
   },
   "summary": {
-   "tables": 1,
-   "rows": 433449,
-   "ragged_rows": 114614,
+   "tables": 3,
+   "rows": 147,
+   "ragged_rows": 0,
    "decode_errors": 0,
-   "distinct_headers": 1,
+   "distinct_headers": 3,
    "columns_without_name": 0,
    "encodings": [
     "utf-8"
    ],
    "delimiters": [
-    ";"
+    ","
    ],
    "formats": [
-    "csv"
+    "csv",
+    "json",
+    "xml"
    ],
    "conformance": {
     "declared_fields": 9,
@@ -63194,11 +63309,20 @@
      "titulo"
     ],
     "undeclared": [
-     "PKkM‰[/\t5±ϽW%diario-oficial-completo-2018-UTF8.csvUT\ti8ii8iuxééÔ[ËrGvÝû+2ã Ñ"
+     "content",
+     "contentType",
+     "dataEdicao",
+     "doc",
+     "download",
+     "file",
+     "id",
+     "int",
+     "lst",
+     "nome"
     ],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 0,
+    "cells_checked": 290,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -63207,9 +63331,17 @@
    }
   },
   "header": [
-   "PKkM‰[/\t5±ϽW%diario-oficial-completo-2018-UTF8.csvUT\ti8ii8iuxééÔ[ËrGvÝû+2ã Ñ"
+   "id",
+   "dataEdicao",
+   "ano",
+   "nome",
+   "file",
+   "download",
+   "edicao",
+   "contentType",
+   "content"
   ],
-  "reason": "schema"
+  "reason": "changed"
  },
  "aec03057-2861-4fac-b3d3-fcaadaadb1ff": {
   "dataset": "diario-oficial",
@@ -64562,18 +64694,18 @@
  },
  "537f0b95-4eb7-4912-9d7c-32caf9fd68ac": {
   "dataset": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-  "checked_at": "2026-11-16T12:11:54+00:00",
+  "checked_at": "2026-11-23T14:09:07+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "637f1538a9ce088a",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/537f0b95-4eb7-4912-9d7c-32caf9fd68ac/download/medicamentos_distrito01.csv",
-   "last_modified": "2026-11-16T10:02:33.549973",
+   "last_modified": "2026-11-23T10:02:14.317667",
    "size": 569374
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.56,
-   "download_s": 0.57,
+   "first_byte_s": 0.51,
+   "download_s": 0.52,
    "network_s": 0.01
   },
   "first_seen": "2026-10-03T16:17:46+00:00",
@@ -64589,11 +64721,15 @@
    [
     "2026-11-16",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:11:54+00:00",
-  "seconds": 0.8,
+  "validated_at": "2026-11-23T14:09:07+00:00",
+  "seconds": 1.0,
   "sha256": "8a225aa2e035b9bbbe7a54f06248bc30d3bdc6f111c24bfca1c679a7640824d1",
   "bytes": 569374,
   "kind": "csv",
@@ -64660,19 +64796,19 @@
  },
  "30e87813-b5a3-4cbd-b35e-b09156f52698": {
   "dataset": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-  "checked_at": "2026-11-16T12:11:55+00:00",
+  "checked_at": "2026-11-23T14:09:08+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "637f1538a9ce088a",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/30e87813-b5a3-4cbd-b35e-b09156f52698/download/medicamentos_distrito02.csv",
-   "last_modified": "2026-11-16T10:02:39.137360",
+   "last_modified": "2026-11-23T10:02:31.271271",
    "size": 663068
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.54,
-   "download_s": 0.54,
-   "network_s": 0.0
+   "first_byte_s": 0.51,
+   "download_s": 0.66,
+   "network_s": 0.14
   },
   "first_seen": "2026-10-03T16:17:47+00:00",
   "pass_history": [
@@ -64687,11 +64823,15 @@
    [
     "2026-11-16",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:11:55+00:00",
-  "seconds": 0.8,
+  "validated_at": "2026-11-23T14:09:08+00:00",
+  "seconds": 1.0,
   "sha256": "de47bd94825289d7fe98ec87a3ec063899e633ddd311e9902d4a7220efd31f61",
   "bytes": 663068,
   "kind": "csv",
@@ -64758,19 +64898,19 @@
  },
  "832ae42d-0163-45e8-82c1-a4e00a5ec1b6": {
   "dataset": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-  "checked_at": "2026-11-16T12:11:55+00:00",
+  "checked_at": "2026-11-23T14:09:09+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "637f1538a9ce088a",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/832ae42d-0163-45e8-82c1-a4e00a5ec1b6/download/medicamentos_distrito03.csv",
-   "last_modified": "2026-11-16T10:02:41.451211",
+   "last_modified": "2026-11-23T10:02:38.078157",
    "size": 548559
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.52,
-   "download_s": 0.53,
-   "network_s": 0.0
+   "first_byte_s": 0.51,
+   "download_s": 0.66,
+   "network_s": 0.15
   },
   "first_seen": "2026-10-03T16:17:49+00:00",
   "pass_history": [
@@ -64785,11 +64925,15 @@
    [
     "2026-11-16",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:11:55+00:00",
-  "seconds": 0.7,
+  "validated_at": "2026-11-23T14:09:09+00:00",
+  "seconds": 0.9,
   "sha256": "e9828b396d6a50fe8a185f82efed41fb102db5ded3d1adaa17325c0644a4b241",
   "bytes": 548559,
   "kind": "csv",
@@ -64856,19 +65000,19 @@
  },
  "a4d419a8-4355-4ae9-b116-9cc35b914f50": {
   "dataset": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-  "checked_at": "2026-11-16T12:11:56+00:00",
+  "checked_at": "2026-11-23T14:09:10+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "637f1538a9ce088a",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/a4d419a8-4355-4ae9-b116-9cc35b914f50/download/medicamentos_distrito04.csv",
-   "last_modified": "2026-11-16T10:02:43.756260",
+   "last_modified": "2026-11-23T10:02:43.209755",
    "size": 702390
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.55,
-   "download_s": 0.71,
-   "network_s": 0.15
+   "first_byte_s": 0.59,
+   "download_s": 0.88,
+   "network_s": 0.29
   },
   "first_seen": "2026-10-03T16:17:50+00:00",
   "pass_history": [
@@ -64883,11 +65027,15 @@
    [
     "2026-11-16",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:11:56+00:00",
-  "seconds": 1.0,
+  "validated_at": "2026-11-23T14:09:10+00:00",
+  "seconds": 1.1,
   "sha256": "e6e48cfcd8f3bd678942e8a82788b67180a8badfc53c505f5a55d31b18833932",
   "bytes": 702390,
   "kind": "csv",
@@ -64954,19 +65102,19 @@
  },
  "77040c32-2a39-4416-ba93-5c7386b46dcb": {
   "dataset": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-  "checked_at": "2026-11-16T12:11:57+00:00",
+  "checked_at": "2026-11-23T14:09:10+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "637f1538a9ce088a",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/77040c32-2a39-4416-ba93-5c7386b46dcb/download/medicamentos_distrito05.csv",
-   "last_modified": "2026-11-16T10:02:46.311839",
+   "last_modified": "2026-11-23T10:02:48.780000",
    "size": 781370
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.54,
-   "download_s": 0.69,
-   "network_s": 0.16
+   "first_byte_s": 0.57,
+   "download_s": 0.72,
+   "network_s": 0.15
   },
   "first_seen": "2026-10-03T16:17:51+00:00",
   "pass_history": [
@@ -64981,11 +65129,15 @@
    [
     "2026-11-16",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:11:57+00:00",
-  "seconds": 0.9,
+  "validated_at": "2026-11-23T14:09:10+00:00",
+  "seconds": 1.0,
   "sha256": "822cb81c41fb8d8ea2d2a5014a81ab69666ac0596b31c666eecce78d2f94b898",
   "bytes": 781370,
   "kind": "csv",
@@ -65052,17 +65204,17 @@
  },
  "ac869f94-a655-4388-871b-9957b0a642a4": {
   "dataset": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-  "checked_at": "2026-11-16T12:11:58+00:00",
+  "checked_at": "2026-11-23T14:09:11+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "637f1538a9ce088a",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/ac869f94-a655-4388-871b-9957b0a642a4/download/medicamentos_distrito06.csv",
-   "last_modified": "2026-11-16T10:02:50.430882",
+   "last_modified": "2026-11-23T10:02:53.666841",
    "size": 552013
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.55,
+   "first_byte_s": 0.54,
    "download_s": 0.55,
    "network_s": 0.01
   },
@@ -65079,10 +65231,14 @@
    [
     "2026-11-16",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:11:58+00:00",
+  "validated_at": "2026-11-23T14:09:11+00:00",
   "seconds": 0.8,
   "sha256": "82f05ab737df8a537fffed61ff4b8bff0e97d7a9737703b25c38842cbd833447",
   "bytes": 552013,
@@ -65150,19 +65306,19 @@
  },
  "97109f18-a189-4084-acaf-b3aff6e65d51": {
   "dataset": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-  "checked_at": "2026-11-16T12:11:59+00:00",
+  "checked_at": "2026-11-23T14:09:12+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "637f1538a9ce088a",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/97109f18-a189-4084-acaf-b3aff6e65d51/download/medicamentos_distrito07.csv",
-   "last_modified": "2026-11-16T10:02:54.030507",
+   "last_modified": "2026-11-23T10:03:01.120335",
    "size": 723432
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.55,
-   "download_s": 0.7,
-   "network_s": 0.16
+   "first_byte_s": 0.56,
+   "download_s": 0.71,
+   "network_s": 0.15
   },
   "first_seen": "2026-10-03T16:17:56+00:00",
   "pass_history": [
@@ -65177,11 +65333,15 @@
    [
     "2026-11-16",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:11:59+00:00",
-  "seconds": 0.9,
+  "validated_at": "2026-11-23T14:09:12+00:00",
+  "seconds": 1.0,
   "sha256": "27035e20fe7a0f1ec3250fe1b24faa92314ccbb7e367b3db770a17f15d02e175",
   "bytes": 723432,
   "kind": "csv",
@@ -65248,19 +65408,19 @@
  },
  "2e411ebc-0bef-4e03-ae34-2b792b5468c2": {
   "dataset": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-  "checked_at": "2026-11-16T12:11:59+00:00",
+  "checked_at": "2026-11-23T14:09:13+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "637f1538a9ce088a",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/2e411ebc-0bef-4e03-ae34-2b792b5468c2/download/medicamentos_distrito08.csv",
-   "last_modified": "2026-11-16T10:02:58.900774",
+   "last_modified": "2026-11-23T10:03:06.626827",
    "size": 810465
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.53,
-   "download_s": 0.69,
-   "network_s": 0.15
+   "first_byte_s": 0.57,
+   "download_s": 0.76,
+   "network_s": 0.19
   },
   "first_seen": "2026-10-03T16:17:57+00:00",
   "pass_history": [
@@ -65275,10 +65435,14 @@
    [
     "2026-11-16",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:11:59+00:00",
+  "validated_at": "2026-11-23T14:09:13+00:00",
   "seconds": 0.9,
   "sha256": "d5e2e1d97e7299a90263d0685b56971dd3d1031f58363d6220675d1bee7f1828",
   "bytes": 810465,
@@ -75151,19 +75315,19 @@
  },
  "982d6c85-906a-4ea8-90e0-31f55eac63f9": {
   "dataset": "licenciamento-ambiental",
-  "checked_at": "2026-11-09T13:00:02+00:00",
+  "checked_at": "2026-11-23T14:08:21+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "e80726a0d8b2b6ad",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/licenciamento_ambiental.csv",
-   "last_modified": "2026-10-27T14:41:15.092244",
-   "size": 35973674
+   "last_modified": "2026-11-19T13:34:11.526879",
+   "size": 36400838
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.78,
-   "download_s": 267.82,
-   "network_s": 267.02
+   "first_byte_s": 3.29,
+   "download_s": 5.94,
+   "network_s": 2.61
   },
   "first_seen": "2026-10-03T16:26:35+00:00",
   "pass_history": [
@@ -75174,24 +75338,28 @@
    [
     "2026-11-09",
     true
+   ],
+   [
+    "2026-11-23",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T13:00:02+00:00",
-  "seconds": 269.6,
-  "sha256": "95ce958f37fb02cd0ae0c878d0ab8a1b1707505c08c955802b1389e42baa127a",
-  "bytes": 35973674,
+  "validated_at": "2026-11-23T14:08:21+00:00",
+  "seconds": 8.5,
+  "sha256": "aa1d45e1fdf0007d0f33913945ce8179c98590a0be5adedb2faa5f98c2cd637b",
+  "bytes": 36400838,
   "kind": "csv",
   "http": {
    "etag": null,
    "last_modified": null,
-   "content_length": 35973674,
+   "content_length": 36400838,
    "content_type": "application/octet-stream",
    "served_by": "ckan-storage-download.app.emprel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 53980,
+   "rows": 54573,
    "ragged_rows": 1,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -75213,7 +75381,7 @@
      "﻿areatotalconstruida": "areatotalconstruida"
     },
     "similar_names": {},
-    "cells_checked": 1781340,
+    "cells_checked": 1800909,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -75276,19 +75444,19 @@
  },
  "d09900c8-14f2-4dc4-a128-b73a514ec791": {
   "dataset": "licenciamento-sanitario",
-  "checked_at": "2026-11-09T13:03:15+00:00",
+  "checked_at": "2026-11-23T14:08:23+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "788ec0e93c7c0ee8",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/8535916b-588f-4006-bb1a-5d9c587a92d7/resource/d09900c8-14f2-4dc4-a128-b73a514ec791/download/licenciamento_sanitario.csv",
-   "last_modified": "2026-10-27T14:46:01.970636",
-   "size": 22455669
+   "last_modified": "2026-11-19T13:40:46.721927",
+   "size": 22807670
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.87,
-   "download_s": 192.79,
-   "network_s": 191.91
+   "first_byte_s": 0.85,
+   "download_s": 1.89,
+   "network_s": 1.02
   },
   "first_seen": "2026-10-03T16:26:40+00:00",
   "pass_history": [
@@ -75299,24 +75467,28 @@
    [
     "2026-11-09",
     true
+   ],
+   [
+    "2026-11-23",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T13:03:15+00:00",
-  "seconds": 194.1,
-  "sha256": "6e60dd1d24669de17ddd35805592a98e9c18cdd92e5a70149651fe77a6c794b1",
-  "bytes": 22455669,
+  "validated_at": "2026-11-23T14:08:23+00:00",
+  "seconds": 3.8,
+  "sha256": "5e94691f1989a8ab4fc41fa154b442a5cba028e7779f79514463534718bf72d6",
+  "bytes": 22807670,
   "kind": "csv",
   "http": {
    "etag": null,
    "last_modified": null,
-   "content_length": 22455669,
+   "content_length": 22807670,
    "content_type": "application/octet-stream",
    "served_by": "ckan-storage-download.app.emprel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 36953,
+   "rows": 37632,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -75338,7 +75510,7 @@
      "﻿areatotalconstruida": "areatotalconstruida"
     },
     "similar_names": {},
-    "cells_checked": 1219449,
+    "cells_checked": 1241856,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -75398,19 +75570,19 @@
  },
  "39927a3d-3235-436a-9dc8-df7f4ea3b720": {
   "dataset": "licenciamento-urbanistico",
-  "checked_at": "2026-11-09T13:10:35+00:00",
+  "checked_at": "2026-11-23T14:08:27+00:00",
   "schema_kind": "datastore",
   "schema_fingerprint": "96a2f4fda77c77f0",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/f79dbcdf-ec99-4f4c-9b84-b33175c35528/resource/39927a3d-3235-436a-9dc8-df7f4ea3b720/download/licenciamento_urbanistico.csv",
-   "last_modified": "2026-10-27T14:56:17.342232",
-   "size": 64958357
+   "last_modified": "2026-11-19T13:45:02.690805",
+   "size": 65821347
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.75,
-   "download_s": 439.91,
-   "network_s": 439.11
+   "first_byte_s": 0.71,
+   "download_s": 3.56,
+   "network_s": 2.78
   },
   "first_seen": "2026-10-03T16:26:50+00:00",
   "pass_history": [
@@ -75421,24 +75593,28 @@
    [
     "2026-11-09",
     true
+   ],
+   [
+    "2026-11-23",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-09T13:10:35+00:00",
-  "seconds": 443.1,
-  "sha256": "d98f34b5cc15f3147a3461cb746e1454ab9f98958d3e74c2bae48102527ea950",
-  "bytes": 64958357,
+  "validated_at": "2026-11-23T14:08:27+00:00",
+  "seconds": 7.8,
+  "sha256": "6efbf178a630396176c16d3b9bcf07c006dce896d5b3a4af024be09fcfc2ee5f",
+  "bytes": 65821347,
   "kind": "csv",
   "http": {
    "etag": null,
    "last_modified": null,
-   "content_length": 64958357,
+   "content_length": 65821347,
    "content_type": "application/octet-stream",
    "served_by": "ckan-storage-download.app.emprel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 118607,
+   "rows": 119891,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -75460,7 +75636,7 @@
      "﻿areatotalconstruida": "areatotalconstruida"
     },
     "similar_names": {},
-    "cells_checked": 3914031,
+    "cells_checked": 3956403,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -136058,47 +136234,51 @@
  },
  "fb65802b-ba52-47bb-9df4-ce5406c7a845": {
   "dataset": "diario-oficial",
-  "checked_at": "2026-11-16T12:10:29+00:00",
+  "checked_at": "2026-11-23T14:08:52+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "dc5656715890a72d",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/fb65802b-ba52-47bb-9df4-ce5406c7a845/download/diario-oficial-2026.csv",
-   "last_modified": "2026-11-11T10:13:38.162280",
-   "size": 25262
+   "last_modified": "2026-11-19T13:43:19.956676",
+   "size": 27487
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 2.61,
-   "download_s": 2.61,
-   "network_s": 0.0
+   "first_byte_s": 0.61,
+   "download_s": 0.76,
+   "network_s": 0.15
   },
   "first_seen": "2026-11-16T12:10:29+00:00",
   "pass_history": [
    [
     "2026-11-16",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:10:29+00:00",
-  "seconds": 2.8,
-  "sha256": "10402810c2fc0098a41c3ef643a276fa3e86271e8b34f2800920617c18b9b549",
-  "bytes": 25262,
+  "validated_at": "2026-11-23T14:08:52+00:00",
+  "seconds": 0.8,
+  "sha256": "79d9b93e95c53d4af755f40aecde7c144d4496d0561d91d85eaaa38d0f0c4bd2",
+  "bytes": 27487,
   "kind": "csv",
   "http": {
    "etag": null,
    "last_modified": null,
-   "content_length": 25262,
+   "content_length": 27487,
    "content_type": "application/octet-stream",
    "served_by": "ckan-storage-download.app.emprel.gov.br"
   },
   "summary": {
    "tables": 1,
-   "rows": 128,
+   "rows": 135,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
-   "columns_without_name": 1,
+   "columns_without_name": 0,
    "encodings": [
     "utf-8"
    ],
@@ -136112,14 +136292,27 @@
     "declared_fields": 6,
     "missing": [],
     "undeclared": [
-     ""
+     "edicao"
     ],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 768,
-    "cells_with_errors": 0,
-    "error_rate": 0.0,
-    "errors_by_field": {},
+    "cells_checked": 810,
+    "cells_with_errors": 135,
+    "error_rate": 0.166667,
+    "errors_by_field": {
+     "download": {
+      "maxLength": {
+       "count": 135,
+       "rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     }
+    },
     "inferred_formats": {},
     "pass": false
    }
@@ -136131,49 +136324,53 @@
    "nome",
    "file",
    "download",
-   ""
+   "edicao"
   ],
-  "reason": "new"
+  "reason": "changed"
  },
  "5a489776-3ab8-45c7-9ca1-725aa6ac0876": {
   "dataset": "diario-oficial",
-  "checked_at": "2026-11-16T12:10:32+00:00",
+  "checked_at": "2026-11-23T14:08:57+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "dc5656715890a72d",
   "ckan": {
    "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/5a489776-3ab8-45c7-9ca1-725aa6ac0876/download/diario-oficial-2026-completo.zip",
-   "last_modified": "2026-11-11T10:13:42.257296",
-   "size": 40940515
+   "last_modified": "2026-11-18T12:44:21.053447",
+   "size": 42315345
   },
   "host": "dados.recife.pe.gov.br",
   "timing": {
-   "first_byte_s": 0.56,
-   "download_s": 3.23,
-   "network_s": 2.38
+   "first_byte_s": 1.09,
+   "download_s": 4.53,
+   "network_s": 3.17
   },
   "first_seen": "2026-11-16T12:10:32+00:00",
   "pass_history": [
    [
     "2026-11-16",
     false
+   ],
+   [
+    "2026-11-23",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-16T12:10:32+00:00",
-  "seconds": 10.2,
-  "sha256": "db5c13c4c57bf8714344935843fe5621313083d9181184c6782135670e879fd7",
-  "bytes": 40940515,
+  "validated_at": "2026-11-23T14:08:57+00:00",
+  "seconds": 11.4,
+  "sha256": "772955fecdbd5ac291f368ae8f29b475ba97604d19d0ca5b04dc99233eb2569c",
+  "bytes": 42315345,
   "kind": "zip",
   "http": {
    "etag": null,
    "last_modified": null,
-   "content_length": 40940515,
+   "content_length": 42315345,
    "content_type": "application/octet-stream",
    "served_by": "ckan-storage-download.app.emprel.gov.br"
   },
   "summary": {
    "tables": 3,
-   "rows": 130,
+   "rows": 136,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 3,
@@ -136209,10 +136406,23 @@
     ],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 768,
-    "cells_with_errors": 0,
-    "error_rate": 0.0,
-    "errors_by_field": {},
+    "cells_checked": 804,
+    "cells_with_errors": 15,
+    "error_rate": 0.018657,
+    "errors_by_field": {
+     "download": {
+      "maxLength": {
+       "count": 15,
+       "rows": [
+        9,
+        20,
+        49,
+        100,
+        120
+       ]
+      }
+     }
+    },
     "inferred_formats": {},
     "pass": false
    }
@@ -136228,7 +136438,7 @@
    "contentType",
    "content"
   ],
-  "reason": "new"
+  "reason": "changed"
  },
  "de548b3f-ceda-46f4-9b17-1e8601ac3ad2": {
   "dataset": "situacao-final-dos-alunos-por-periodo-letivo",

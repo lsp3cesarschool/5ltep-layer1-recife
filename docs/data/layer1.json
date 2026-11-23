@@ -5,16 +5,16 @@
    "name": "Recife",
    "title": "Recife open data portal (Dados Recife)"
   },
-  "generated_at": "2026-11-16T12:16:07+00:00",
-  "census_at": "2026-11-16T11:53:56+00:00",
+  "generated_at": "2026-11-23T14:09:55+00:00",
+  "census_at": "2026-11-23T13:38:22+00:00",
   "datasets": {
    "total": 223,
    "with_tables": 203,
    "by_level": {
     "0": 22,
     "1": 3,
-    "2": 40,
-    "3": 82,
+    "2": 41,
+    "3": 81,
     "4": 56
    }
   },
@@ -23,15 +23,15 @@
    "by_level": {
     "0": 93,
     "1": 3,
-    "2": 162,
-    "3": 449,
-    "4": 374
+    "2": 164,
+    "3": 448,
+    "4": 373
    },
    "validated": 1081,
    "validation_coverage": 1.0,
    "errors": 0,
    "queue_remaining": 0,
-   "declared_gb": 42.89,
+   "declared_gb": 42.79,
    "size_unknown": 0,
    "by_format": {
     "csv": {
@@ -41,7 +41,7 @@
     },
     "zip": {
      "files": 61,
-     "gb": 18.76,
+     "gb": 18.66,
      "size_unknown": 0
     },
     "ods": {
@@ -64,15 +64,15 @@
    "queue_largest": []
   },
   "verifiable": 985,
-  "conformant": 422,
-  "l1_rate": 0.4284,
+  "conformant": 420,
+  "l1_rate": 0.4264,
   "l1_pass": false,
   "drift": {
-   "observed": 1,
-   "declared": 41,
+   "observed": 6,
+   "declared": 46,
    "files_with_baseline": 1076,
    "first_baseline_at": "2026-10-03T16:07:23+00:00",
-   "last_observed_at": "2026-11-16T12:12:10+00:00"
+   "last_observed_at": "2026-11-23T14:09:13+00:00"
   },
   "coverage": {
    "files": 1081,
@@ -86,10 +86,10 @@
    "not_downloaded_by_host": {},
    "read_without_schema": 96,
    "checked": 985,
-   "conform": 422,
+   "conform": 420,
    "fail_missing_fields": 276,
-   "fail_undeclared_columns": 407,
-   "fail_cells_over_limit": 371,
+   "fail_undeclared_columns": 409,
+   "fail_cells_over_limit": 375,
    "fail_only_cells": 144
   },
   "not_tables": {
@@ -193,26 +193,26 @@
    "total": {
     "files": 1081,
     "failed_files": 0,
-    "gb": 42.89,
-    "minutes": 255.5,
-    "end_to_end_mb_s": 2.8,
+    "gb": 42.79,
+    "minutes": 240.9,
+    "end_to_end_mb_s": 2.96,
     "zip_download_mb_s": 10.32,
     "first_byte_s_median": 0.76,
-    "network_share": 0.839,
-    "network_mb_s": 3.33,
+    "network_share": 0.828,
+    "network_mb_s": 3.58,
     "request_failures": {}
    },
    "by_host": {
     "dados.recife.pe.gov.br": {
      "files": 1081,
      "failed_files": 0,
-     "gb": 42.89,
-     "minutes": 255.5,
-     "end_to_end_mb_s": 2.8,
+     "gb": 42.79,
+     "minutes": 240.9,
+     "end_to_end_mb_s": 2.96,
      "zip_download_mb_s": 10.32,
      "first_byte_s_median": 0.76,
-     "network_share": 0.839,
-     "network_mb_s": 3.33,
+     "network_share": 0.828,
+     "network_mb_s": 3.58,
      "request_failures": {}
     }
    }
@@ -230,8 +230,8 @@
    },
    "declared": {
     "verifiable": 781,
-    "conformant": 241,
-    "l1_rate": 0.3086
+    "conformant": 239,
+    "l1_rate": 0.306
    },
    "extracted": {
     "verifiable": 3,
@@ -305,7 +305,7 @@
    "files_vs_dictionaries": {
     "checked": 985,
     "with_declared_fields_missing": 276,
-    "with_undeclared_columns": 407,
+    "with_undeclared_columns": 409,
     "with_spelling_differences": 138,
     "with_similar_names": 170,
     "similar_names": 316,
@@ -333,21 +333,21 @@
      "utf-8-sig": 2
     },
     "delimiters": {
-     ";": 1017,
-     ",": 29,
+     ";": 1013,
+     ",": 33,
      "\t": 6
     },
     "with_decode_errors": 12,
-    "with_ragged_rows": 20,
-    "zips_with_several_headers": 53,
-    "with_columns_without_name": 39,
+    "with_ragged_rows": 18,
+    "zips_with_several_headers": 55,
+    "with_columns_without_name": 38,
     "not_tabular": 0,
     "not_tables": 13,
     "formats": {
      "csv": 1040,
      "xlsx": 15,
-     "json": 10,
-     "xml": 14,
+     "json": 12,
+     "xml": 16,
      "ods": 3,
      "xls": 33
     },
@@ -377,7 +377,7 @@
     }
    },
    "delivery": {
-    "probed_at": "2026-11-16T11:53:56+00:00",
+    "probed_at": "2026-11-23T13:38:22+00:00",
     "hosts": {
      "dados.recife.pe.gov.br": {
       "linked": 1081,
@@ -408,8 +408,8 @@
      {
       "id": "byte-ranges",
       "host": "dados.recife.pe.gov.br",
-      "n": 2,
-      "of": 2
+      "n": 3,
+      "of": 3
      },
      {
       "id": "validators",
@@ -20258,7 +20258,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:11:51+00:00",
+     "validated_at": "2026-11-23T14:08:38+00:00",
      "rows": 371059,
      "schema_kind": "declared",
      "error": null,
@@ -20370,7 +20370,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:11:52+00:00",
+     "validated_at": "2026-11-23T14:08:39+00:00",
      "rows": 240,
      "schema_kind": "datastore",
      "error": null,
@@ -20409,7 +20409,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:11:52+00:00",
+     "validated_at": "2026-11-23T14:08:40+00:00",
      "rows": 147,
      "schema_kind": "datastore",
      "error": null,
@@ -20448,7 +20448,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:11:54+00:00",
+     "validated_at": "2026-11-23T14:08:42+00:00",
      "rows": 884,
      "schema_kind": null,
      "error": null,
@@ -20476,7 +20476,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:11:55+00:00",
+     "validated_at": "2026-11-23T14:08:43+00:00",
      "rows": 6296,
      "schema_kind": "datastore",
      "error": null,
@@ -20515,7 +20515,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:11:56+00:00",
+     "validated_at": "2026-11-23T14:08:44+00:00",
      "rows": 52,
      "schema_kind": "datastore",
      "error": null,
@@ -20554,7 +20554,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:11:57+00:00",
+     "validated_at": "2026-11-23T14:08:45+00:00",
      "rows": 24,
      "schema_kind": "datastore",
      "error": null,
@@ -20593,7 +20593,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:11:58+00:00",
+     "validated_at": "2026-11-23T14:08:46+00:00",
      "rows": 729,
      "schema_kind": "datastore",
      "error": null,
@@ -20632,7 +20632,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:00+00:00",
+     "validated_at": "2026-11-23T14:08:47+00:00",
      "rows": 5570,
      "schema_kind": "datastore",
      "error": null,
@@ -20780,7 +20780,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/045e2c3d-86af-4a01-ac3e-898d54827218"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:01+00:00",
+     "validated_at": "2026-11-23T14:08:48+00:00",
      "rows": 44,
      "schema_kind": "declared",
      "error": null,
@@ -20838,7 +20838,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/045e2c3d-86af-4a01-ac3e-898d54827218"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:02+00:00",
+     "validated_at": "2026-11-23T14:08:49+00:00",
      "rows": 1,
      "schema_kind": "declared",
      "error": null,
@@ -20902,7 +20902,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/8c249c5c-2930-46a1-b222-57350030ce83"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:03+00:00",
+     "validated_at": "2026-11-23T14:08:50+00:00",
      "rows": 999,
      "schema_kind": null,
      "error": null,
@@ -21367,7 +21367,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/514d295d-6ad3-4995-aed7-b5032e3a3c18"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:13+00:00",
+     "validated_at": "2026-11-23T14:08:51+00:00",
      "rows": 9,
      "schema_kind": "declared",
      "error": null,
@@ -21415,7 +21415,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/514d295d-6ad3-4995-aed7-b5032e3a3c18"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:14+00:00",
+     "validated_at": "2026-11-23T14:08:52+00:00",
      "rows": 1,
      "schema_kind": "declared",
      "error": null,
@@ -28085,7 +28085,7 @@
      "name": "Diário Oficial 2026",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/fb65802b-ba52-47bb-9df4-ce5406c7a845/download/diario-oficial-2026.csv",
-     "size": 25262,
+     "size": 27487,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -28100,8 +28100,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:10:29+00:00",
-     "rows": 128,
+     "validated_at": "2026-11-23T14:08:52+00:00",
+     "rows": 135,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -28110,18 +28110,22 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.0,
+      "error_rate": 0.166667,
       "missing": [],
       "undeclared": [
-       ""
+       "edicao"
       ],
       "spelling": {},
       "similar_names": {},
       "declared_fields": 6,
       "inferred_formats": {},
-      "errors_by_field": {}
+      "errors_by_field": {
+       "download": {
+        "maxLength": 135
+       }
+      }
      },
-     "drift_events": 0,
+     "drift_events": 2,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -28135,7 +28139,7 @@
      "name": "Diário Oficial 2026 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/5a489776-3ab8-45c7-9ca1-725aa6ac0876/download/diario-oficial-2026-completo.zip",
-     "size": 40940515,
+     "size": 42315345,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -28150,8 +28154,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:10:32+00:00",
-     "rows": 130,
+     "validated_at": "2026-11-23T14:08:57+00:00",
+     "rows": 136,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -28160,7 +28164,7 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.0,
+      "error_rate": 0.018657,
       "missing": [
        "ano",
        "dataEdicao",
@@ -28181,7 +28185,11 @@
       "similar_names": {},
       "declared_fields": 6,
       "inferred_formats": {},
-      "errors_by_field": {}
+      "errors_by_field": {
+       "download": {
+        "maxLength": 15
+       }
+      }
      },
      "drift_events": 0,
      "not_a_table": false,
@@ -29014,9 +29022,9 @@
     {
      "id": "0939e31d-75fe-497e-a966-01dfcb157756",
      "name": "Diário Oficial 2018",
-     "level": 4,
+     "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/0939e31d-75fe-497e-a966-01dfcb157756/download/diario-oficial-2018.csv",
-     "size": 27309,
+     "size": 29995,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -29031,7 +29039,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:36+00:00",
+     "validated_at": "2026-11-23T14:08:58+00:00",
      "rows": 145,
      "schema_kind": "declared",
      "error": null,
@@ -29040,17 +29048,23 @@
      ],
      "distinct_headers": 1,
      "conformance": {
-      "pass": true,
-      "error_rate": 0.0,
+      "pass": false,
+      "error_rate": 0.166667,
       "missing": [],
-      "undeclared": [],
+      "undeclared": [
+       "edicao"
+      ],
       "spelling": {},
       "similar_names": {},
       "declared_fields": 6,
       "inferred_formats": {},
-      "errors_by_field": {}
+      "errors_by_field": {
+       "download": {
+        "maxLength": 145
+       }
+      }
      },
-     "drift_events": 2,
+     "drift_events": 4,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -29064,7 +29078,7 @@
      "name": "Diário Oficial 2018 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/ab1c29fe-767a-47d4-a3b4-679a27f89230/download/diario-oficial-2018-completo.zip",
-     "size": 53631489,
+     "size": 37623495,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -29079,14 +29093,14 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:49+00:00",
-     "rows": 433449,
+     "validated_at": "2026-11-23T14:09:06+00:00",
+     "rows": 147,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
       "utf-8"
      ],
-     "distinct_headers": 1,
+     "distinct_headers": 3,
      "conformance": {
       "pass": false,
       "error_rate": 0.0,
@@ -29102,7 +29116,16 @@
        "titulo"
       ],
       "undeclared": [
-       "PKkM‰[/\t5±ϽW%diario-oficial-completo-2018-UTF8.csvUT\ti8ii8iuxééÔ[ËrGvÝû+2ã Ñ"
+       "content",
+       "contentType",
+       "dataEdicao",
+       "doc",
+       "download",
+       "file",
+       "id",
+       "int",
+       "lst",
+       "nome"
       ],
       "spelling": {},
       "similar_names": {},
@@ -29110,7 +29133,7 @@
       "inferred_formats": {},
       "errors_by_field": {}
      },
-     "drift_events": 1,
+     "drift_events": 2,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -29121,9 +29144,9 @@
     {
      "id": "33018403-f6f7-4773-b257-b7e95fccba31",
      "name": "Diário Oficial 2017",
-     "level": 2,
+     "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/33018403-f6f7-4773-b257-b7e95fccba31/download/diario-oficial-2017.csv",
-     "size": 27685,
+     "size": 30875,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -29138,8 +29161,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:37+00:00",
-     "rows": 147,
+     "validated_at": "2026-11-23T14:08:59+00:00",
+     "rows": 148,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -29147,21 +29170,28 @@
      ],
      "distinct_headers": 1,
      "conformance": {
-      "pass": true,
-      "error_rate": 0.0,
+      "pass": false,
+      "error_rate": 0.166667,
       "missing": [],
-      "undeclared": [],
+      "undeclared": [
+       "edicao"
+      ],
       "spelling": {},
       "similar_names": {},
       "declared_fields": 6,
       "inferred_formats": {},
-      "errors_by_field": {}
+      "errors_by_field": {
+       "download": {
+        "maxLength": 148
+       }
+      }
      },
-     "drift_events": 1,
+     "drift_events": 2,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
       "declared": "schemas/diario-oficial/33018403-f6f7-4773-b257-b7e95fccba31.declared.json",
+      "datastore": "schemas/diario-oficial/33018403-f6f7-4773-b257-b7e95fccba31.datastore.json",
       "observed": "schemas/diario-oficial/33018403-f6f7-4773-b257-b7e95fccba31.observed.json"
      }
     },
@@ -29170,7 +29200,7 @@
      "name": "Diário Oficial 2017 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/d29bc2a3-fa02-43e4-a18c-8063d6c2fc09/download/diario-oficial-2017-completo.zip",
-     "size": 120016245,
+     "size": 35653599,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -29185,14 +29215,14 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:46+00:00",
-     "rows": 962092,
+     "validated_at": "2026-11-23T14:09:03+00:00",
+     "rows": 150,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
       "utf-8"
      ],
-     "distinct_headers": 1,
+     "distinct_headers": 3,
      "conformance": {
       "pass": false,
       "error_rate": 0.0,
@@ -29208,8 +29238,16 @@
        "titulo"
       ],
       "undeclared": [
-       "PK(M‰[LgûÚ/¿»LÛ",
-       "diario-oficial-2017.jsonUT\tì8i€8iuxééì}Mo#əæ}E `cªJÍ}–±–D©X+‰jR*½Œ3Ee9™ÉÎdª«k0ïŒ50§Ù½ÌiÊ}0ºhûÒGóíó¼oDf'¢ª«mÏîÆ»ZEFFF¼ŸÏû¡¿ÿ/Æ<ÉÂ|ž&yø2´A˜=yþ÷øç»(ò'ϛ"
+       "content",
+       "contentType",
+       "dataEdicao",
+       "doc",
+       "download",
+       "file",
+       "id",
+       "int",
+       "lst",
+       "nome"
       ],
       "spelling": {},
       "similar_names": {},
@@ -29217,7 +29255,7 @@
       "inferred_formats": {},
       "errors_by_field": {}
      },
-     "drift_events": 1,
+     "drift_events": 2,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -30970,7 +31008,7 @@
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
    "organization": "Secretaria de Saúde",
    "url": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-   "level": 3,
+   "level": 2,
    "dictionaries": [
     {
      "name": "Dicionário de Dados do estoque de medicamentos",
@@ -31004,7 +31042,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:54+00:00",
+     "validated_at": "2026-11-23T14:09:07+00:00",
      "rows": 4604,
      "schema_kind": "declared",
      "error": null,
@@ -31063,7 +31101,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:55+00:00",
+     "validated_at": "2026-11-23T14:09:08+00:00",
      "rows": 5141,
      "schema_kind": "declared",
      "error": null,
@@ -31105,7 +31143,7 @@
     {
      "id": "832ae42d-0163-45e8-82c1-a4e00a5ec1b6",
      "name": "Distrito 03",
-     "level": 3,
+     "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/832ae42d-0163-45e8-82c1-a4e00a5ec1b6/download/medicamentos_distrito03.csv",
      "size": 548559,
      "queued": false,
@@ -31122,7 +31160,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:55+00:00",
+     "validated_at": "2026-11-23T14:09:09+00:00",
      "rows": 4305,
      "schema_kind": "declared",
      "error": null,
@@ -31152,12 +31190,11 @@
       "inferred_formats": {},
       "errors_by_field": {}
      },
-     "drift_events": 0,
+     "drift_events": 1,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
       "declared": "schemas/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/832ae42d-0163-45e8-82c1-a4e00a5ec1b6.declared.json",
-      "datastore": "schemas/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/832ae42d-0163-45e8-82c1-a4e00a5ec1b6.datastore.json",
       "observed": "schemas/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/832ae42d-0163-45e8-82c1-a4e00a5ec1b6.observed.json"
      }
     },
@@ -31181,7 +31218,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:56+00:00",
+     "validated_at": "2026-11-23T14:09:10+00:00",
      "rows": 5720,
      "schema_kind": "declared",
      "error": null,
@@ -31240,7 +31277,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:57+00:00",
+     "validated_at": "2026-11-23T14:09:10+00:00",
      "rows": 6277,
      "schema_kind": "declared",
      "error": null,
@@ -31299,7 +31336,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:58+00:00",
+     "validated_at": "2026-11-23T14:09:11+00:00",
      "rows": 4457,
      "schema_kind": "declared",
      "error": null,
@@ -31358,7 +31395,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:59+00:00",
+     "validated_at": "2026-11-23T14:09:12+00:00",
      "rows": 5801,
      "schema_kind": "declared",
      "error": null,
@@ -31417,7 +31454,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:59+00:00",
+     "validated_at": "2026-11-23T14:09:13+00:00",
      "rows": 6511,
      "schema_kind": "declared",
      "error": null,
@@ -34025,7 +34062,7 @@
     {
      "id": "51899db8-628a-4901-a0e5-e0a9f57480a3",
      "name": "IPTU - 2017",
-     "level": 3,
+     "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/4a82b8b9-66a1-441c-aece-dfdf1dbbf994/resource/51899db8-628a-4901-a0e5-e0a9f57480a3/download/iptu-2017.csv",
      "size": 326330504,
      "queued": false,
@@ -34127,12 +34164,11 @@
        }
       }
      },
-     "drift_events": 0,
+     "drift_events": 1,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
       "declared": "schemas/imposto-predial-e-territorial-urbano-iptu/51899db8-628a-4901-a0e5-e0a9f57480a3.declared.json",
-      "datastore": "schemas/imposto-predial-e-territorial-urbano-iptu/51899db8-628a-4901-a0e5-e0a9f57480a3.datastore.json",
       "observed": "schemas/imposto-predial-e-territorial-urbano-iptu/51899db8-628a-4901-a0e5-e0a9f57480a3.observed.json"
      }
     },
@@ -36086,7 +36122,7 @@
     {
      "id": "ae29c630-77b8-4109-8e1b-02292069f4d5",
      "name": "ITBI 2018 - Imposto sobre a Transmissão de Bens Imóveis",
-     "level": 3,
+     "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/ae32808e-ab98-4fe4-bacf-a72b2ac14551/resource/ae29c630-77b8-4109-8e1b-02292069f4d5/download/itbi-2018-imposto-sobre-a-transmissao-de-bens-imoveis.csv",
      "size": 3035609,
      "queued": false,
@@ -36162,12 +36198,11 @@
        }
       }
      },
-     "drift_events": 0,
+     "drift_events": 1,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
       "declared": "schemas/imposto-sobre-transmissao-de-bens-imoveis-itbi/ae29c630-77b8-4109-8e1b-02292069f4d5.declared.json",
-      "datastore": "schemas/imposto-sobre-transmissao-de-bens-imoveis-itbi/ae29c630-77b8-4109-8e1b-02292069f4d5.datastore.json",
       "observed": "schemas/imposto-sobre-transmissao-de-bens-imoveis-itbi/ae29c630-77b8-4109-8e1b-02292069f4d5.observed.json"
      }
     },
@@ -36742,7 +36777,7 @@
      "name": "Licenciamento Ambiental",
      "level": 4,
      "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/licenciamento_ambiental.csv",
-     "size": 35973674,
+     "size": 36400838,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -36757,8 +36792,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental/resource/46451d7a-412b-40ad-b8d7-31932d6a2c8c"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:00:02+00:00",
-     "rows": 53980,
+     "validated_at": "2026-11-23T14:08:21+00:00",
+     "rows": 54573,
      "schema_kind": "datastore",
      "error": null,
      "encodings": [
@@ -36828,7 +36863,7 @@
      "name": "Licenciamento Sanitário",
      "level": 4,
      "url": "https://dados.recife.pe.gov.br:443/dataset/8535916b-588f-4006-bb1a-5d9c587a92d7/resource/d09900c8-14f2-4dc4-a128-b73a514ec791/download/licenciamento_sanitario.csv",
-     "size": 22455669,
+     "size": 22807670,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -36843,8 +36878,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario/resource/23543184-6785-48f2-bc36-7783865b1f48"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:03:15+00:00",
-     "rows": 36953,
+     "validated_at": "2026-11-23T14:08:23+00:00",
+     "rows": 37632,
      "schema_kind": "datastore",
      "error": null,
      "encodings": [
@@ -36911,7 +36946,7 @@
      "name": "Licenciamento Urbanístico",
      "level": 4,
      "url": "https://dados.recife.pe.gov.br:443/dataset/f79dbcdf-ec99-4f4c-9b84-b33175c35528/resource/39927a3d-3235-436a-9dc8-df7f4ea3b720/download/licenciamento_urbanistico.csv",
-     "size": 64958357,
+     "size": 65821347,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -36926,8 +36961,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico/resource/f6f8b7e4-c13c-429b-af6c-b41f26cab505"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:10:35+00:00",
-     "rows": 118607,
+     "validated_at": "2026-11-23T14:08:27+00:00",
+     "rows": 119891,
      "schema_kind": "datastore",
      "error": null,
      "encodings": [
@@ -71542,6 +71577,119 @@
     "columns_added",
     "delimiter"
    ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "fb65802b-ba52-47bb-9df4-ce5406c7a845",
+   "file": "Diário Oficial 2026",
+   "at": null,
+   "changes": [
+    "fields_added",
+    "types_changed"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "0939e31d-75fe-497e-a966-01dfcb157756",
+   "file": "Diário Oficial 2018",
+   "at": null,
+   "changes": [
+    "fields_added"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "imposto-predial-e-territorial-urbano-iptu",
+   "resource_id": "51899db8-628a-4901-a0e5-e0a9f57480a3",
+   "file": "IPTU - 2017",
+   "at": null,
+   "changes": [
+    "fields_removed",
+    "schema_removed"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "imposto-sobre-transmissao-de-bens-imoveis-itbi",
+   "resource_id": "ae29c630-77b8-4109-8e1b-02292069f4d5",
+   "file": "ITBI 2018 - Imposto sobre a Transmissão de Bens Imóveis",
+   "at": null,
+   "changes": [
+    "fields_removed",
+    "schema_removed"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "resource_id": "832ae42d-0163-45e8-82c1-a4e00a5ec1b6",
+   "file": "Distrito 03",
+   "at": null,
+   "changes": [
+    "fields_removed",
+    "schema_removed"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "fb65802b-ba52-47bb-9df4-ce5406c7a845",
+   "file": "Diário Oficial 2026",
+   "at": "2026-11-23T14:08:52+00:00",
+   "changes": [
+    "columns_added",
+    "columns_removed"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "0939e31d-75fe-497e-a966-01dfcb157756",
+   "file": "Diário Oficial 2018",
+   "at": "2026-11-23T14:08:58+00:00",
+   "changes": [
+    "columns_added",
+    "delimiter"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "33018403-f6f7-4773-b257-b7e95fccba31",
+   "file": "Diário Oficial 2017",
+   "at": "2026-11-23T14:08:59+00:00",
+   "changes": [
+    "columns_added",
+    "delimiter"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "d29bc2a3-fa02-43e4-a18c-8063d6c2fc09",
+   "file": "Diário Oficial 2017 Completo",
+   "at": "2026-11-23T14:09:03+00:00",
+   "changes": [
+    "columns_added",
+    "columns_removed",
+    "delimiter",
+    "distinct_headers"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "ab1c29fe-767a-47d4-a3b4-679a27f89230",
+   "file": "Diário Oficial 2018 Completo",
+   "at": "2026-11-23T14:09:06+00:00",
+   "changes": [
+    "columns_added",
+    "columns_removed",
+    "delimiter",
+    "distinct_headers"
+   ]
   }
  ],
  "similar_names": [
@@ -74898,6 +75046,38 @@
    "gone_total": 1,
    "drift_observed": 1,
    "drift_declared": 41
+  },
+  {
+   "at": "2026-11-23T13:38:22+00:00",
+   "report_at": "2026-11-23T14:09:55+00:00",
+   "commit": "8463b2f",
+   "files": 1081,
+   "read": 1081,
+   "checked": 985,
+   "conform": 420,
+   "l1_rate": 0.4264,
+   "not_downloaded": 0,
+   "levels": [
+    93,
+    3,
+    164,
+    448,
+    373
+   ],
+   "dataset_levels": [
+    22,
+    3,
+    41,
+    81,
+    56
+   ],
+   "fixed": 0,
+   "broken": 2,
+   "new_files": 0,
+   "gone_files": 0,
+   "gone_total": 1,
+   "drift_observed": 6,
+   "drift_declared": 46
   }
  ]
 }
