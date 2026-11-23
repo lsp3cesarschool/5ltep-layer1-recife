@@ -25,3 +25,4 @@
 {"at": "2026-11-16T12:13:58+00:00", "stage": "validate", "run_id": "43864575866", "done": 0, "left": 0, "drift": 0}
 {"at": "2026-11-16T12:15:15+00:00", "stage": "extract-deterministic", "run_id": "43864800513", "processed": 0, "suggested": 0, "llm_needed": 0}
 {"at": "2026-11-16T12:15:16+00:00", "stage": "validate", "run_id": "43864800513", "done": 0, "left": 0, "drift": 0}
+{"at": "2026-11-23T14:07:44+00:00", "stage": "census", "run_id": "45183064306", "datasets": 223, "tables": 1094, "queued": 31, "declared_drift": 5}

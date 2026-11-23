@@ -831,5 +831,143 @@
     "after": ","
    }
   }
+ },
+ {
+  "id": "5b4310b31d39ab2e",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "fb65802b-ba52-47bb-9df4-ce5406c7a845",
+  "resource_name": "Diário Oficial 2026",
+  "changes": {
+   "fields_added": [
+    "edicao"
+   ],
+   "types_changed": {
+    "dataEdicao": {
+     "before": "string",
+     "after": "datetime"
+    }
+   }
+  }
+ },
+ {
+  "id": "26c4ce3f990aec5c",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "0939e31d-75fe-497e-a966-01dfcb157756",
+  "resource_name": "Diário Oficial 2018",
+  "changes": {
+   "fields_added": [
+    "edicao"
+   ]
+  }
+ },
+ {
+  "id": "83ebb76279f41156",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "imposto-predial-e-territorial-urbano-iptu",
+  "resource_id": "51899db8-628a-4901-a0e5-e0a9f57480a3",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "Número do contribuinte",
+    "ano do exercício",
+    "data do cadastramento",
+    "tipo de contribuinte",
+    "CPF/CNPJ mascarado do contribuinte",
+    "logradouro",
+    "numero",
+    "complemento",
+    "bairro",
+    "cidade",
+    "estado",
+    "fração ideal",
+    "AREA TERRENO",
+    "AREA CONSTRUIDA",
+    "área ocupada",
+    "valor do m2 do terreno",
+    "valor do m2 de construção",
+    "ano da construção corrigido",
+    "quantidade de pavimentos",
+    "tipo de uso do imóvel",
+    "tipo de padrão da construção",
+    "fator de obsolescência",
+    "ano e mês de início da contribuição",
+    "valor total do imóvel estimado",
+    "valor cobrado de IPTU",
+    "CEP",
+    "Regime de Tributação do iptu",
+    "Regime de Tributação da trsd",
+    "Tipo de Construção",
+    "Tipo de Empreendimento",
+    "Tipo de Estrutura",
+    "Código Logradouro",
+    "latitude",
+    "longitude",
+    "RPA"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "6e25d2b6875ef432",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "imposto-sobre-transmissao-de-bens-imoveis-itbi",
+  "resource_id": "ae29c630-77b8-4109-8e1b-02292069f4d5",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "logradouro",
+    "numero",
+    "complemento",
+    "valor_avaliacao",
+    "bairro",
+    "cidade",
+    "uf",
+    "ano_construcao",
+    "area_terreno",
+    "area_construida",
+    "fracao_ideal",
+    "padrao_acabamento",
+    "tipo_construcao",
+    "tipo_ocupacao",
+    "data_transacao",
+    "estado_conservacao",
+    "tipo_imovel",
+    "sfh",
+    "cod_logradouro",
+    "latitude",
+    "longitude",
+    "ano",
+    "Distrito"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "b47849de470cd273",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+  "resource_id": "832ae42d-0163-45e8-82c1-a4e00a5ec1b6",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "distrito",
+    "unidade",
+    "classe",
+    "apresentacao",
+    "tipo_produto",
+    "codigo_produto",
+    "produto",
+    "cadum",
+    "quantidade"
+   ],
+   "schema_removed": true
+  }
  }
 ]

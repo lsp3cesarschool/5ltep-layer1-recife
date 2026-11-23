@@ -7,8 +7,8 @@
   },
   {
    "name": "dataEdicao",
-   "type": "string",
-   "declaredType": "text"
+   "type": "datetime",
+   "declaredType": "timestamp"
   },
   {
    "name": "ano",
@@ -29,6 +29,11 @@
    "name": "download",
    "type": "string",
    "declaredType": "text"
+  },
+  {
+   "name": "edicao",
+   "type": "number",
+   "declaredType": "numeric"
   }
  ],
  "x5ltep": {
