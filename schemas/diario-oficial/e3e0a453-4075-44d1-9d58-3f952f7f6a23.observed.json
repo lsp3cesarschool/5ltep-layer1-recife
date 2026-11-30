@@ -30,14 +30,19 @@
    "name": "download",
    "type": "string",
    "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "edicao",
+   "type": "integer",
+   "sampleEmptyShare": 0.0
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-16T12:10:45+00:00",
-  "sha256": "2ca9d13b1cb17618f0e466e2b7193b1a973676b027dfe3177f8b6b991a84d544",
+  "observed_at": "2026-11-30T14:46:28+00:00",
+  "sha256": "bffd1b529d169dfa31af20f93a278b08a85c31f9bc2596af781d45d332fad917",
   "encoding": "utf-8",
-  "delimiter": ";",
+  "delimiter": ",",
   "sample_rows": 171,
   "tables": 1,
   "distinct_headers": 1

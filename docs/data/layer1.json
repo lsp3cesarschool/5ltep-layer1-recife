@@ -5,43 +5,43 @@
    "name": "Recife",
    "title": "Recife open data portal (Dados Recife)"
   },
-  "generated_at": "2026-11-23T14:09:55+00:00",
-  "census_at": "2026-11-23T13:38:22+00:00",
+  "generated_at": "2026-11-30T14:48:03+00:00",
+  "census_at": "2026-11-30T14:19:59+00:00",
   "datasets": {
    "total": 223,
    "with_tables": 203,
    "by_level": {
-    "0": 22,
+    "0": 23,
     "1": 3,
-    "2": 41,
-    "3": 81,
+    "2": 39,
+    "3": 82,
     "4": 56
    }
   },
   "tables": {
-   "total": 1081,
+   "total": 1087,
    "by_level": {
-    "0": 93,
+    "0": 94,
     "1": 3,
-    "2": 164,
-    "3": 448,
-    "4": 373
+    "2": 162,
+    "3": 459,
+    "4": 369
    },
-   "validated": 1081,
-   "validation_coverage": 1.0,
-   "errors": 0,
+   "validated": 1086,
+   "validation_coverage": 0.9991,
+   "errors": 1,
    "queue_remaining": 0,
-   "declared_gb": 42.79,
-   "size_unknown": 0,
+   "declared_gb": 42.8,
+   "size_unknown": 1,
    "by_format": {
     "csv": {
-     "files": 1012,
-     "gb": 24.13,
-     "size_unknown": 0
+     "files": 1017,
+     "gb": 24.17,
+     "size_unknown": 1
     },
     "zip": {
-     "files": 61,
-     "gb": 18.66,
+     "files": 62,
+     "gb": 18.63,
      "size_unknown": 0
     },
     "ods": {
@@ -63,34 +63,38 @@
    "queue_gb": 0.0,
    "queue_largest": []
   },
-  "verifiable": 985,
-  "conformant": 420,
-  "l1_rate": 0.4264,
+  "verifiable": 989,
+  "conformant": 416,
+  "l1_rate": 0.4206,
   "l1_pass": false,
   "drift": {
-   "observed": 6,
-   "declared": 46,
-   "files_with_baseline": 1076,
+   "observed": 16,
+   "declared": 59,
+   "files_with_baseline": 1083,
    "first_baseline_at": "2026-10-03T16:07:23+00:00",
-   "last_observed_at": "2026-11-23T14:09:13+00:00"
+   "last_observed_at": "2026-11-30T14:47:14+00:00"
   },
   "coverage": {
-   "files": 1081,
-   "read": 1081,
+   "files": 1087,
+   "read": 1085,
    "empty": 0,
-   "not_tabular": 0,
+   "not_tabular": 1,
    "too_large": 0,
-   "not_downloaded": 0,
+   "not_downloaded": 1,
    "pending": 0,
-   "not_downloaded_by_reason": {},
-   "not_downloaded_by_host": {},
+   "not_downloaded_by_reason": {
+    "other": 1
+   },
+   "not_downloaded_by_host": {
+    "other · dados.recife.pe.gov.br": 1
+   },
    "read_without_schema": 96,
-   "checked": 985,
-   "conform": 420,
-   "fail_missing_fields": 276,
-   "fail_undeclared_columns": 409,
-   "fail_cells_over_limit": 375,
-   "fail_only_cells": 144
+   "checked": 989,
+   "conform": 416,
+   "fail_missing_fields": 280,
+   "fail_undeclared_columns": 420,
+   "fail_cells_over_limit": 387,
+   "fail_only_cells": 141
   },
   "not_tables": {
    "count": 13,
@@ -191,35 +195,35 @@
   },
   "network": {
    "total": {
-    "files": 1081,
-    "failed_files": 0,
-    "gb": 42.79,
-    "minutes": 240.9,
+    "files": 1087,
+    "failed_files": 1,
+    "gb": 42.77,
+    "minutes": 241.0,
     "end_to_end_mb_s": 2.96,
-    "zip_download_mb_s": 10.32,
+    "zip_download_mb_s": 10.2,
     "first_byte_s_median": 0.76,
     "network_share": 0.828,
-    "network_mb_s": 3.58,
+    "network_mb_s": 3.57,
     "request_failures": {}
    },
    "by_host": {
     "dados.recife.pe.gov.br": {
-     "files": 1081,
-     "failed_files": 0,
-     "gb": 42.79,
-     "minutes": 240.9,
+     "files": 1087,
+     "failed_files": 1,
+     "gb": 42.77,
+     "minutes": 241.0,
      "end_to_end_mb_s": 2.96,
-     "zip_download_mb_s": 10.32,
+     "zip_download_mb_s": 10.2,
      "first_byte_s_median": 0.76,
      "network_share": 0.828,
-     "network_mb_s": 3.58,
+     "network_mb_s": 3.57,
      "request_failures": {}
     }
    }
   },
   "schema_sources": {
    "datastore": 201,
-   "declared": 781,
+   "declared": 785,
    "extracted": 3
   },
   "conformance_by_source": {
@@ -229,9 +233,9 @@
     "l1_rate": 0.9005
    },
    "declared": {
-    "verifiable": 781,
-    "conformant": 239,
-    "l1_rate": 0.306
+    "verifiable": 785,
+    "conformant": 235,
+    "l1_rate": 0.2994
    },
    "extracted": {
     "verifiable": 3,
@@ -263,11 +267,11 @@
     "naming_another_dataset": 50
    },
    "links": {
-    "tables": 1094,
+    "tables": 1100,
     "by_method": {
-     "header": 702,
-     "none": 274,
-     "name": 75,
+     "header": 705,
+     "none": 275,
+     "name": 77,
      "declared-id": 43
     },
     "fields_listed_in_description": 0
@@ -303,16 +307,16 @@
     "date_fields_with_declared_format": 0.0369
    },
    "files_vs_dictionaries": {
-    "checked": 985,
-    "with_declared_fields_missing": 276,
-    "with_undeclared_columns": 409,
-    "with_spelling_differences": 138,
-    "with_similar_names": 170,
-    "similar_names": 316,
-    "declared_fields_missing": 2354,
+    "checked": 989,
+    "with_declared_fields_missing": 280,
+    "with_undeclared_columns": 420,
+    "with_spelling_differences": 142,
+    "with_similar_names": 172,
+    "similar_names": 321,
+    "declared_fields_missing": 2394,
     "formats_inferred_from_data": {
-     "format": 748,
-     "decimalChar": 360,
+     "format": 747,
+     "decimalChar": 364,
      "type": 22
     }
    },
@@ -326,32 +330,34 @@
     "results_copied": 0
    },
    "files": {
-    "validated": 1081,
+    "validated": 1085,
     "encodings": {
-     "utf-8": 1015,
-     "cp1252": 35,
-     "utf-8-sig": 2
+     "utf-8": 1016,
+     "cp1252": 36,
+     "utf-8-sig": 3
     },
     "delimiters": {
-     ";": 1013,
-     ",": 33,
+     ";": 1010,
+     ",": 40,
      "\t": 6
     },
-    "with_decode_errors": 12,
+    "with_decode_errors": 7,
     "with_ragged_rows": 18,
     "zips_with_several_headers": 55,
-    "with_columns_without_name": 38,
-    "not_tabular": 0,
+    "with_columns_without_name": 37,
+    "not_tabular": 1,
     "not_tables": 13,
     "formats": {
-     "csv": 1040,
+     "csv": 1044,
      "xlsx": 15,
      "json": 12,
      "xml": 16,
      "ods": 3,
      "xls": 33
     },
-    "unreachable_by_reason": {}
+    "unreachable_by_reason": {
+     "other": 1
+    }
    },
    "pdf_extraction": {
     "pdf_dictionaries_linked": 18,
@@ -377,11 +383,11 @@
     }
    },
    "delivery": {
-    "probed_at": "2026-11-23T13:38:22+00:00",
+    "probed_at": "2026-11-30T14:19:59+00:00",
     "hosts": {
      "dados.recife.pe.gov.br": {
-      "linked": 1081,
-      "files": 1081,
+      "linked": 1087,
+      "files": 1085,
       "served_by": [
        "ckan-storage-download.app.emprel.gov.br"
       ],
@@ -392,13 +398,13 @@
       "range": "ignored",
       "with_etag": 0,
       "with_last_modified": 0,
-      "without_validator": 1081,
+      "without_validator": 1085,
       "without_length": 0,
-      "of": 1081,
-      "generic_type": 1081,
-      "typed": 1081,
+      "of": 1085,
+      "generic_type": 1085,
+      "typed": 1085,
       "content_types": {
-       "application/octet-stream": 1081
+       "application/octet-stream": 1085
       },
       "broken_links": 0,
       "redirect_loops": 0
@@ -414,14 +420,14 @@
      {
       "id": "validators",
       "host": "dados.recife.pe.gov.br",
-      "n": 1081,
-      "of": 1081
+      "n": 1085,
+      "of": 1085
      },
      {
       "id": "media-type",
       "host": "dados.recife.pe.gov.br",
-      "n": 1081,
-      "of": 1081,
+      "n": 1085,
+      "of": 1085,
       "types": [
        "application/octet-stream"
       ]
@@ -28056,26 +28062,26 @@
    "title": "Diário Oficial",
    "organization": "Secretaria de Governo e Participação Social",
    "url": "https://dados.recife.pe.gov.br/dataset/diario-oficial",
-   "level": 2,
+   "level": 0,
    "dictionaries": [
     {
-     "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+     "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
      "format": "JSON",
      "kind": "machine",
      "readable": true,
      "error_kind": null,
-     "linked": 18,
-     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+     "linked": 22,
+     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
      "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
     },
     {
-     "name": "Dicionário de Dados do Diário Oficial até 2016",
+     "name": "Dicionário de Dados do Diário Oficial até 2015",
      "format": "JSON",
      "kind": "machine",
      "readable": true,
      "error_kind": null,
-     "linked": 15,
-     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+     "linked": 12,
+     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
      "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
     }
    ],
@@ -28085,23 +28091,23 @@
      "name": "Diário Oficial 2026",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/fb65802b-ba52-47bb-9df4-ce5406c7a845/download/diario-oficial-2026.csv",
-     "size": 27487,
+     "size": 30377,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:08:52+00:00",
-     "rows": 135,
+     "validated_at": "2026-11-30T14:46:59+00:00",
+     "rows": 137,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -28121,11 +28127,11 @@
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 135
+        "maxLength": 137
        }
       }
      },
-     "drift_events": 2,
+     "drift_events": 3,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -28139,23 +28145,23 @@
      "name": "Diário Oficial 2026 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/5a489776-3ab8-45c7-9ca1-725aa6ac0876/download/diario-oficial-2026-completo.zip",
-     "size": 42315345,
+     "size": 43855231,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "header",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:08:57+00:00",
-     "rows": 136,
+     "validated_at": "2026-11-30T14:47:04+00:00",
+     "rows": 139,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -28164,7 +28170,7 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.018657,
+      "error_rate": 0.166667,
       "missing": [
        "ano",
        "dataEdicao",
@@ -28187,7 +28193,7 @@
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 15
+        "maxLength": 137
        }
       }
      },
@@ -28204,22 +28210,22 @@
      "name": "Diário Oficial 2025",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/06708c01-80b7-4814-a774-4e7a7418c8ac/download/diario-oficial-2025.csv",
-     "size": 33103,
+     "size": 37133,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:10:35+00:00",
+     "validated_at": "2026-11-30T14:46:15+00:00",
      "rows": 165,
      "schema_kind": "declared",
      "error": null,
@@ -28229,10 +28235,10 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.006061,
+      "error_rate": 0.166667,
       "missing": [],
       "undeclared": [
-       ""
+       "edicao"
       ],
       "spelling": {},
       "similar_names": {},
@@ -28240,11 +28246,11 @@
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 6
+        "maxLength": 165
        }
       }
      },
-     "drift_events": 3,
+     "drift_events": 5,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -28258,22 +28264,22 @@
      "name": "Diário Oficial 2025 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/78d671d6-0e28-415d-be89-d197dbf401a4/download/diario-oficial-2025-completo.zip",
-     "size": 52425395,
+     "size": 51748884,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "header",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:10:38+00:00",
+     "validated_at": "2026-11-30T14:46:20+00:00",
      "rows": 167,
      "schema_kind": "declared",
      "error": null,
@@ -28283,7 +28289,7 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.006061,
+      "error_rate": 0.166667,
       "missing": [
        "ano",
        "dataEdicao",
@@ -28306,7 +28312,7 @@
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 6
+        "maxLength": 165
        }
       }
      },
@@ -28321,24 +28327,24 @@
     {
      "id": "49e49892-8598-49c1-8630-6e61b16299e7",
      "name": "Diário Oficial 2024",
-     "level": 4,
+     "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/49e49892-8598-49c1-8630-6e61b16299e7/download/diario-oficial-2024.csv",
-     "size": 34241,
+     "size": 41425,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:10:39+00:00",
+     "validated_at": "2026-11-30T14:46:21+00:00",
      "rows": 182,
      "schema_kind": "declared",
      "error": null,
@@ -28347,21 +28353,23 @@
      ],
      "distinct_headers": 1,
      "conformance": {
-      "pass": true,
-      "error_rate": 0.008242,
+      "pass": false,
+      "error_rate": 0.166667,
       "missing": [],
-      "undeclared": [],
+      "undeclared": [
+       "edicao"
+      ],
       "spelling": {},
       "similar_names": {},
       "declared_fields": 6,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 9
+        "maxLength": 182
        }
       }
      },
-     "drift_events": 2,
+     "drift_events": 4,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -28375,23 +28383,23 @@
      "name": "Diário Oficial 2024 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/5bd39b23-fb66-4a48-b9ae-94dac73f168d/download/diario-oficial-2024-completo.zip",
-     "size": 84633669,
+     "size": 41914303,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "header",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:10:44+00:00",
-     "rows": 368,
+     "validated_at": "2026-11-30T14:46:25+00:00",
+     "rows": 184,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -28400,7 +28408,7 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.008242,
+      "error_rate": 0.166667,
       "missing": [
        "ano",
        "dataEdicao",
@@ -28423,11 +28431,11 @@
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 18
+        "maxLength": 182
        }
       }
      },
-     "drift_events": 1,
+     "drift_events": 2,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -28438,24 +28446,24 @@
     {
      "id": "e3e0a453-4075-44d1-9d58-3f952f7f6a23",
      "name": "Diário Oficial 2023",
-     "level": 4,
+     "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/e3e0a453-4075-44d1-9d58-3f952f7f6a23/download/diario-oficial-2023.csv",
-     "size": 31999,
+     "size": 38743,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:10:45+00:00",
+     "validated_at": "2026-11-30T14:46:28+00:00",
      "rows": 171,
      "schema_kind": "declared",
      "error": null,
@@ -28464,21 +28472,23 @@
      ],
      "distinct_headers": 1,
      "conformance": {
-      "pass": true,
-      "error_rate": 0.006823,
+      "pass": false,
+      "error_rate": 0.166667,
       "missing": [],
-      "undeclared": [],
+      "undeclared": [
+       "edicao"
+      ],
       "spelling": {},
       "similar_names": {},
       "declared_fields": 6,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 7
+        "maxLength": 171
        }
       }
      },
-     "drift_events": 2,
+     "drift_events": 4,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -28492,22 +28502,22 @@
      "name": "Diário Oficial 2023 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/ab5068fa-5372-4eea-952e-8557ac2f7059/download/diario-oficial-2023-completo.zip",
-     "size": 48629029,
+     "size": 48521363,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "header",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:10:48+00:00",
+     "validated_at": "2026-11-30T14:46:32+00:00",
      "rows": 173,
      "schema_kind": "declared",
      "error": null,
@@ -28517,7 +28527,7 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.006823,
+      "error_rate": 0.166667,
       "missing": [
        "ano",
        "dataEdicao",
@@ -28540,7 +28550,7 @@
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 7
+        "maxLength": 171
        }
       }
      },
@@ -28555,24 +28565,24 @@
     {
      "id": "ceeedc40-3b52-42ad-b958-ffba048b8843",
      "name": "Diário Oficial 2022",
-     "level": 4,
+     "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/ceeedc40-3b52-42ad-b958-ffba048b8843/download/diario-oficial-2022.csv",
-     "size": 37241,
+     "size": 44917,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:10:49+00:00",
+     "validated_at": "2026-11-30T14:46:33+00:00",
      "rows": 194,
      "schema_kind": "declared",
      "error": null,
@@ -28581,21 +28591,23 @@
      ],
      "distinct_headers": 1,
      "conformance": {
-      "pass": true,
-      "error_rate": 0.00945,
+      "pass": false,
+      "error_rate": 0.166667,
       "missing": [],
-      "undeclared": [],
+      "undeclared": [
+       "edicao"
+      ],
       "spelling": {},
       "similar_names": {},
       "declared_fields": 6,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 11
+        "maxLength": 194
        }
       }
      },
-     "drift_events": 2,
+     "drift_events": 4,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -28609,22 +28621,22 @@
      "name": "Diário Oficial 2022 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/df507523-10a9-4921-b14b-ed260f68b4e3/download/diario-oficial-2022-completo.zip",
-     "size": 56549922,
+     "size": 56193359,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "header",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:10:53+00:00",
+     "validated_at": "2026-11-30T14:46:39+00:00",
      "rows": 196,
      "schema_kind": "declared",
      "error": null,
@@ -28634,7 +28646,7 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.00945,
+      "error_rate": 0.166667,
       "missing": [
        "ano",
        "dataEdicao",
@@ -28657,7 +28669,7 @@
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 11
+        "maxLength": 194
        }
       }
      },
@@ -28674,22 +28686,22 @@
      "name": "Diário Oficial 2021",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/53e4b83a-e7ea-4a5b-bab9-39a0c76926ac/download/diario-oficial-2021.csv",
-     "size": 32523,
+     "size": 39316,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:10:56+00:00",
+     "validated_at": "2026-11-30T14:46:40+00:00",
      "rows": 172,
      "schema_kind": "declared",
      "error": null,
@@ -28699,20 +28711,22 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.010659,
+      "error_rate": 0.166667,
       "missing": [],
-      "undeclared": [],
+      "undeclared": [
+       "edicao"
+      ],
       "spelling": {},
       "similar_names": {},
       "declared_fields": 6,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 11
+        "maxLength": 172
        }
       }
      },
-     "drift_events": 2,
+     "drift_events": 4,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -28726,33 +28740,32 @@
      "name": "Diário Oficial 2021 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/2bfcdcbb-30db-47be-b7ee-97420159cc67/download/diario-oficial-2021-completo.zip",
-     "size": 50719782,
+     "size": 50503895,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "header",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:01+00:00",
+     "validated_at": "2026-11-30T14:46:45+00:00",
      "rows": 174,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
-      "cp1252",
       "utf-8"
      ],
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.011628,
+      "error_rate": 0.166667,
       "missing": [
        "ano",
        "dataEdicao",
@@ -28775,11 +28788,11 @@
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 12
+        "maxLength": 172
        }
       }
      },
-     "drift_events": 1,
+     "drift_events": 2,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -28792,23 +28805,23 @@
      "name": "Diário Oficial 2020",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/081b4049-bfe5-4872-b4c2-fa2e12780442/download/diario-oficial-2020.csv",
-     "size": 34085,
+     "size": 41673,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:02+00:00",
-     "rows": 165,
+     "validated_at": "2026-11-30T14:46:46+00:00",
+     "rows": 168,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -28817,23 +28830,25 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.075758,
+      "error_rate": 0.167659,
       "missing": [],
-      "undeclared": [],
+      "undeclared": [
+       "edicao"
+      ],
       "spelling": {},
       "similar_names": {},
       "declared_fields": 6,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 74
+        "maxLength": 168
        },
        "file": {
         "maxLength": 1
        }
       }
      },
-     "drift_events": 2,
+     "drift_events": 4,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -28847,23 +28862,23 @@
      "name": "Diário Oficial 2020 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/e4a171fa-1489-4b9a-af09-3d61c541e36d/download/diario-oficial-2020-completo.zip",
-     "size": 45119376,
+     "size": 47184716,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "header",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:05+00:00",
-     "rows": 167,
+     "validated_at": "2026-11-30T14:46:52+00:00",
+     "rows": 170,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -28872,7 +28887,7 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.075758,
+      "error_rate": 0.167659,
       "missing": [
        "ano",
        "dataEdicao",
@@ -28895,7 +28910,7 @@
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 74
+        "maxLength": 168
        },
        "file": {
         "maxLength": 1
@@ -28913,24 +28928,24 @@
     {
      "id": "dad55da6-d905-4d6a-a9e8-2c8d157c428e",
      "name": "Diário Oficial 2019",
-     "level": 4,
+     "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/dad55da6-d905-4d6a-a9e8-2c8d157c428e/download/diario-oficial-2019.csv",
-     "size": 29219,
+     "size": 35946,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:38+00:00",
+     "validated_at": "2026-11-30T14:46:52+00:00",
      "rows": 155,
      "schema_kind": "declared",
      "error": null,
@@ -28939,17 +28954,23 @@
      ],
      "distinct_headers": 1,
      "conformance": {
-      "pass": true,
-      "error_rate": 0.0,
+      "pass": false,
+      "error_rate": 0.166667,
       "missing": [],
-      "undeclared": [],
+      "undeclared": [
+       "edicao"
+      ],
       "spelling": {},
       "similar_names": {},
       "declared_fields": 6,
       "inferred_formats": {},
-      "errors_by_field": {}
+      "errors_by_field": {
+       "download": {
+        "maxLength": 155
+       }
+      }
      },
-     "drift_events": 2,
+     "drift_events": 4,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -28963,23 +28984,23 @@
      "name": "Diário Oficial 2019 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/aec03057-2861-4fac-b3d3-fcaadaadb1ff/download/diario-oficial-2019-completo.zip",
-     "size": 61460787,
+     "size": 45779603,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "header",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:53+00:00",
-     "rows": 312,
+     "validated_at": "2026-11-30T14:46:58+00:00",
+     "rows": 157,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -28988,7 +29009,7 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.0,
+      "error_rate": 0.166667,
       "missing": [
        "ano",
        "dataEdicao",
@@ -29009,9 +29030,13 @@
       "similar_names": {},
       "declared_fields": 6,
       "inferred_formats": {},
-      "errors_by_field": {}
+      "errors_by_field": {
+       "download": {
+        "maxLength": 155
+       }
+      }
      },
-     "drift_events": 1,
+     "drift_events": 2,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -29024,22 +29049,22 @@
      "name": "Diário Oficial 2018",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/0939e31d-75fe-497e-a966-01dfcb157756/download/diario-oficial-2018.csv",
-     "size": 29995,
+     "size": 33584,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:08:58+00:00",
+     "validated_at": "2026-11-30T14:47:05+00:00",
      "rows": 145,
      "schema_kind": "declared",
      "error": null,
@@ -29078,22 +29103,22 @@
      "name": "Diário Oficial 2018 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/ab1c29fe-767a-47d4-a3b4-679a27f89230/download/diario-oficial-2018-completo.zip",
-     "size": 37623495,
+     "size": 37437899,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
-      "method": "name",
+      "method": "header",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
-      "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
+      "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:09:06+00:00",
+     "validated_at": "2026-11-30T14:46:00+00:00",
      "rows": 147,
      "schema_kind": "declared",
      "error": null,
@@ -29103,37 +29128,34 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.0,
+      "error_rate": 0.166667,
       "missing": [
        "ano",
-       "caderno",
-       "conteudo",
-       "conteudo_ordem",
-       "data",
-       "edicao",
-       "responsavel",
-       "secao",
-       "titulo"
+       "dataEdicao",
+       "download",
+       "file",
+       "id",
+       "nome"
       ],
       "undeclared": [
        "content",
        "contentType",
-       "dataEdicao",
        "doc",
-       "download",
-       "file",
-       "id",
+       "edicao",
        "int",
-       "lst",
-       "nome"
+       "lst"
       ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 9,
+      "declared_fields": 6,
       "inferred_formats": {},
-      "errors_by_field": {}
+      "errors_by_field": {
+       "download": {
+        "maxLength": 145
+       }
+      }
      },
-     "drift_events": 2,
+     "drift_events": 3,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -29146,22 +29168,22 @@
      "name": "Diário Oficial 2017",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/33018403-f6f7-4773-b257-b7e95fccba31/download/diario-oficial-2017.csv",
-     "size": 30875,
+     "size": 34279,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:08:59+00:00",
+     "validated_at": "2026-11-30T14:47:06+00:00",
      "rows": 148,
      "schema_kind": "declared",
      "error": null,
@@ -29186,7 +29208,7 @@
        }
       }
      },
-     "drift_events": 2,
+     "drift_events": 3,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -29200,22 +29222,22 @@
      "name": "Diário Oficial 2017 Completo",
      "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/d29bc2a3-fa02-43e4-a18c-8063d6c2fc09/download/diario-oficial-2017-completo.zip",
-     "size": 35653599,
+     "size": 35489144,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
-      "method": "name",
+      "method": "header",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
-      "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
+      "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:09:03+00:00",
+     "validated_at": "2026-11-30T14:45:56+00:00",
      "rows": 150,
      "schema_kind": "declared",
      "error": null,
@@ -29225,37 +29247,34 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.0,
+      "error_rate": 0.166667,
       "missing": [
        "ano",
-       "caderno",
-       "conteudo",
-       "conteudo_ordem",
-       "data",
-       "edicao",
-       "responsavel",
-       "secao",
-       "titulo"
+       "dataEdicao",
+       "download",
+       "file",
+       "id",
+       "nome"
       ],
       "undeclared": [
        "content",
        "contentType",
-       "dataEdicao",
        "doc",
-       "download",
-       "file",
-       "id",
+       "edicao",
        "int",
-       "lst",
-       "nome"
+       "lst"
       ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 9,
+      "declared_fields": 6,
       "inferred_formats": {},
-      "errors_by_field": {}
+      "errors_by_field": {
+       "download": {
+        "maxLength": 148
+       }
+      }
      },
-     "drift_events": 2,
+     "drift_events": 3,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
@@ -29264,27 +29283,27 @@
      }
     },
     {
-     "id": "0cbc93d4-fe60-46db-9620-efdcda7c4e18",
+     "id": "00bb8964-fbf5-48a4-8405-e5f6712c5fa3",
      "name": "Diário Oficial 2016",
      "level": 3,
-     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/0cbc93d4-fe60-46db-9620-efdcda7c4e18/download/diario-oficial-2016.csv",
-     "size": 23321952,
+     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/00bb8964-fbf5-48a4-8405-e5f6712c5fa3/download/diario-oficial-2016.csv",
+     "size": 33867,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
-      "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
+      "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-16T12:11:07+00:00",
-     "rows": 3979,
+     "validated_at": "2026-11-30T14:38:54+00:00",
+     "rows": 146,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -29293,36 +29312,62 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.103935,
+      "error_rate": 0.166667,
       "missing": [],
-      "undeclared": [],
+      "undeclared": [
+       "edicao"
+      ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 9,
-      "inferred_formats": {
-       "data": {
-        "format": "%Y-%m-%d"
-       }
-      },
+      "declared_fields": 6,
+      "inferred_formats": {},
       "errors_by_field": {
-       "responsavel": {
-        "maxLength": 2856
-       },
-       "secao": {
-        "maxLength": 97
-       },
-       "titulo": {
-        "maxLength": 769
+       "download": {
+        "maxLength": 146
        }
       }
      },
-     "drift_events": 1,
+     "drift_events": 0,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
-      "declared": "schemas/diario-oficial/0cbc93d4-fe60-46db-9620-efdcda7c4e18.declared.json",
-      "datastore": "schemas/diario-oficial/0cbc93d4-fe60-46db-9620-efdcda7c4e18.datastore.json",
-      "observed": "schemas/diario-oficial/0cbc93d4-fe60-46db-9620-efdcda7c4e18.observed.json"
+      "declared": "schemas/diario-oficial/00bb8964-fbf5-48a4-8405-e5f6712c5fa3.declared.json",
+      "datastore": "schemas/diario-oficial/00bb8964-fbf5-48a4-8405-e5f6712c5fa3.datastore.json",
+      "observed": "schemas/diario-oficial/00bb8964-fbf5-48a4-8405-e5f6712c5fa3.observed.json"
+     }
+    },
+    {
+     "id": "e2c0277d-7b74-4807-b614-fbcbbeba7597",
+     "name": "Diário Oficial 2016 Completo",
+     "level": 2,
+     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/e2c0277d-7b74-4807-b614-fbcbbeba7597/download/diario-oficial-2016-completo.zip",
+     "size": 25860792,
+     "queued": false,
+     "copy_of": null,
+     "copy_failed": false,
+     "sampled": false,
+     "dictionary": {
+      "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
+      "format": "JSON",
+      "method": "header",
+      "readable": true,
+      "error_kind": null,
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
+      "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
+     },
+     "status": "error",
+     "validated_at": null,
+     "rows": null,
+     "schema_kind": "declared",
+     "error": "ProtocolError: (…, IncompleteRead(22953446 bytes read, 2907346 more expected))",
+     "encodings": null,
+     "distinct_headers": null,
+     "conformance": null,
+     "drift_events": 0,
+     "not_a_table": false,
+     "distributions": [],
+     "schema_files": {
+      "declared": "schemas/diario-oficial/e2c0277d-7b74-4807-b614-fbcbbeba7597.declared.json"
      }
     },
     {
@@ -29336,12 +29381,12 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial até 2015",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
@@ -29398,12 +29443,12 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial até 2015",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
@@ -29460,12 +29505,12 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial até 2015",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
@@ -29522,12 +29567,12 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial até 2015",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
@@ -29581,12 +29626,12 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial até 2015",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
@@ -29640,12 +29685,12 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial até 2015",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
@@ -29702,12 +29747,12 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial até 2015",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
@@ -29764,12 +29809,12 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial até 2015",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
@@ -29826,12 +29871,12 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial até 2015",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
@@ -29888,12 +29933,12 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial até 2015",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
@@ -29950,12 +29995,12 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial até 2015",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
@@ -30012,12 +30057,12 @@
      "copy_failed": false,
      "sampled": false,
      "dictionary": {
-      "name": "Dicionário de Dados do Diário Oficial até 2016",
+      "name": "Dicionário de Dados do Diário Oficial até 2015",
       "format": "JSON",
       "method": "declared-id",
       "readable": true,
       "error_kind": null,
-      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
      "status": "ok",
@@ -30059,6 +30104,30 @@
       "datastore": "schemas/diario-oficial/27861405-af21-4a6d-8ae8-52614eec01ae.datastore.json",
       "observed": "schemas/diario-oficial/27861405-af21-4a6d-8ae8-52614eec01ae.observed.json"
      }
+    },
+    {
+     "id": "20e22135-1bc3-48e2-b875-970f5bd46dec",
+     "name": "Diário Oficial ${ano_atual} Completo",
+     "level": 0,
+     "url": "https://dados.recife.pe.gov.br/dataset/diario-oficial",
+     "size": null,
+     "queued": false,
+     "copy_of": null,
+     "copy_failed": false,
+     "sampled": false,
+     "dictionary": null,
+     "status": "not-tabular",
+     "validated_at": "2026-11-30T14:45:40+00:00",
+     "rows": null,
+     "schema_kind": null,
+     "error": "the link returns an HTML page, not a table",
+     "encodings": null,
+     "distinct_headers": null,
+     "conformance": null,
+     "drift_events": 0,
+     "not_a_table": false,
+     "distributions": [],
+     "schema_files": {}
     }
    ]
   },
@@ -31008,7 +31077,7 @@
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
    "organization": "Secretaria de Saúde",
    "url": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-   "level": 2,
+   "level": 3,
    "dictionaries": [
     {
      "name": "Dicionário de Dados do estoque de medicamentos",
@@ -31042,7 +31111,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:09:07+00:00",
+     "validated_at": "2026-11-30T14:47:08+00:00",
      "rows": 4604,
      "schema_kind": "declared",
      "error": null,
@@ -31101,7 +31170,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:09:08+00:00",
+     "validated_at": "2026-11-30T14:47:08+00:00",
      "rows": 5141,
      "schema_kind": "declared",
      "error": null,
@@ -31143,7 +31212,7 @@
     {
      "id": "832ae42d-0163-45e8-82c1-a4e00a5ec1b6",
      "name": "Distrito 03",
-     "level": 2,
+     "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/832ae42d-0163-45e8-82c1-a4e00a5ec1b6/download/medicamentos_distrito03.csv",
      "size": 548559,
      "queued": false,
@@ -31160,7 +31229,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:09:09+00:00",
+     "validated_at": "2026-11-30T14:47:09+00:00",
      "rows": 4305,
      "schema_kind": "declared",
      "error": null,
@@ -31195,6 +31264,7 @@
      "distributions": [],
      "schema_files": {
       "declared": "schemas/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/832ae42d-0163-45e8-82c1-a4e00a5ec1b6.declared.json",
+      "datastore": "schemas/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/832ae42d-0163-45e8-82c1-a4e00a5ec1b6.datastore.json",
       "observed": "schemas/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/832ae42d-0163-45e8-82c1-a4e00a5ec1b6.observed.json"
      }
     },
@@ -31218,7 +31288,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:09:10+00:00",
+     "validated_at": "2026-11-30T14:47:10+00:00",
      "rows": 5720,
      "schema_kind": "declared",
      "error": null,
@@ -31277,7 +31347,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:09:10+00:00",
+     "validated_at": "2026-11-30T14:47:11+00:00",
      "rows": 6277,
      "schema_kind": "declared",
      "error": null,
@@ -31336,7 +31406,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:09:11+00:00",
+     "validated_at": "2026-11-30T14:47:12+00:00",
      "rows": 4457,
      "schema_kind": "declared",
      "error": null,
@@ -31395,7 +31465,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:09:12+00:00",
+     "validated_at": "2026-11-30T14:47:12+00:00",
      "rows": 5801,
      "schema_kind": "declared",
      "error": null,
@@ -31454,7 +31524,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:09:13+00:00",
+     "validated_at": "2026-11-30T14:47:14+00:00",
      "rows": 6511,
      "schema_kind": "declared",
      "error": null,
@@ -34062,7 +34132,7 @@
     {
      "id": "51899db8-628a-4901-a0e5-e0a9f57480a3",
      "name": "IPTU - 2017",
-     "level": 2,
+     "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/4a82b8b9-66a1-441c-aece-dfdf1dbbf994/resource/51899db8-628a-4901-a0e5-e0a9f57480a3/download/iptu-2017.csv",
      "size": 326330504,
      "queued": false,
@@ -34169,6 +34239,7 @@
      "distributions": [],
      "schema_files": {
       "declared": "schemas/imposto-predial-e-territorial-urbano-iptu/51899db8-628a-4901-a0e5-e0a9f57480a3.declared.json",
+      "datastore": "schemas/imposto-predial-e-territorial-urbano-iptu/51899db8-628a-4901-a0e5-e0a9f57480a3.datastore.json",
       "observed": "schemas/imposto-predial-e-territorial-urbano-iptu/51899db8-628a-4901-a0e5-e0a9f57480a3.observed.json"
      }
     },
@@ -36122,7 +36193,7 @@
     {
      "id": "ae29c630-77b8-4109-8e1b-02292069f4d5",
      "name": "ITBI 2018 - Imposto sobre a Transmissão de Bens Imóveis",
-     "level": 2,
+     "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/ae32808e-ab98-4fe4-bacf-a72b2ac14551/resource/ae29c630-77b8-4109-8e1b-02292069f4d5/download/itbi-2018-imposto-sobre-a-transmissao-de-bens-imoveis.csv",
      "size": 3035609,
      "queued": false,
@@ -36203,6 +36274,7 @@
      "distributions": [],
      "schema_files": {
       "declared": "schemas/imposto-sobre-transmissao-de-bens-imoveis-itbi/ae29c630-77b8-4109-8e1b-02292069f4d5.declared.json",
+      "datastore": "schemas/imposto-sobre-transmissao-de-bens-imoveis-itbi/ae29c630-77b8-4109-8e1b-02292069f4d5.datastore.json",
       "observed": "schemas/imposto-sobre-transmissao-de-bens-imoveis-itbi/ae29c630-77b8-4109-8e1b-02292069f4d5.observed.json"
      }
     },
@@ -44983,7 +45055,7 @@
      "kind": "machine",
      "readable": true,
      "error_kind": null,
-     "linked": 4,
+     "linked": 8,
      "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/3be4bf40-2947-4fab-bfb2-a8328b02dc8b/download/dicionario-de-dados-postes-de-iluminacao-publica.json",
      "page": "https://dados.recife.pe.gov.br/dataset/postes-iluminacao-publica-do-recife/resource/3be4bf40-2947-4fab-bfb2-a8328b02dc8b"
     }
@@ -45308,6 +45380,366 @@
      "schema_files": {
       "declared": "schemas/postes-iluminacao-publica-do-recife/b062bad8-e130-4706-9a0c-1049ae92425c.declared.json",
       "observed": "schemas/postes-iluminacao-publica-do-recife/b062bad8-e130-4706-9a0c-1049ae92425c.observed.json"
+     }
+    },
+    {
+     "id": "c071dc17-7fc0-4799-a242-558afa3b16bb",
+     "name": "Iluminação Pública do Recife - 2021",
+     "level": 3,
+     "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/c071dc17-7fc0-4799-a242-558afa3b16bb/download/cadastro_ip_recife_2021_limpo.csv",
+     "size": 16684787,
+     "queued": false,
+     "copy_of": null,
+     "copy_failed": false,
+     "sampled": false,
+     "dictionary": {
+      "name": "Dicionário de Dados - Postes de Iluminação Pública",
+      "format": "JSON",
+      "method": "name",
+      "readable": true,
+      "error_kind": null,
+      "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/3be4bf40-2947-4fab-bfb2-a8328b02dc8b/download/dicionario-de-dados-postes-de-iluminacao-publica.json",
+      "page": "https://dados.recife.pe.gov.br/dataset/postes-iluminacao-publica-do-recife/resource/3be4bf40-2947-4fab-bfb2-a8328b02dc8b"
+     },
+     "status": "ok",
+     "validated_at": "2026-11-30T14:45:44+00:00",
+     "rows": 105296,
+     "schema_kind": "declared",
+     "error": null,
+     "encodings": [
+      "utf-8"
+     ],
+     "distinct_headers": 1,
+     "conformance": {
+      "pass": false,
+      "error_rate": 0.001425,
+      "missing": [
+       "atualizacao",
+       "consumo_kwh",
+       "localizacao",
+       "tipo_luminaraia",
+       "tipo_poste",
+       "total_carga"
+      ],
+      "undeclared": [
+       "ATUALIZAÇ",
+       "BLOQ AMP",
+       "CONSUMO _1",
+       "CONSUMO kW",
+       "LOCALIZACA",
+       "PERDAS_1",
+       "POTENCIA_1",
+       "TIPO DE PO",
+       "TIPO LAMPA",
+       "TIPO LUMIN",
+       "TOTAL CARG",
+       "TOTAL CA_1"
+      ],
+      "spelling": {
+       "id_ponto": "ID PONTO",
+       "sequencia": "SEQUENCIA",
+       "rpa": "RPA",
+       "endereco": "ENDERECO",
+       "barramento": "BARRAMENTO",
+       "latitude": "LATITUDE",
+       "longitude": "LONGITUDE",
+       "bairro": "BAIRRO",
+       "medicao": "MEDICAO",
+       "qtde": "QTDE",
+       "potencia": "POTENCIA",
+       "perdas": "PERDAS"
+      },
+      "similar_names": {
+       "localizacao": "LOCALIZACA",
+       "total_carga": "TOTAL CARG",
+       "consumo_kwh": "CONSUMO kW",
+       "atualizacao": "ATUALIZAÇ"
+      },
+      "declared_fields": 18,
+      "inferred_formats": {},
+      "errors_by_field": {
+       "id_ponto": {
+        "type": 236
+       },
+       "barramento": {
+        "maxLength": 1564
+       }
+      }
+     },
+     "drift_events": 0,
+     "not_a_table": false,
+     "distributions": [],
+     "schema_files": {
+      "declared": "schemas/postes-iluminacao-publica-do-recife/c071dc17-7fc0-4799-a242-558afa3b16bb.declared.json",
+      "datastore": "schemas/postes-iluminacao-publica-do-recife/c071dc17-7fc0-4799-a242-558afa3b16bb.datastore.json",
+      "observed": "schemas/postes-iluminacao-publica-do-recife/c071dc17-7fc0-4799-a242-558afa3b16bb.observed.json"
+     }
+    },
+    {
+     "id": "9543e4f3-1fa0-4c7e-a868-76cd7042cdd5",
+     "name": "Iluminação Pública do Recife - 2020",
+     "level": 3,
+     "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/9543e4f3-1fa0-4c7e-a868-76cd7042cdd5/download/cadastro-ip-recife-2020.csv",
+     "size": 9636376,
+     "queued": false,
+     "copy_of": null,
+     "copy_failed": false,
+     "sampled": false,
+     "dictionary": {
+      "name": "Dicionário de Dados - Postes de Iluminação Pública",
+      "format": "JSON",
+      "method": "name",
+      "readable": true,
+      "error_kind": null,
+      "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/3be4bf40-2947-4fab-bfb2-a8328b02dc8b/download/dicionario-de-dados-postes-de-iluminacao-publica.json",
+      "page": "https://dados.recife.pe.gov.br/dataset/postes-iluminacao-publica-do-recife/resource/3be4bf40-2947-4fab-bfb2-a8328b02dc8b"
+     },
+     "status": "ok",
+     "validated_at": "2026-11-30T14:45:45+00:00",
+     "rows": 88245,
+     "schema_kind": "declared",
+     "error": null,
+     "encodings": [
+      "utf-8-sig"
+     ],
+     "distinct_headers": 1,
+     "conformance": {
+      "pass": false,
+      "error_rate": 0.000637,
+      "missing": [
+       "atualizacao",
+       "bairro",
+       "consumo_kwh",
+       "endereco",
+       "id_ponto",
+       "localizacao",
+       "medicao",
+       "perdas",
+       "qtde",
+       "rpa",
+       "sequencia",
+       "tipo_luminaraia",
+       "tipo_poste",
+       "total_carga"
+      ],
+      "undeclared": [
+       "BAIRRO FIN",
+       "CARGA CONJ",
+       "CONSUMO KW",
+       "ID_LF",
+       "PERDA DO R",
+       "PONTO MEDI",
+       "QTDE PONTO",
+       "REGIAO FIN",
+       "RUA",
+       "TIPO DE LA",
+       "fid"
+      ],
+      "spelling": {
+       "barramento": "BARRAMENTO",
+       "latitude": "LATITUDE",
+       "longitude": "LONGITUDE",
+       "potencia": "POTENCIA"
+      },
+      "similar_names": {
+       "consumo_kwh": "CONSUMO KW"
+      },
+      "declared_fields": 18,
+      "inferred_formats": {},
+      "errors_by_field": {
+       "barramento": {
+        "maxLength": 225
+       }
+      }
+     },
+     "drift_events": 0,
+     "not_a_table": false,
+     "distributions": [],
+     "schema_files": {
+      "declared": "schemas/postes-iluminacao-publica-do-recife/9543e4f3-1fa0-4c7e-a868-76cd7042cdd5.declared.json",
+      "datastore": "schemas/postes-iluminacao-publica-do-recife/9543e4f3-1fa0-4c7e-a868-76cd7042cdd5.datastore.json",
+      "observed": "schemas/postes-iluminacao-publica-do-recife/9543e4f3-1fa0-4c7e-a868-76cd7042cdd5.observed.json"
+     }
+    },
+    {
+     "id": "a43e4d9c-f008-48b0-8ef6-f52ce7db36d0",
+     "name": "Iluminação Pública do Recife - 2019",
+     "level": 3,
+     "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/a43e4d9c-f008-48b0-8ef6-f52ce7db36d0/download/cadastro-ip-recife-2019.csv",
+     "size": 9325780,
+     "queued": false,
+     "copy_of": null,
+     "copy_failed": false,
+     "sampled": false,
+     "dictionary": {
+      "name": "Dicionário de Dados - Postes de Iluminação Pública",
+      "format": "JSON",
+      "method": "name",
+      "readable": true,
+      "error_kind": null,
+      "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/3be4bf40-2947-4fab-bfb2-a8328b02dc8b/download/dicionario-de-dados-postes-de-iluminacao-publica.json",
+      "page": "https://dados.recife.pe.gov.br/dataset/postes-iluminacao-publica-do-recife/resource/3be4bf40-2947-4fab-bfb2-a8328b02dc8b"
+     },
+     "status": "ok",
+     "validated_at": "2026-11-30T14:45:46+00:00",
+     "rows": 87654,
+     "schema_kind": "declared",
+     "error": null,
+     "encodings": [
+      "cp1252"
+     ],
+     "distinct_headers": 1,
+     "conformance": {
+      "pass": false,
+      "error_rate": 0.000132,
+      "missing": [
+       "atualizacao",
+       "consumo_kwh",
+       "endereco",
+       "id_ponto",
+       "localizacao",
+       "medicao",
+       "perdas",
+       "qtde",
+       "rpa",
+       "sequencia",
+       "tipo_luminaraia",
+       "tipo_poste",
+       "total_carga"
+      ],
+      "undeclared": [
+       "CARGA DO CONJUNTO",
+       "CONSUMO (KWH.MES)",
+       "DATA DE INSTALACAO",
+       "EXPANSAO",
+       "ID_LF",
+       "LACUNA VALIDADA",
+       "PERDA DO REATOR",
+       "PONTO MEDIDO",
+       "QTDE PONTOS",
+       "REGIÃO",
+       "RUA",
+       "TIPO DE LÂMPADA"
+      ],
+      "spelling": {
+       "barramento": "BARRAMENTO",
+       "latitude": "LATITUDE",
+       "longitude": "LONGITUDE",
+       "bairro": "BAIRRO",
+       "potencia": "POTENCIA"
+      },
+      "similar_names": {},
+      "declared_fields": 18,
+      "inferred_formats": {
+       "latitude": {
+        "decimalChar": ","
+       },
+       "longitude": {
+        "decimalChar": ","
+       }
+      },
+      "errors_by_field": {
+       "barramento": {
+        "maxLength": 58
+       }
+      }
+     },
+     "drift_events": 0,
+     "not_a_table": false,
+     "distributions": [],
+     "schema_files": {
+      "declared": "schemas/postes-iluminacao-publica-do-recife/a43e4d9c-f008-48b0-8ef6-f52ce7db36d0.declared.json",
+      "datastore": "schemas/postes-iluminacao-publica-do-recife/a43e4d9c-f008-48b0-8ef6-f52ce7db36d0.datastore.json",
+      "observed": "schemas/postes-iluminacao-publica-do-recife/a43e4d9c-f008-48b0-8ef6-f52ce7db36d0.observed.json"
+     }
+    },
+    {
+     "id": "9bb8a80e-74e3-4de4-b2b2-4298e8f66cdc",
+     "name": "Iluminação Pública do Recife - 2018",
+     "level": 3,
+     "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/9bb8a80e-74e3-4de4-b2b2-4298e8f66cdc/download/cadastro-ip-recife-2018.csv",
+     "size": 9753476,
+     "queued": false,
+     "copy_of": null,
+     "copy_failed": false,
+     "sampled": false,
+     "dictionary": {
+      "name": "Dicionário de Dados - Postes de Iluminação Pública",
+      "format": "JSON",
+      "method": "name",
+      "readable": true,
+      "error_kind": null,
+      "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/3be4bf40-2947-4fab-bfb2-a8328b02dc8b/download/dicionario-de-dados-postes-de-iluminacao-publica.json",
+      "page": "https://dados.recife.pe.gov.br/dataset/postes-iluminacao-publica-do-recife/resource/3be4bf40-2947-4fab-bfb2-a8328b02dc8b"
+     },
+     "status": "ok",
+     "validated_at": "2026-11-30T14:45:48+00:00",
+     "rows": 85307,
+     "schema_kind": "declared",
+     "error": null,
+     "encodings": [
+      "cp1252"
+     ],
+     "distinct_headers": 1,
+     "conformance": {
+      "pass": false,
+      "error_rate": 0.00064,
+      "missing": [
+       "atualizacao",
+       "consumo_kwh",
+       "endereco",
+       "id_ponto",
+       "localizacao",
+       "medicao",
+       "perdas",
+       "qtde",
+       "rpa",
+       "sequencia",
+       "tipo_luminaraia",
+       "tipo_poste",
+       "total_carga"
+      ],
+      "undeclared": [
+       "ID PONTO DE SERVIÇO",
+       "ID_BS",
+       "PERDA DO REATOR",
+       "PLAQUETA",
+       "PONTO MEDIDO",
+       "QTDE PONTOS",
+       "REGIÃO",
+       "RUA",
+       "TIPO DE LÂMPADA"
+      ],
+      "spelling": {
+       "barramento": "BARRAMENTO",
+       "latitude": "LATITUDE",
+       "longitude": "LONGITUDE",
+       "bairro": "BAIRRO",
+       "potencia": "POTÊNCIA"
+      },
+      "similar_names": {},
+      "declared_fields": 18,
+      "inferred_formats": {
+       "latitude": {
+        "decimalChar": ","
+       },
+       "longitude": {
+        "decimalChar": ","
+       }
+      },
+      "errors_by_field": {
+       "barramento": {
+        "maxLength": 273
+       }
+      }
+     },
+     "drift_events": 0,
+     "not_a_table": false,
+     "distributions": [],
+     "schema_files": {
+      "declared": "schemas/postes-iluminacao-publica-do-recife/9bb8a80e-74e3-4de4-b2b2-4298e8f66cdc.declared.json",
+      "datastore": "schemas/postes-iluminacao-publica-do-recife/9bb8a80e-74e3-4de4-b2b2-4298e8f66cdc.datastore.json",
+      "observed": "schemas/postes-iluminacao-publica-do-recife/9bb8a80e-74e3-4de4-b2b2-4298e8f66cdc.observed.json"
      }
     }
    ]
@@ -55476,7 +55908,7 @@
      "name": "2026 - Relação dos Servidores e Salários da Prefeitura do Recife",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/4af3f483-53f6-4e5a-91c4-8d486449e183/resource/dbe39ee4-8be1-4041-b713-ad6065635165/download/2026-relacao-dos-servidores-e-salarios-da-prefeitura-do-recife.csv",
-     "size": 143682308,
+     "size": 158428885,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -55491,8 +55923,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/servidores/resource/6387db22-1702-4713-835e-16cc1424aaa6"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:06+00:00",
-     "rows": 446941,
+     "validated_at": "2026-11-30T14:46:14+00:00",
+     "rows": 492688,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -55501,7 +55933,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.068671,
+      "error_rate": 0.068705,
       "missing": [
        "esalsesituacao"
       ],
@@ -55532,16 +55964,16 @@
       },
       "errors_by_field": {
        "tslserulat": {
-        "type": 446941
+        "type": 492688
        },
        "dslderadmissao": {
-        "type": 446941
+        "type": 492688
        },
        "dslserdesligamento": {
-        "type": 21349
+        "type": 24307
        },
        "dsalseaposentadoria": {
-        "type": 97607
+        "type": 107378
        }
       }
      },
@@ -70645,6 +71077,28 @@
    "detail": "zip without tables (first entries: ['Edificacoes 3D.qmd', 'Edificacoes 3D.geojson'])"
   },
   {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial 2016 Completo",
+   "id": "e2c0277d-7b74-4807-b614-fbcbbeba7597",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/e2c0277d-7b74-4807-b614-fbcbbeba7597/download/diario-oficial-2016-completo.zip",
+   "host": "dados.recife.pe.gov.br",
+   "status": "error",
+   "reason": "other",
+   "detail": "ProtocolError: (…, IncompleteRead(22953446 bytes read, 2907346 more expected))"
+  },
+  {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial ${ano_atual} Completo",
+   "id": "20e22135-1bc3-48e2-b875-970f5bd46dec",
+   "url": "https://dados.recife.pe.gov.br/dataset/diario-oficial",
+   "host": "dados.recife.pe.gov.br",
+   "status": "not-tabular",
+   "reason": "not-tabular",
+   "detail": "the link returns an HTML page, not a table"
+  },
+  {
    "dataset": "pedidos-ao-portal-da-transparencia",
    "title": "Pedidos de Acesso à Informação",
    "file": "Anexos dos Pedidos de Acesso à Informação 2012",
@@ -71689,6 +72143,247 @@
     "columns_removed",
     "delimiter",
     "distinct_headers"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "fb65802b-ba52-47bb-9df4-ce5406c7a845",
+   "file": "Diário Oficial 2026",
+   "at": null,
+   "changes": [
+    "types_changed"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "06708c01-80b7-4814-a774-4e7a7418c8ac",
+   "file": "Diário Oficial 2025",
+   "at": null,
+   "changes": [
+    "fields_added"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "49e49892-8598-49c1-8630-6e61b16299e7",
+   "file": "Diário Oficial 2024",
+   "at": null,
+   "changes": [
+    "fields_added"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "e3e0a453-4075-44d1-9d58-3f952f7f6a23",
+   "file": "Diário Oficial 2023",
+   "at": null,
+   "changes": [
+    "fields_added"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "ceeedc40-3b52-42ad-b958-ffba048b8843",
+   "file": "Diário Oficial 2022",
+   "at": null,
+   "changes": [
+    "fields_added"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "53e4b83a-e7ea-4a5b-bab9-39a0c76926ac",
+   "file": "Diário Oficial 2021",
+   "at": null,
+   "changes": [
+    "fields_added"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "081b4049-bfe5-4872-b4c2-fa2e12780442",
+   "file": "Diário Oficial 2020",
+   "at": null,
+   "changes": [
+    "fields_added"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "dad55da6-d905-4d6a-a9e8-2c8d157c428e",
+   "file": "Diário Oficial 2019",
+   "at": null,
+   "changes": [
+    "fields_added"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "33018403-f6f7-4773-b257-b7e95fccba31",
+   "file": "Diário Oficial 2017",
+   "at": null,
+   "changes": [
+    "types_changed"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "ab1c29fe-767a-47d4-a3b4-679a27f89230",
+   "file": "Diário Oficial 2018 Completo",
+   "at": null,
+   "changes": [
+    "fields_added",
+    "fields_removed"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "d29bc2a3-fa02-43e4-a18c-8063d6c2fc09",
+   "file": "Diário Oficial 2017 Completo",
+   "at": null,
+   "changes": [
+    "fields_added",
+    "fields_removed"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "0cbc93d4-fe60-46db-9620-efdcda7c4e18",
+   "file": null,
+   "at": null,
+   "changes": [
+    "fields_removed",
+    "schema_removed"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "diario-oficial",
+   "resource_id": "0cbc93d4-fe60-46db-9620-efdcda7c4e18",
+   "file": null,
+   "at": null,
+   "changes": [
+    "fields_removed",
+    "schema_removed"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "06708c01-80b7-4814-a774-4e7a7418c8ac",
+   "file": "Diário Oficial 2025",
+   "at": "2026-11-30T14:46:15+00:00",
+   "changes": [
+    "columns_added",
+    "columns_removed"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "49e49892-8598-49c1-8630-6e61b16299e7",
+   "file": "Diário Oficial 2024",
+   "at": "2026-11-30T14:46:21+00:00",
+   "changes": [
+    "columns_added",
+    "delimiter"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "e3e0a453-4075-44d1-9d58-3f952f7f6a23",
+   "file": "Diário Oficial 2023",
+   "at": "2026-11-30T14:46:28+00:00",
+   "changes": [
+    "columns_added",
+    "delimiter"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "ceeedc40-3b52-42ad-b958-ffba048b8843",
+   "file": "Diário Oficial 2022",
+   "at": "2026-11-30T14:46:33+00:00",
+   "changes": [
+    "columns_added",
+    "delimiter"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "5bd39b23-fb66-4a48-b9ae-94dac73f168d",
+   "file": "Diário Oficial 2024 Completo",
+   "at": "2026-11-30T14:46:25+00:00",
+   "changes": [
+    "columns_added"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "53e4b83a-e7ea-4a5b-bab9-39a0c76926ac",
+   "file": "Diário Oficial 2021",
+   "at": "2026-11-30T14:46:40+00:00",
+   "changes": [
+    "columns_added",
+    "delimiter"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "081b4049-bfe5-4872-b4c2-fa2e12780442",
+   "file": "Diário Oficial 2020",
+   "at": "2026-11-30T14:46:46+00:00",
+   "changes": [
+    "columns_added",
+    "delimiter"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "dad55da6-d905-4d6a-a9e8-2c8d157c428e",
+   "file": "Diário Oficial 2019",
+   "at": "2026-11-30T14:46:52+00:00",
+   "changes": [
+    "columns_added",
+    "delimiter"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "2bfcdcbb-30db-47be-b7ee-97420159cc67",
+   "file": "Diário Oficial 2021 Completo",
+   "at": "2026-11-30T14:46:45+00:00",
+   "changes": [
+    "encoding"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "diario-oficial",
+   "resource_id": "aec03057-2861-4fac-b3d3-fcaadaadb1ff",
+   "file": "Diário Oficial 2019 Completo",
+   "at": "2026-11-30T14:46:58+00:00",
+   "changes": [
+    "columns_added"
    ]
   }
  ],
@@ -73696,6 +74391,26 @@
   {
    "dataset": "postes-iluminacao-publica-do-recife",
    "title": "Postes- iluminação pública do Recife",
+   "file": "Iluminação Pública do Recife - 2021",
+   "id": "c071dc17-7fc0-4799-a242-558afa3b16bb",
+   "declared": "consumo_kwh",
+   "column": "CONSUMO kW",
+   "schema_kind": "declared",
+   "similarity": 0.909
+  },
+  {
+   "dataset": "postes-iluminacao-publica-do-recife",
+   "title": "Postes- iluminação pública do Recife",
+   "file": "Iluminação Pública do Recife - 2020",
+   "id": "9543e4f3-1fa0-4c7e-a868-76cd7042cdd5",
+   "declared": "consumo_kwh",
+   "column": "CONSUMO KW",
+   "schema_kind": "declared",
+   "similarity": 0.909
+  },
+  {
+   "dataset": "postes-iluminacao-publica-do-recife",
+   "title": "Postes- iluminação pública do Recife",
    "file": "Iluminação Pública do Recife - 2025",
    "id": "76cb7e65-1362-4ea7-ac04-453d67e41c64",
    "declared": "localizacao",
@@ -73726,6 +74441,16 @@
   {
    "dataset": "postes-iluminacao-publica-do-recife",
    "title": "Postes- iluminação pública do Recife",
+   "file": "Iluminação Pública do Recife - 2021",
+   "id": "c071dc17-7fc0-4799-a242-558afa3b16bb",
+   "declared": "localizacao",
+   "column": "LOCALIZACA",
+   "schema_kind": "declared",
+   "similarity": 0.909
+  },
+  {
+   "dataset": "postes-iluminacao-publica-do-recife",
+   "title": "Postes- iluminação pública do Recife",
    "file": "Iluminação Pública do Recife - 2025",
    "id": "76cb7e65-1362-4ea7-ac04-453d67e41c64",
    "declared": "total_carga",
@@ -73748,6 +74473,16 @@
    "title": "Postes- iluminação pública do Recife",
    "file": "iluminação Pública do Recife - 2023",
    "id": "1ba72563-ff6c-4704-9675-cff6cfc5e8b0",
+   "declared": "total_carga",
+   "column": "TOTAL CARG",
+   "schema_kind": "declared",
+   "similarity": 0.909
+  },
+  {
+   "dataset": "postes-iluminacao-publica-do-recife",
+   "title": "Postes- iluminação pública do Recife",
+   "file": "Iluminação Pública do Recife - 2021",
+   "id": "c071dc17-7fc0-4799-a242-558afa3b16bb",
    "declared": "total_carga",
    "column": "TOTAL CARG",
    "schema_kind": "declared",
@@ -74594,6 +75329,16 @@
    "similarity": 0.818
   },
   {
+   "dataset": "postes-iluminacao-publica-do-recife",
+   "title": "Postes- iluminação pública do Recife",
+   "file": "Iluminação Pública do Recife - 2021",
+   "id": "c071dc17-7fc0-4799-a242-558afa3b16bb",
+   "declared": "atualizacao",
+   "column": "ATUALIZAÇ",
+   "schema_kind": "declared",
+   "similarity": 0.818
+  },
+  {
    "dataset": "acidentes-de-transito-c-vitimas-2016",
    "title": "Acidentes de Trânsito com Vítimas 2016",
    "file": "Acidentes de Trânsito com Vítimas 2016",
@@ -75078,6 +75823,38 @@
    "gone_total": 1,
    "drift_observed": 6,
    "drift_declared": 46
+  },
+  {
+   "at": "2026-11-30T14:19:59+00:00",
+   "report_at": "2026-11-30T14:48:03+00:00",
+   "commit": "ee293ee",
+   "files": 1087,
+   "read": 1085,
+   "checked": 989,
+   "conform": 416,
+   "l1_rate": 0.4206,
+   "not_downloaded": 1,
+   "levels": [
+    94,
+    3,
+    162,
+    459,
+    369
+   ],
+   "dataset_levels": [
+    23,
+    3,
+    39,
+    82,
+    56
+   ],
+   "fixed": 0,
+   "broken": 4,
+   "new_files": 5,
+   "gone_files": 1,
+   "gone_total": 2,
+   "drift_observed": 16,
+   "drift_declared": 59
   }
  ]
 }

@@ -49,16 +49,16 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-16T12:10:48+00:00",
-  "sha256": "94f458e3d767fa3193999749459424c9642767036de76bc2febc3c1ed2c8578d",
+  "observed_at": "2026-11-30T14:46:32+00:00",
+  "sha256": "1a02b7768e91b5bb20d24ee0476f28fc1c5f85fc71e39c944475b72c766f770b",
   "encoding": "utf-8",
   "delimiter": ",",
   "sample_rows": 171,
   "tables": 3,
   "distinct_headers": 3,
   "members_with_other_headers": [
-   "diario-oficial.json",
-   "diario-oficial.xml"
+   "diario-oficial-2023.json",
+   "diario-oficial-2023.xml"
   ]
  }
 }

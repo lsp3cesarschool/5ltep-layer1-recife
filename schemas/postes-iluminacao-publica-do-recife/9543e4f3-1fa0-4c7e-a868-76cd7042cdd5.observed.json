@@ -1,0 +1,95 @@
+{
+ "fields": [
+  {
+   "name": "fid",
+   "type": "integer",
+   "sampleEmptyShare": 0.0076
+  },
+  {
+   "name": "ID_LF",
+   "type": "integer",
+   "sampleEmptyShare": 0.0194
+  },
+  {
+   "name": "RUA",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "LATITUDE",
+   "type": "number",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "LONGITUDE",
+   "type": "number",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "PONTO MEDI",
+   "type": "boolean",
+   "trueValues": [
+    "SIM"
+   ],
+   "falseValues": [
+    "NÃO"
+   ],
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "QTDE PONTO",
+   "type": "integer",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "TIPO DE LA",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "POTENCIA",
+   "type": "integer",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "PERDA DO R",
+   "type": "integer",
+   "sampleEmptyShare": 0.9608
+  },
+  {
+   "name": "CARGA CONJ",
+   "type": "integer",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "CONSUMO KW",
+   "type": "number",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "BARRAMENTO",
+   "type": "string",
+   "sampleEmptyShare": 0.0168
+  },
+  {
+   "name": "BAIRRO FIN",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  },
+  {
+   "name": "REGIAO FIN",
+   "type": "string",
+   "sampleEmptyShare": 0.0
+  }
+ ],
+ "x5ltep": {
+  "status": "observed",
+  "observed_at": "2026-11-30T14:45:45+00:00",
+  "sha256": "a4b63cbe358554359e886c2dfb33740540633d1bd3e9bb2e0632ea1b8012c493",
+  "encoding": "utf-8-sig",
+  "delimiter": ";",
+  "sample_rows": 5000,
+  "tables": 1,
+  "distinct_headers": 1
+ }
+}

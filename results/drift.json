@@ -1315,5 +1315,199 @@
    ],
    "schema_removed": true
   }
+ },
+ {
+  "id": "2c952a273cdead53",
+  "kind": "observed",
+  "dataset": "diario-oficial",
+  "resource_id": "06708c01-80b7-4814-a774-4e7a7418c8ac",
+  "resource_name": "Diário Oficial 2025",
+  "at": "2026-11-30T14:46:15+00:00",
+  "before_sha256": "6b9fbe36dc315c81992304350b9853061d6687e3679f6bfa3b9e19f49ff0fb32",
+  "after_sha256": "2b0eccf779488edf901dcd7e03716add6098dbb15a9193a438bfe4cd5fc4cd80",
+  "changes": {
+   "columns_added": [
+    "edicao"
+   ],
+   "columns_removed": [
+    "_column_7"
+   ]
+  }
+ },
+ {
+  "id": "0e4f4369827e4af4",
+  "kind": "observed",
+  "dataset": "diario-oficial",
+  "resource_id": "49e49892-8598-49c1-8630-6e61b16299e7",
+  "resource_name": "Diário Oficial 2024",
+  "at": "2026-11-30T14:46:21+00:00",
+  "before_sha256": "c38faa5f537e324a99090acf9264996a2a2a047f93a66a975afad85529e6ebce",
+  "after_sha256": "33d2fce4ed4bd68ff54f232c0ca8397716d9317e10f85bc92a3772d5a8e9b777",
+  "changes": {
+   "columns_added": [
+    "edicao"
+   ],
+   "delimiter": {
+    "before": ";",
+    "after": ","
+   }
+  }
+ },
+ {
+  "id": "aeae3ab3680c1930",
+  "kind": "observed",
+  "dataset": "diario-oficial",
+  "resource_id": "e3e0a453-4075-44d1-9d58-3f952f7f6a23",
+  "resource_name": "Diário Oficial 2023",
+  "at": "2026-11-30T14:46:28+00:00",
+  "before_sha256": "2ca9d13b1cb17618f0e466e2b7193b1a973676b027dfe3177f8b6b991a84d544",
+  "after_sha256": "bffd1b529d169dfa31af20f93a278b08a85c31f9bc2596af781d45d332fad917",
+  "changes": {
+   "columns_added": [
+    "edicao"
+   ],
+   "delimiter": {
+    "before": ";",
+    "after": ","
+   }
+  }
+ },
+ {
+  "id": "5b5c89c781886d5f",
+  "kind": "observed",
+  "dataset": "diario-oficial",
+  "resource_id": "ceeedc40-3b52-42ad-b958-ffba048b8843",
+  "resource_name": "Diário Oficial 2022",
+  "at": "2026-11-30T14:46:33+00:00",
+  "before_sha256": "1e6bfcc7c3c159acded75e717c3c5387ca51b4ec67235b2f1cd398528a48f917",
+  "after_sha256": "79a9d872f22a7f8f4fe7feae96efaf86ef399a4c77680da7174f5e83dae379e7",
+  "changes": {
+   "columns_added": [
+    "edicao"
+   ],
+   "delimiter": {
+    "before": ";",
+    "after": ","
+   }
+  }
+ },
+ {
+  "id": "4097646778a37b39",
+  "kind": "observed",
+  "dataset": "diario-oficial",
+  "resource_id": "5bd39b23-fb66-4a48-b9ae-94dac73f168d",
+  "resource_name": "Diário Oficial 2024 Completo",
+  "at": "2026-11-30T14:46:25+00:00",
+  "before_sha256": "ef3826a31cd20c382240354c0ed7c27ca94624d4ba93300024520ad89a309783",
+  "after_sha256": "1369fa73e16de1e6028250da4b6b96c1785e4803755aeb62f004a25282b1c2a7",
+  "changes": {
+   "columns_added": [
+    "id",
+    "dataEdicao",
+    "ano",
+    "nome",
+    "file",
+    "download",
+    "edicao",
+    "contentType",
+    "content"
+   ]
+  }
+ },
+ {
+  "id": "b407b3d3838a476f",
+  "kind": "observed",
+  "dataset": "diario-oficial",
+  "resource_id": "53e4b83a-e7ea-4a5b-bab9-39a0c76926ac",
+  "resource_name": "Diário Oficial 2021",
+  "at": "2026-11-30T14:46:40+00:00",
+  "before_sha256": "598666362e069fe07ac3dae47762294c84fce0771a50fcfe3fef422fbc34e8ad",
+  "after_sha256": "0232a9d6197bbad9cadc768b460b0ae2c49af1a35a4d17660f50c3cb4f9666bf",
+  "changes": {
+   "columns_added": [
+    "edicao"
+   ],
+   "delimiter": {
+    "before": ";",
+    "after": ","
+   }
+  }
+ },
+ {
+  "id": "c8fd4afc4328147e",
+  "kind": "observed",
+  "dataset": "diario-oficial",
+  "resource_id": "081b4049-bfe5-4872-b4c2-fa2e12780442",
+  "resource_name": "Diário Oficial 2020",
+  "at": "2026-11-30T14:46:46+00:00",
+  "before_sha256": "1f67298038763ef83eb648de1f52f25f11f26bb5c12a97b8aa1a3e793426e302",
+  "after_sha256": "4d2ec542c4cf1576b283a7d473034f4e792a2f38d21a35ee602e806d4965f439",
+  "changes": {
+   "columns_added": [
+    "edicao"
+   ],
+   "delimiter": {
+    "before": ";",
+    "after": ","
+   }
+  }
+ },
+ {
+  "id": "1962aa8012c36f2d",
+  "kind": "observed",
+  "dataset": "diario-oficial",
+  "resource_id": "dad55da6-d905-4d6a-a9e8-2c8d157c428e",
+  "resource_name": "Diário Oficial 2019",
+  "at": "2026-11-30T14:46:52+00:00",
+  "before_sha256": "8cf917b4a39e8b687cb06aa3e21917737bcb8e2ab3a696ccc9238ff6bed31b24",
+  "after_sha256": "9e834011a1ac9e5919c5f1ff8e92cfa8d87dc3d4cda13c3146ea151034b926f8",
+  "changes": {
+   "columns_added": [
+    "edicao"
+   ],
+   "delimiter": {
+    "before": ";",
+    "after": ","
+   }
+  }
+ },
+ {
+  "id": "8566b0b6ca1d82e7",
+  "kind": "observed",
+  "dataset": "diario-oficial",
+  "resource_id": "2bfcdcbb-30db-47be-b7ee-97420159cc67",
+  "resource_name": "Diário Oficial 2021 Completo",
+  "at": "2026-11-30T14:46:45+00:00",
+  "before_sha256": "543080b5201e59f80acfe30c54db3b20a65616503b7e5fc7c6277af3edbbec10",
+  "after_sha256": "53391bad265827faaa92e601006a4bc7939d0a0aba62b9f002fcd532942f3e42",
+  "changes": {
+   "encoding": {
+    "before": "cp1252",
+    "after": "utf-8"
+   }
+  }
+ },
+ {
+  "id": "f191615d0a1615f4",
+  "kind": "observed",
+  "dataset": "diario-oficial",
+  "resource_id": "aec03057-2861-4fac-b3d3-fcaadaadb1ff",
+  "resource_name": "Diário Oficial 2019 Completo",
+  "at": "2026-11-30T14:46:58+00:00",
+  "before_sha256": "edd713d8ccad6634da79a858f947e442b7f56c14276f3ad3a8189883acaf9182",
+  "after_sha256": "ba2d6e1000b7fcf06a0a4ac5274b8d7420f55facf24607d318d8a906cfe1d63f",
+  "changes": {
+   "columns_added": [
+    "id",
+    "dataEdicao",
+    "ano",
+    "nome",
+    "file",
+    "download",
+    "edicao",
+    "contentType",
+    "content"
+   ]
+  }
  }
 ]
