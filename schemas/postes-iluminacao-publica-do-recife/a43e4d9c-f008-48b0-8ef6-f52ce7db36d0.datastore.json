@@ -1,0 +1,95 @@
+{
+ "fields": [
+  {
+   "name": "ID_LF",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "RUA",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "BAIRRO",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "REGIÃO",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "LATITUDE",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "LONGITUDE",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "PONTO MEDIDO",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "QTDE PONTOS",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "TIPO DE LÂMPADA",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "POTENCIA",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "PERDA DO REATOR",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "BARRAMENTO",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "LACUNA VALIDADA",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "CARGA DO CONJUNTO",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "CONSUMO (KWH.MES)",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "EXPANSAO",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "DATA DE INSTALACAO",
+   "type": "string",
+   "declaredType": "text"
+  }
+ ],
+ "x5ltep": {
+  "status": "datastore",
+  "source": {
+   "kind": "datastore"
+  }
+ }
+}

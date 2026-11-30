@@ -29,6 +29,11 @@
    "name": "download",
    "type": "string",
    "declaredType": "text"
+  },
+  {
+   "name": "edicao",
+   "type": "number",
+   "declaredType": "numeric"
   }
  ],
  "x5ltep": {

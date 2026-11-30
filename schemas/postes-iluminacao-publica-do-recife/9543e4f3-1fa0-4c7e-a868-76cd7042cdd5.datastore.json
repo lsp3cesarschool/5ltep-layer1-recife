@@ -1,0 +1,85 @@
+{
+ "fields": [
+  {
+   "name": "fid",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "ID_LF",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "RUA",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "LATITUDE",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "LONGITUDE",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "PONTO MEDI",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "QTDE PONTO",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "TIPO DE LA",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "POTENCIA",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "PERDA DO R",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "CARGA CONJ",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "CONSUMO KW",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "BARRAMENTO",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "BAIRRO FIN",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "REGIAO FIN",
+   "type": "string",
+   "declaredType": "text"
+  }
+ ],
+ "x5ltep": {
+  "status": "datastore",
+  "source": {
+   "kind": "datastore"
+  }
+ }
+}

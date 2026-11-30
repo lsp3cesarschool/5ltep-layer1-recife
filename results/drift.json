@@ -1094,5 +1094,226 @@
     "after": 3
    }
   }
+ },
+ {
+  "id": "587e1744bc0db799",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "fb65802b-ba52-47bb-9df4-ce5406c7a845",
+  "resource_name": "Diário Oficial 2026",
+  "changes": {
+   "types_changed": {
+    "dataEdicao": {
+     "before": "datetime",
+     "after": "string"
+    }
+   }
+  }
+ },
+ {
+  "id": "15106ceae314073f",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "06708c01-80b7-4814-a774-4e7a7418c8ac",
+  "resource_name": "Diário Oficial 2025",
+  "changes": {
+   "fields_added": [
+    "edicao"
+   ]
+  }
+ },
+ {
+  "id": "bbb1ab491adf083f",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "49e49892-8598-49c1-8630-6e61b16299e7",
+  "resource_name": "Diário Oficial 2024",
+  "changes": {
+   "fields_added": [
+    "edicao"
+   ]
+  }
+ },
+ {
+  "id": "d4bd570256322700",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "e3e0a453-4075-44d1-9d58-3f952f7f6a23",
+  "resource_name": "Diário Oficial 2023",
+  "changes": {
+   "fields_added": [
+    "edicao"
+   ]
+  }
+ },
+ {
+  "id": "aa7e9b4367a88c08",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "ceeedc40-3b52-42ad-b958-ffba048b8843",
+  "resource_name": "Diário Oficial 2022",
+  "changes": {
+   "fields_added": [
+    "edicao"
+   ]
+  }
+ },
+ {
+  "id": "0673634133a19f5c",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "53e4b83a-e7ea-4a5b-bab9-39a0c76926ac",
+  "resource_name": "Diário Oficial 2021",
+  "changes": {
+   "fields_added": [
+    "edicao"
+   ]
+  }
+ },
+ {
+  "id": "02b6c4dfbba1dcfe",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "081b4049-bfe5-4872-b4c2-fa2e12780442",
+  "resource_name": "Diário Oficial 2020",
+  "changes": {
+   "fields_added": [
+    "edicao"
+   ]
+  }
+ },
+ {
+  "id": "65cb719cf604517e",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "dad55da6-d905-4d6a-a9e8-2c8d157c428e",
+  "resource_name": "Diário Oficial 2019",
+  "changes": {
+   "fields_added": [
+    "edicao"
+   ]
+  }
+ },
+ {
+  "id": "2b151c28ff4c6896",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "33018403-f6f7-4773-b257-b7e95fccba31",
+  "resource_name": "Diário Oficial 2017",
+  "changes": {
+   "types_changed": {
+    "dataEdicao": {
+     "before": "datetime",
+     "after": "string"
+    }
+   }
+  }
+ },
+ {
+  "id": "ceed81ce48cae2c3",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "ab1c29fe-767a-47d4-a3b4-679a27f89230",
+  "resource_name": "Diário Oficial 2018 Completo",
+  "changes": {
+   "fields_added": [
+    "id",
+    "dataEdicao",
+    "nome",
+    "file",
+    "download"
+   ],
+   "fields_removed": [
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ]
+  }
+ },
+ {
+  "id": "fbc74dd6af1b3c4d",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "d29bc2a3-fa02-43e4-a18c-8063d6c2fc09",
+  "resource_name": "Diário Oficial 2017 Completo",
+  "changes": {
+   "fields_added": [
+    "id",
+    "dataEdicao",
+    "nome",
+    "file",
+    "download"
+   ],
+   "fields_removed": [
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ]
+  }
+ },
+ {
+  "id": "c7afdbe36e940869",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "0cbc93d4-fe60-46db-9620-efdcda7c4e18",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "6629b91993e315a2",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "0cbc93d4-fe60-46db-9620-efdcda7c4e18",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
  }
 ]

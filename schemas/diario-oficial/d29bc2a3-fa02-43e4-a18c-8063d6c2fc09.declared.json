@@ -1,30 +1,33 @@
 {
  "fields": [
   {
+   "name": "id",
+   "type": "number",
+   "description": "Identificação da linha composta pelo ano da edição e por um número sequencial da mesma",
+   "declaredType": "Num",
+   "declaredSize": 8
+  },
+  {
+   "name": "dataEdicao",
+   "type": "string",
+   "description": "Data da Edição do Diário Oficial no formato 'dd/mm/aaaa hh:mm:ss'",
+   "constraints": {
+    "maxLength": 19
+   },
+   "declaredType": "Char",
+   "declaredSize": 19
+  },
+  {
    "name": "ano",
    "type": "number",
-   "description": "Ano",
+   "description": "Ano da Edição do Diário Oficial no formato 'aaaa'",
    "declaredType": "Num",
    "declaredSize": 4
   },
   {
-   "name": "edicao",
-   "type": "number",
-   "description": "Edição do Diário",
-   "declaredType": "Num",
-   "declaredSize": 3
-  },
-  {
-   "name": "data",
-   "type": "date",
-   "description": "Data",
-   "declaredType": "Data",
-   "declaredSize": 20
-  },
-  {
-   "name": "caderno",
+   "name": "nome",
    "type": "string",
-   "description": "Caderno na matéria",
+   "description": "Nome descritivo do documento do Diário Oficial contendo o número e a data da edição",
    "constraints": {
     "maxLength": 80
    },
@@ -32,9 +35,9 @@
    "declaredSize": 80
   },
   {
-   "name": "secao",
+   "name": "file",
    "type": "string",
-   "description": "Seção do Caderno",
+   "description": "Nome do arquivo do Diário Oficial no formato PDF",
    "constraints": {
     "maxLength": 80
    },
@@ -42,54 +45,27 @@
    "declaredSize": 80
   },
   {
-   "name": "responsavel",
+   "name": "download",
    "type": "string",
-   "description": "Responsavel",
+   "description": "Link para download do arquivo referente ao Diário Oficial no formato PDF",
    "constraints": {
-    "maxLength": 20
+    "maxLength": 80
    },
    "declaredType": "Char",
-   "declaredSize": 20
-  },
-  {
-   "name": "titulo",
-   "type": "string",
-   "description": "Titulo da matéria",
-   "constraints": {
-    "maxLength": 20
-   },
-   "declaredType": "Char",
-   "declaredSize": 20
-  },
-  {
-   "name": "conteudo_ordem",
-   "type": "number",
-   "description": "Contador de ordem do conteudo",
-   "declaredType": "Num",
-   "declaredSize": 4
-  },
-  {
-   "name": "conteudo",
-   "type": "string",
-   "description": "conteudo da materia",
-   "constraints": {
-    "maxLength": 10000
-   },
-   "declaredType": "text",
-   "declaredSize": 10000
+   "declaredSize": 80
   }
  ],
  "x5ltep": {
   "status": "declared",
   "source": {
    "kind": "dictionary",
-   "dictionary_id": "6583b691-63de-463f-be9f-af14a41a0a36",
-   "dictionary_name": "Dicionário de Dados do Diário Oficial até 2016",
-   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
-   "sha256": "08e276a1e10b2cf42a740499479786ae95f2959c4eb88e9106a80987e1245d29",
+   "dictionary_id": "3dfee877-f92a-4d0b-81f3-9f68fca9b227",
+   "dictionary_name": "Dicionário de Dados do Diário Oficial a partir de 2016",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
+   "sha256": "2ed72bccd08293d33417c3a3055ca8b1826498bd4dfda78cc9c522f074b2b224",
    "reader": "json",
    "part": "metadados.campos",
-   "link_method": "name"
+   "link_method": "header"
   }
  }
 }

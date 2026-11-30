@@ -4,7 +4,7 @@
   "name": "Recife",
   "title": "Recife open data portal (Dados Recife)"
  },
- "generated_at": "2026-11-23T13:38:22+00:00",
+ "generated_at": "2026-11-30T14:19:59+00:00",
  "datasets": [
   {
    "name": "abrigos-temporarios-disponiveis",
@@ -15810,17 +15810,17 @@
    "title": "Diário Oficial",
    "organization": "Secretaria de Governo e Participação Social",
    "url": "https://dados.recife.pe.gov.br/dataset/diario-oficial",
-   "metadata_modified": "2026-11-23T11:11:10.547159",
-   "resources_total": 35,
+   "metadata_modified": "2026-11-27T19:25:58.909763",
+   "resources_total": 37,
    "dictionaries": [
     {
      "id": "3dfee877-f92a-4d0b-81f3-9f68fca9b227",
-     "name": "Dicionário de Dados do Diário Oficial a partir de 2017",
+     "name": "Dicionário de Dados do Diário Oficial a partir de 2016",
      "format": "JSON",
-     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2017.json",
+     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
      "kind": "machine",
-     "sha256": "5527127ba8712c9f2c07d4118d9573b7c83c52bb62170770b0091035f28fc60e",
-     "bytes": 4739,
+     "sha256": "2ed72bccd08293d33417c3a3055ca8b1826498bd4dfda78cc9c522f074b2b224",
+     "bytes": 4994,
      "readable": true,
      "reader": "json",
      "error": null,
@@ -15841,7 +15841,8 @@
       "081b4049-bfe5-4872-b4c2-fa2e12780442",
       "dad55da6-d905-4d6a-a9e8-2c8d157c428e",
       "0939e31d-75fe-497e-a966-01dfcb157756",
-      "33018403-f6f7-4773-b257-b7e95fccba31"
+      "33018403-f6f7-4773-b257-b7e95fccba31",
+      "00bb8964-fbf5-48a4-8405-e5f6712c5fa3"
      ],
      "type_spellings": {
       "Num": 2,
@@ -15852,6 +15853,7 @@
      "date_fields": 0,
      "date_fields_with_format": 0,
      "linked_resources": [
+      "00bb8964-fbf5-48a4-8405-e5f6712c5fa3",
       "06708c01-80b7-4814-a774-4e7a7418c8ac",
       "081b4049-bfe5-4872-b4c2-fa2e12780442",
       "0939e31d-75fe-497e-a966-01dfcb157756",
@@ -15862,11 +15864,14 @@
       "5a489776-3ab8-45c7-9ca1-725aa6ac0876",
       "5bd39b23-fb66-4a48-b9ae-94dac73f168d",
       "78d671d6-0e28-415d-be89-d197dbf401a4",
+      "ab1c29fe-767a-47d4-a3b4-679a27f89230",
       "ab5068fa-5372-4eea-952e-8557ac2f7059",
       "aec03057-2861-4fac-b3d3-fcaadaadb1ff",
       "ceeedc40-3b52-42ad-b958-ffba048b8843",
+      "d29bc2a3-fa02-43e4-a18c-8063d6c2fc09",
       "dad55da6-d905-4d6a-a9e8-2c8d157c428e",
       "df507523-10a9-4921-b14b-ed260f68b4e3",
+      "e2c0277d-7b74-4807-b614-fbcbbeba7597",
       "e3e0a453-4075-44d1-9d58-3f952f7f6a23",
       "e4a171fa-1489-4b9a-af09-3d61c541e36d",
       "fb65802b-ba52-47bb-9df4-ce5406c7a845"
@@ -15874,12 +15879,12 @@
     },
     {
      "id": "6583b691-63de-463f-be9f-af14a41a0a36",
-     "name": "Dicionário de Dados do Diário Oficial até 2016",
+     "name": "Dicionário de Dados do Diário Oficial até 2015",
      "format": "JSON",
-     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
+     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
      "kind": "machine",
-     "sha256": "08e276a1e10b2cf42a740499479786ae95f2959c4eb88e9106a80987e1245d29",
-     "bytes": 5597,
+     "sha256": "4ef00c122d05143325f7e00a4d4dfebec5da647fdbde3164ce53825316ba0376",
+     "bytes": 5345,
      "readable": true,
      "reader": "json",
      "error": null,
@@ -15891,7 +15896,6 @@
       }
      ],
      "declared_resource_ids": [
-      "0cbc93d4-fe60-46db-9620-efdcda7c4e18",
       "8ab1e248-e5b6-4321-8484-ee2f12e7111c",
       "90183a08-0247-4f86-be00-b8c709057e7f",
       "a645e96d-8ec1-41f1-b09c-c092b8d53ae0",
@@ -15917,7 +15921,6 @@
      "date_fields_with_format": 0,
      "linked_resources": [
       "076593d3-c103-414c-b9f1-30f254a7503a",
-      "0cbc93d4-fe60-46db-9620-efdcda7c4e18",
       "27861405-af21-4a6d-8ae8-52614eec01ae",
       "5f8abfed-6978-4fa3-890a-7ec51075f66a",
       "70fb3e0f-7aec-4256-adfe-b714b1eb57d3",
@@ -15927,9 +15930,7 @@
       "90183a08-0247-4f86-be00-b8c709057e7f",
       "924216b5-0b2b-4085-b70f-32d76e682eac",
       "a645e96d-8ec1-41f1-b09c-c092b8d53ae0",
-      "ab1c29fe-767a-47d4-a3b4-679a27f89230",
       "b4725b1b-a19a-4338-8401-f7f0f29703a1",
-      "d29bc2a3-fa02-43e4-a18c-8063d6c2fc09",
       "e09a63d9-421e-43b6-b9ff-8341556dee9a"
      ]
     }
@@ -15941,8 +15942,8 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/fb65802b-ba52-47bb-9df4-ce5406c7a845/download/diario-oficial-2026.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-19T13:43:19.956676",
-     "size": 27487,
+     "last_modified": "2026-11-27T19:25:58.677913",
+     "size": 30377,
      "attached": false,
      "datastore": {
       "fields": 7,
@@ -15963,8 +15964,8 @@
      "format": "ZIP",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/5a489776-3ab8-45c7-9ca1-725aa6ac0876/download/diario-oficial-2026-completo.zip",
      "candidate": "zip",
-     "last_modified": "2026-11-18T12:44:21.053447",
-     "size": 42315345,
+     "last_modified": "2026-11-27T13:23:31.402397",
+     "size": 43855231,
      "attached": false,
      "datastore": null,
      "described": 0,
@@ -15982,11 +15983,11 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/06708c01-80b7-4814-a774-4e7a7418c8ac/download/diario-oficial-2025.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-10T13:40:09.446254",
-     "size": 33103,
+     "last_modified": "2026-11-26T13:41:59.821484",
+     "size": 37133,
      "attached": false,
      "datastore": {
-      "fields": 6,
+      "fields": 7,
       "typed": true
      },
      "described": 0,
@@ -16004,8 +16005,8 @@
      "format": "ZIP",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/78d671d6-0e28-415d-be89-d197dbf401a4/download/diario-oficial-2025-completo.zip",
      "candidate": "zip",
-     "last_modified": "2026-11-10T13:43:39.056303",
-     "size": 52425395,
+     "last_modified": "2026-11-26T13:42:15.137471",
+     "size": 51748884,
      "attached": false,
      "datastore": null,
      "described": 0,
@@ -16023,11 +16024,11 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/49e49892-8598-49c1-8630-6e61b16299e7/download/diario-oficial-2024.csv",
      "candidate": "csv",
-     "last_modified": "2026-03-02T14:30:06.421038",
-     "size": 34241,
+     "last_modified": "2026-11-26T13:43:23.848433",
+     "size": 41425,
      "attached": false,
      "datastore": {
-      "fields": 6,
+      "fields": 7,
       "typed": true
      },
      "described": 0,
@@ -16045,8 +16046,8 @@
      "format": "ZIP",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/5bd39b23-fb66-4a48-b9ae-94dac73f168d/download/diario-oficial-2024-completo.zip",
      "candidate": "zip",
-     "last_modified": "2026-03-02T14:30:12.009080",
-     "size": 84633669,
+     "last_modified": "2026-11-26T13:43:43.587132",
+     "size": 41914303,
      "attached": false,
      "datastore": null,
      "described": 0,
@@ -16075,11 +16076,11 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/e3e0a453-4075-44d1-9d58-3f952f7f6a23/download/diario-oficial-2023.csv",
      "candidate": "csv",
-     "last_modified": "2026-03-02T14:30:17.676759",
-     "size": 31999,
+     "last_modified": "2026-11-26T13:45:09.366275",
+     "size": 38743,
      "attached": false,
      "datastore": {
-      "fields": 6,
+      "fields": 7,
       "typed": true
      },
      "described": 0,
@@ -16097,8 +16098,8 @@
      "format": "ZIP",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/ab5068fa-5372-4eea-952e-8557ac2f7059/download/diario-oficial-2023-completo.zip",
      "candidate": "zip",
-     "last_modified": "2026-03-02T14:30:23.749967",
-     "size": 48629029,
+     "last_modified": "2026-11-26T13:45:23.814048",
+     "size": 48521363,
      "attached": false,
      "datastore": null,
      "described": 0,
@@ -16116,11 +16117,11 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/ceeedc40-3b52-42ad-b958-ffba048b8843/download/diario-oficial-2022.csv",
      "candidate": "csv",
-     "last_modified": "2026-03-02T14:30:26.373918",
-     "size": 37241,
+     "last_modified": "2026-11-26T13:46:36.317536",
+     "size": 44917,
      "attached": false,
      "datastore": {
-      "fields": 6,
+      "fields": 7,
       "typed": true
      },
      "described": 0,
@@ -16138,8 +16139,8 @@
      "format": "ZIP",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/df507523-10a9-4921-b14b-ed260f68b4e3/download/diario-oficial-2022-completo.zip",
      "candidate": "zip",
-     "last_modified": "2026-03-02T14:30:28.614070",
-     "size": 56549922,
+     "last_modified": "2026-11-26T13:46:52.394919",
+     "size": 56193359,
      "attached": false,
      "datastore": null,
      "described": 0,
@@ -16157,11 +16158,11 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/53e4b83a-e7ea-4a5b-bab9-39a0c76926ac/download/diario-oficial-2021.csv",
      "candidate": "csv",
-     "last_modified": "2026-03-02T14:30:30.044483",
-     "size": 32523,
+     "last_modified": "2026-11-26T13:48:06.121013",
+     "size": 39316,
      "attached": false,
      "datastore": {
-      "fields": 6,
+      "fields": 7,
       "typed": true
      },
      "described": 0,
@@ -16179,8 +16180,8 @@
      "format": "ZIP",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/2bfcdcbb-30db-47be-b7ee-97420159cc67/download/diario-oficial-2021-completo.zip",
      "candidate": "zip",
-     "last_modified": "2026-03-02T14:30:36.019262",
-     "size": 50719782,
+     "last_modified": "2026-11-26T13:48:20.017102",
+     "size": 50503895,
      "attached": false,
      "datastore": null,
      "described": 0,
@@ -16198,11 +16199,11 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/081b4049-bfe5-4872-b4c2-fa2e12780442/download/diario-oficial-2020.csv",
      "candidate": "csv",
-     "last_modified": "2026-03-02T14:30:41.984976",
-     "size": 34085,
+     "last_modified": "2026-11-26T13:51:33.720923",
+     "size": 41673,
      "attached": false,
      "datastore": {
-      "fields": 6,
+      "fields": 7,
       "typed": true
      },
      "described": 0,
@@ -16220,8 +16221,8 @@
      "format": "ZIP",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/e4a171fa-1489-4b9a-af09-3d61c541e36d/download/diario-oficial-2020-completo.zip",
      "candidate": "zip",
-     "last_modified": "2026-03-02T14:30:46.325647",
-     "size": 45119376,
+     "last_modified": "2026-11-26T13:51:49.806058",
+     "size": 47184716,
      "attached": false,
      "datastore": null,
      "described": 0,
@@ -16239,11 +16240,11 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/dad55da6-d905-4d6a-a9e8-2c8d157c428e/download/diario-oficial-2019.csv",
      "candidate": "csv",
-     "last_modified": "2026-03-02T14:38:22.776181",
-     "size": 29219,
+     "last_modified": "2026-11-26T13:53:12.868013",
+     "size": 35946,
      "attached": false,
      "datastore": {
-      "fields": 6,
+      "fields": 7,
       "typed": true
      },
      "described": 0,
@@ -16261,8 +16262,8 @@
      "format": "ZIP",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/aec03057-2861-4fac-b3d3-fcaadaadb1ff/download/diario-oficial-2019-completo.zip",
      "candidate": "zip",
-     "last_modified": "2026-03-02T14:38:32.644489",
-     "size": 61460787,
+     "last_modified": "2026-11-26T13:53:28.363736",
+     "size": 45779603,
      "attached": false,
      "datastore": null,
      "described": 0,
@@ -16291,8 +16292,8 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/0939e31d-75fe-497e-a966-01dfcb157756/download/diario-oficial-2018.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-23T11:10:56.457506",
-     "size": 29995,
+     "last_modified": "2026-11-26T13:55:37.670814",
+     "size": 33584,
      "attached": false,
      "datastore": {
       "fields": 7,
@@ -16313,16 +16314,16 @@
      "format": "ZIP",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/ab1c29fe-767a-47d4-a3b4-679a27f89230/download/diario-oficial-2018-completo.zip",
      "candidate": "zip",
-     "last_modified": "2026-11-23T11:11:10.413843",
-     "size": 37623495,
+     "last_modified": "2026-11-26T13:55:51.090706",
+     "size": 37437899,
      "attached": false,
      "datastore": null,
      "described": 0,
      "link": {
-      "dictionary": "6583b691-63de-463f-be9f-af14a41a0a36",
+      "dictionary": "3dfee877-f92a-4d0b-81f3-9f68fca9b227",
       "part": 0,
-      "method": "name",
-      "score": 0.5
+      "method": "header",
+      "score": 0.667
      },
      "level": 2
     },
@@ -16332,8 +16333,8 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/33018403-f6f7-4773-b257-b7e95fccba31/download/diario-oficial-2017.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-19T18:26:25.502229",
-     "size": 30875,
+     "last_modified": "2026-11-26T13:58:48.263144",
+     "size": 34279,
      "attached": false,
      "datastore": {
       "fields": 7,
@@ -16354,40 +16355,73 @@
      "format": "ZIP",
      "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/d29bc2a3-fa02-43e4-a18c-8063d6c2fc09/download/diario-oficial-2017-completo.zip",
      "candidate": "zip",
-     "last_modified": "2026-11-19T18:27:01.815098",
-     "size": 35653599,
+     "last_modified": "2026-11-26T13:59:01.958148",
+     "size": 35489144,
      "attached": false,
      "datastore": null,
      "described": 0,
      "link": {
-      "dictionary": "6583b691-63de-463f-be9f-af14a41a0a36",
+      "dictionary": "3dfee877-f92a-4d0b-81f3-9f68fca9b227",
       "part": 0,
-      "method": "name",
-      "score": 0.5
+      "method": "header",
+      "score": 0.667
      },
      "level": 2
     },
     {
-     "id": "0cbc93d4-fe60-46db-9620-efdcda7c4e18",
+     "id": "00bb8964-fbf5-48a4-8405-e5f6712c5fa3",
      "name": "Diário Oficial 2016",
      "format": "CSV",
-     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/0cbc93d4-fe60-46db-9620-efdcda7c4e18/download/diario-oficial-2016.csv",
+     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/00bb8964-fbf5-48a4-8405-e5f6712c5fa3/download/diario-oficial-2016.csv",
      "candidate": "csv",
-     "last_modified": "2026-03-02T14:31:17.938372",
-     "size": 23321952,
+     "last_modified": "2026-11-26T14:01:12.023982",
+     "size": 33867,
      "attached": false,
      "datastore": {
-      "fields": 9,
+      "fields": 7,
       "typed": true
      },
      "described": 0,
      "link": {
-      "dictionary": "6583b691-63de-463f-be9f-af14a41a0a36",
+      "dictionary": "3dfee877-f92a-4d0b-81f3-9f68fca9b227",
       "part": 0,
       "method": "declared-id",
       "score": 1.0
      },
      "level": 3
+    },
+    {
+     "id": "e2c0277d-7b74-4807-b614-fbcbbeba7597",
+     "name": "Diário Oficial 2016 Completo",
+     "format": "CSV",
+     "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/e2c0277d-7b74-4807-b614-fbcbbeba7597/download/diario-oficial-2016-completo.zip",
+     "candidate": "zip",
+     "last_modified": "2026-11-26T14:01:27.737883",
+     "size": 25860792,
+     "attached": false,
+     "datastore": {
+      "fields": 2,
+      "typed": false
+     },
+     "described": 0,
+     "header_peeked": [
+      "id",
+      "dataEdicao",
+      "ano",
+      "nome",
+      "file",
+      "download",
+      "edicao",
+      "contentType",
+      "content"
+     ],
+     "link": {
+      "dictionary": "3dfee877-f92a-4d0b-81f3-9f68fca9b227",
+      "part": 0,
+      "method": "header",
+      "score": 0.667
+     },
+     "level": 2
     },
     {
      "id": "8ab1e248-e5b6-4321-8484-ee2f12e7111c",
@@ -16652,9 +16686,26 @@
       "score": 1.0
      },
      "level": 3
+    },
+    {
+     "id": "20e22135-1bc3-48e2-b875-970f5bd46dec",
+     "name": "Diário Oficial ${ano_atual} Completo",
+     "format": "CSV",
+     "url": "https://dados.recife.pe.gov.br/dataset/diario-oficial",
+     "candidate": "csv",
+     "last_modified": "2026-11-26T19:45:40.133937",
+     "size": null,
+     "attached": false,
+     "datastore": {
+      "fields": 2,
+      "typed": false
+     },
+     "described": 0,
+     "link": null,
+     "level": 0
     }
    ],
-   "level": 2
+   "level": 0
   },
   {
    "name": "distritos-sanitarios",
@@ -17515,7 +17566,7 @@
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
    "organization": "Secretaria de Saúde",
    "url": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-   "metadata_modified": "2026-11-23T10:03:06.646939",
+   "metadata_modified": "2026-11-30T10:02:54.819557",
    "resources_total": 9,
    "dictionaries": [
     {
@@ -17571,7 +17622,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/537f0b95-4eb7-4912-9d7c-32caf9fd68ac/download/medicamentos_distrito01.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-23T10:02:14.317667",
+     "last_modified": "2026-11-30T10:02:17.656671",
      "size": 569374,
      "attached": false,
      "datastore": {
@@ -17593,7 +17644,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/30e87813-b5a3-4cbd-b35e-b09156f52698/download/medicamentos_distrito02.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-23T10:02:31.271271",
+     "last_modified": "2026-11-30T10:02:26.511140",
      "size": 663068,
      "attached": false,
      "datastore": {
@@ -17615,10 +17666,13 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/832ae42d-0163-45e8-82c1-a4e00a5ec1b6/download/medicamentos_distrito03.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-23T10:02:38.078157",
+     "last_modified": "2026-11-30T10:02:30.186809",
      "size": 548559,
      "attached": false,
-     "datastore": null,
+     "datastore": {
+      "fields": 9,
+      "typed": true
+     },
      "described": 0,
      "link": {
       "dictionary": "7925291c-4876-49e0-9ff6-d19a1cbcc4ca",
@@ -17626,7 +17680,7 @@
       "method": "header",
       "score": 0.5
      },
-     "level": 2
+     "level": 3
     },
     {
      "id": "a4d419a8-4355-4ae9-b116-9cc35b914f50",
@@ -17634,7 +17688,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/a4d419a8-4355-4ae9-b116-9cc35b914f50/download/medicamentos_distrito04.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-23T10:02:43.209755",
+     "last_modified": "2026-11-30T10:02:33.844606",
      "size": 702390,
      "attached": false,
      "datastore": {
@@ -17656,7 +17710,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/77040c32-2a39-4416-ba93-5c7386b46dcb/download/medicamentos_distrito05.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-23T10:02:48.780000",
+     "last_modified": "2026-11-30T10:02:40.600000",
      "size": 781370,
      "attached": false,
      "datastore": {
@@ -17678,7 +17732,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/ac869f94-a655-4388-871b-9957b0a642a4/download/medicamentos_distrito06.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-23T10:02:53.666841",
+     "last_modified": "2026-11-30T10:02:46.435789",
      "size": 552013,
      "attached": false,
      "datastore": {
@@ -17700,7 +17754,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/97109f18-a189-4084-acaf-b3aff6e65d51/download/medicamentos_distrito07.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-23T10:03:01.120335",
+     "last_modified": "2026-11-30T10:02:50.490147",
      "size": 723432,
      "attached": false,
      "datastore": {
@@ -17722,7 +17776,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/2e411ebc-0bef-4e03-ae34-2b792b5468c2/download/medicamentos_distrito08.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-23T10:03:06.626827",
+     "last_modified": "2026-11-30T10:02:54.807908",
      "size": 810465,
      "attached": false,
      "datastore": {
@@ -17739,7 +17793,7 @@
      "level": 3
     }
    ],
-   "level": 2
+   "level": 3
   },
   {
    "name": "faixas-e-corredores-de-onibus",
@@ -19105,7 +19159,10 @@
      "last_modified": "2026-03-02T15:10:36.311275",
      "size": 326330504,
      "attached": false,
-     "datastore": null,
+     "datastore": {
+      "fields": 35,
+      "typed": true
+     },
      "described": 0,
      "link": {
       "dictionary": "ccbe03c4-6241-45a5-a081-53ec7e45badb",
@@ -19113,7 +19170,7 @@
       "method": "header",
       "score": 0.789
      },
-     "level": 2
+     "level": 3
     },
     {
      "id": "e46769c9-0698-43fd-9514-f7e75107f633",
@@ -19619,7 +19676,10 @@
      "last_modified": "2026-03-02T15:15:37.514613",
      "size": 3035609,
      "attached": false,
-     "datastore": null,
+     "datastore": {
+      "fields": 23,
+      "typed": true
+     },
      "described": 0,
      "link": {
       "dictionary": "e829c92b-a1b1-47f9-af69-91f584bdc98f",
@@ -19627,7 +19687,7 @@
       "method": "header",
       "score": 0.615
      },
-     "level": 2
+     "level": 3
     },
     {
      "id": "53617998-09e8-420c-9399-75d859c8528e",
@@ -24806,8 +24866,8 @@
    "title": "Postes- iluminação pública do Recife",
    "organization": "Empresa de Manutenção e Limpeza Urbana - EMLURB",
    "url": "https://dados.recife.pe.gov.br/dataset/postes-iluminacao-publica-do-recife",
-   "metadata_modified": "2026-06-01T22:17:04.065978",
-   "resources_total": 5,
+   "metadata_modified": "2026-11-24T12:22:15.842605",
+   "resources_total": 9,
    "dictionaries": [
     {
      "id": "3be4bf40-2947-4fab-bfb2-a8328b02dc8b",
@@ -24845,8 +24905,12 @@
      "linked_resources": [
       "1ba72563-ff6c-4704-9675-cff6cfc5e8b0",
       "76cb7e65-1362-4ea7-ac04-453d67e41c64",
+      "9543e4f3-1fa0-4c7e-a868-76cd7042cdd5",
+      "9bb8a80e-74e3-4de4-b2b2-4298e8f66cdc",
+      "a43e4d9c-f008-48b0-8ef6-f52ce7db36d0",
       "b062bad8-e130-4706-9a0c-1049ae92425c",
-      "bd06d29e-ede2-4f0c-99ad-09dbb98a526c"
+      "bd06d29e-ede2-4f0c-99ad-09dbb98a526c",
+      "c071dc17-7fc0-4799-a242-558afa3b16bb"
      ],
      "broken_declared_links": [
       "2876b65a-afbd-4028-bd2e-510624270f34"
@@ -24938,6 +25002,94 @@
       "score": 0.636
      },
      "level": 2
+    },
+    {
+     "id": "c071dc17-7fc0-4799-a242-558afa3b16bb",
+     "name": "Iluminação Pública do Recife - 2021",
+     "format": "CSV",
+     "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/c071dc17-7fc0-4799-a242-558afa3b16bb/download/cadastro_ip_recife_2021_limpo.csv",
+     "candidate": "csv",
+     "last_modified": "2026-11-23T20:21:28.936172",
+     "size": 16684787,
+     "attached": false,
+     "datastore": {
+      "fields": 24,
+      "typed": true
+     },
+     "described": 0,
+     "link": {
+      "dictionary": "3be4bf40-2947-4fab-bfb2-a8328b02dc8b",
+      "part": 0,
+      "method": "name",
+      "score": 0.5
+     },
+     "level": 3
+    },
+    {
+     "id": "9543e4f3-1fa0-4c7e-a868-76cd7042cdd5",
+     "name": "Iluminação Pública do Recife - 2020",
+     "format": "CSV",
+     "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/9543e4f3-1fa0-4c7e-a868-76cd7042cdd5/download/cadastro-ip-recife-2020.csv",
+     "candidate": "csv",
+     "last_modified": "2026-11-23T19:30:39.397530",
+     "size": 9636376,
+     "attached": false,
+     "datastore": {
+      "fields": 15,
+      "typed": true
+     },
+     "described": 0,
+     "link": {
+      "dictionary": "3be4bf40-2947-4fab-bfb2-a8328b02dc8b",
+      "part": 0,
+      "method": "name",
+      "score": 0.5
+     },
+     "level": 3
+    },
+    {
+     "id": "a43e4d9c-f008-48b0-8ef6-f52ce7db36d0",
+     "name": "Iluminação Pública do Recife - 2019",
+     "format": "CSV",
+     "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/a43e4d9c-f008-48b0-8ef6-f52ce7db36d0/download/cadastro-ip-recife-2019.csv",
+     "candidate": "csv",
+     "last_modified": "2026-11-23T18:51:36.581418",
+     "size": 9325780,
+     "attached": false,
+     "datastore": {
+      "fields": 17,
+      "typed": true
+     },
+     "described": 0,
+     "link": {
+      "dictionary": "3be4bf40-2947-4fab-bfb2-a8328b02dc8b",
+      "part": 0,
+      "method": "name",
+      "score": 0.5
+     },
+     "level": 3
+    },
+    {
+     "id": "9bb8a80e-74e3-4de4-b2b2-4298e8f66cdc",
+     "name": "Iluminação Pública do Recife - 2018",
+     "format": "CSV",
+     "url": "https://dados.recife.pe.gov.br:443/dataset/cb834849-e07e-43a1-a101-204b599aaebb/resource/9bb8a80e-74e3-4de4-b2b2-4298e8f66cdc/download/cadastro-ip-recife-2018.csv",
+     "candidate": "csv",
+     "last_modified": "2026-11-23T18:47:38.672513",
+     "size": 9753476,
+     "attached": false,
+     "datastore": {
+      "fields": 14,
+      "typed": true
+     },
+     "described": 0,
+     "link": {
+      "dictionary": "3be4bf40-2947-4fab-bfb2-a8328b02dc8b",
+      "part": 0,
+      "method": "name",
+      "score": 0.5
+     },
+     "level": 3
     }
    ],
    "level": 2
@@ -31726,7 +31878,7 @@
    "title": "Servidores",
    "organization": "Secretaria de Administração e Gestão de Pessoas",
    "url": "https://dados.recife.pe.gov.br/dataset/servidores",
-   "metadata_modified": "2026-10-29T19:48:14.592025",
+   "metadata_modified": "2026-11-28T14:35:00.447358",
    "resources_total": 15,
    "dictionaries": [
     {
@@ -31797,8 +31949,8 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/4af3f483-53f6-4e5a-91c4-8d486449e183/resource/dbe39ee4-8be1-4041-b713-ad6065635165/download/2026-relacao-dos-servidores-e-salarios-da-prefeitura-do-recife.csv",
      "candidate": "csv",
-     "last_modified": "2026-10-29T19:48:14.514947",
-     "size": 143682308,
+     "last_modified": "2026-11-28T14:35:00.373185",
+     "size": 158428885,
      "attached": false,
      "datastore": {
       "fields": 34,
@@ -39229,7 +39381,7 @@
   }
  ],
  "delivery": {
-  "probed_at": "2026-11-23T13:38:22+00:00",
+  "probed_at": "2026-11-30T14:19:59+00:00",
   "by_host": {
    "dados.recife.pe.gov.br": [
     {

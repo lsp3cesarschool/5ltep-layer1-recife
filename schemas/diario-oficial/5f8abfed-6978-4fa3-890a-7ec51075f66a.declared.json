@@ -84,9 +84,9 @@
   "source": {
    "kind": "dictionary",
    "dictionary_id": "6583b691-63de-463f-be9f-af14a41a0a36",
-   "dictionary_name": "Dicionário de Dados do Diário Oficial até 2016",
-   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2016.json",
-   "sha256": "08e276a1e10b2cf42a740499479786ae95f2959c4eb88e9106a80987e1245d29",
+   "dictionary_name": "Dicionário de Dados do Diário Oficial até 2015",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
+   "sha256": "4ef00c122d05143325f7e00a4d4dfebec5da647fdbde3164ce53825316ba0376",
    "reader": "json",
    "part": "metadados.campos",
    "link_method": "declared-id"
