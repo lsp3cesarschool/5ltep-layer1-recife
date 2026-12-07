@@ -13,7 +13,7 @@
   {
    "name": "nome_fantasia",
    "type": "string",
-   "sampleEmptyShare": 0.3106
+   "sampleEmptyShare": 0.3026
   },
   {
    "name": "cod_logradouro",
@@ -28,12 +28,12 @@
   {
    "name": "numero_residencia",
    "type": "string",
-   "sampleEmptyShare": 0.804
+   "sampleEmptyShare": 0.8038
   },
   {
    "name": "numero_lote",
    "type": "string",
-   "sampleEmptyShare": 0.163
+   "sampleEmptyShare": 0.0
   },
   {
    "name": "cod_bairro",
@@ -60,7 +60,7 @@
    "name": "data_encerramento",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.8046
+   "sampleEmptyShare": 0.8054
   },
   {
    "name": "cod_grupo",
@@ -135,8 +135,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-09T12:20:29+00:00",
-  "sha256": "4aa8f02ee09c15a64945b54124df7b9128e1b6ee59fce28960cb41d19c2082f8",
+  "observed_at": "2026-12-07T15:38:32+00:00",
+  "sha256": "9e1eef3ae6aa8f5658b65264d3fd90b6cc3b80c4b686bb060ab33e1733f4d415",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

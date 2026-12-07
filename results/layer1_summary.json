@@ -5,8 +5,8 @@
   "name": "Recife",
   "title": "Recife open data portal (Dados Recife)"
  },
- "generated_at": "2026-11-30T14:49:24+00:00",
- "census_at": "2026-11-30T14:19:59+00:00",
+ "generated_at": "2026-12-07T15:53:53+00:00",
+ "census_at": "2026-12-07T15:23:37+00:00",
  "method": {
   "rotation_days": 28,
   "sample_rows": 5000,
@@ -41,20 +41,20 @@
   "by_level": {
    "0": 94,
    "1": 3,
-   "2": 162,
-   "3": 459,
+   "2": 163,
+   "3": 458,
    "4": 369
   },
-  "validated": 1086,
-  "validation_coverage": 0.9991,
-  "errors": 1,
+  "validated": 1075,
+  "validation_coverage": 0.989,
+  "errors": 12,
   "queue_remaining": 0,
-  "declared_gb": 42.8,
+  "declared_gb": 42.81,
   "size_unknown": 1,
   "by_format": {
    "csv": {
     "files": 1017,
-    "gb": 24.17,
+    "gb": 24.18,
     "size_unknown": 1
    },
    "zip": {
@@ -83,7 +83,7 @@
  },
  "schema_sources": {
   "datastore": 201,
-  "declared": 785,
+  "declared": 786,
   "extracted": 3
  },
  "conformance_by_source": {
@@ -93,9 +93,9 @@
    "l1_rate": 0.9005
   },
   "declared": {
-   "verifiable": 785,
+   "verifiable": 786,
    "conformant": 235,
-   "l1_rate": 0.2994
+   "l1_rate": 0.299
   },
   "extracted": {
    "verifiable": 3,
@@ -103,38 +103,38 @@
    "l1_rate": 0.0
   }
  },
- "verifiable": 989,
+ "verifiable": 990,
  "conformant": 416,
- "l1_rate": 0.4206,
+ "l1_rate": 0.4202,
  "l1_pass": false,
  "drift": {
   "observed": 16,
-  "declared": 59,
-  "files_with_baseline": 1083,
+  "declared": 60,
+  "files_with_baseline": 1072,
   "first_baseline_at": "2026-10-03T16:07:23+00:00",
-  "last_observed_at": "2026-11-30T14:47:14+00:00"
+  "last_observed_at": "2026-12-07T15:52:55+00:00"
  },
  "coverage": {
   "files": 1087,
-  "read": 1085,
+  "read": 1074,
   "empty": 0,
   "not_tabular": 1,
   "too_large": 0,
-  "not_downloaded": 1,
+  "not_downloaded": 12,
   "pending": 0,
   "not_downloaded_by_reason": {
-   "other": 1
+   "HTTP 404": 12
   },
   "not_downloaded_by_host": {
-   "other · dados.recife.pe.gov.br": 1
+   "HTTP 404 · dados.recife.pe.gov.br": 12
   },
   "read_without_schema": 96,
-  "checked": 989,
+  "checked": 978,
   "conform": 416,
-  "fail_missing_fields": 280,
-  "fail_undeclared_columns": 420,
-  "fail_cells_over_limit": 387,
-  "fail_only_cells": 141
+  "fail_missing_fields": 281,
+  "fail_undeclared_columns": 410,
+  "fail_cells_over_limit": 376,
+  "fail_only_cells": 140
  },
  "not_tables": {
   "count": 13,
@@ -236,27 +236,27 @@
  "network": {
   "total": {
    "files": 1087,
-   "failed_files": 1,
-   "gb": 42.77,
-   "minutes": 241.0,
-   "end_to_end_mb_s": 2.96,
-   "zip_download_mb_s": 10.2,
-   "first_byte_s_median": 0.76,
-   "network_share": 0.828,
-   "network_mb_s": 3.57,
+   "failed_files": 12,
+   "gb": 42.47,
+   "minutes": 102.9,
+   "end_to_end_mb_s": 6.88,
+   "zip_download_mb_s": 10.22,
+   "first_byte_s_median": 0.74,
+   "network_share": 0.577,
+   "network_mb_s": 11.92,
    "request_failures": {}
   },
   "by_host": {
    "dados.recife.pe.gov.br": {
     "files": 1087,
-    "failed_files": 1,
-    "gb": 42.77,
-    "minutes": 241.0,
-    "end_to_end_mb_s": 2.96,
-    "zip_download_mb_s": 10.2,
-    "first_byte_s_median": 0.76,
-    "network_share": 0.828,
-    "network_mb_s": 3.57,
+    "failed_files": 12,
+    "gb": 42.47,
+    "minutes": 102.9,
+    "end_to_end_mb_s": 6.88,
+    "zip_download_mb_s": 10.22,
+    "first_byte_s_median": 0.74,
+    "network_share": 0.577,
+    "network_mb_s": 11.92,
     "request_failures": {}
    }
   }
@@ -325,16 +325,16 @@
    "date_fields_with_declared_format": 0.0369
   },
   "files_vs_dictionaries": {
-   "checked": 989,
-   "with_declared_fields_missing": 280,
-   "with_undeclared_columns": 420,
+   "checked": 978,
+   "with_declared_fields_missing": 281,
+   "with_undeclared_columns": 410,
    "with_spelling_differences": 142,
    "with_similar_names": 172,
    "similar_names": 321,
-   "declared_fields_missing": 2394,
+   "declared_fields_missing": 2411,
    "formats_inferred_from_data": {
-    "format": 747,
-    "decimalChar": 364,
+    "format": 735,
+    "decimalChar": 366,
     "type": 22
    }
   },
@@ -348,33 +348,33 @@
    "results_copied": 0
   },
   "files": {
-   "validated": 1085,
+   "validated": 1074,
    "encodings": {
-    "utf-8": 1016,
+    "utf-8": 1005,
     "cp1252": 36,
     "utf-8-sig": 3
    },
    "delimiters": {
-    ";": 1010,
-    ",": 40,
+    ";": 998,
+    ",": 41,
     "\t": 6
    },
    "with_decode_errors": 7,
    "with_ragged_rows": 18,
-   "zips_with_several_headers": 55,
+   "zips_with_several_headers": 56,
    "with_columns_without_name": 37,
    "not_tabular": 1,
    "not_tables": 13,
    "formats": {
-    "csv": 1044,
+    "csv": 1033,
     "xlsx": 15,
-    "json": 12,
-    "xml": 16,
+    "json": 13,
+    "xml": 17,
     "ods": 3,
     "xls": 33
    },
    "unreachable_by_reason": {
-    "other": 1
+    "HTTP 404": 12
    }
   },
   "pdf_extraction": {
@@ -401,11 +401,11 @@
    }
   },
   "delivery": {
-   "probed_at": "2026-11-30T14:19:59+00:00",
+   "probed_at": "2026-12-07T15:23:37+00:00",
    "hosts": {
     "dados.recife.pe.gov.br": {
      "linked": 1087,
-     "files": 1085,
+     "files": 1074,
      "served_by": [
       "ckan-storage-download.app.emprel.gov.br"
      ],
@@ -416,36 +416,42 @@
      "range": "ignored",
      "with_etag": 0,
      "with_last_modified": 0,
-     "without_validator": 1085,
+     "without_validator": 1074,
      "without_length": 0,
-     "of": 1085,
-     "generic_type": 1085,
-     "typed": 1085,
+     "of": 1074,
+     "generic_type": 1074,
+     "typed": 1074,
      "content_types": {
-      "application/octet-stream": 1085
+      "application/octet-stream": 1074
      },
-     "broken_links": 0,
+     "broken_links": 12,
      "redirect_loops": 0
     }
    },
    "suggestions": [
     {
+     "id": "broken-links",
+     "host": "dados.recife.pe.gov.br",
+     "n": 12,
+     "of": 1087
+    },
+    {
      "id": "byte-ranges",
      "host": "dados.recife.pe.gov.br",
-     "n": 3,
-     "of": 3
+     "n": 1,
+     "of": 1
     },
     {
      "id": "validators",
      "host": "dados.recife.pe.gov.br",
-     "n": 1085,
-     "of": 1085
+     "n": 1074,
+     "of": 1074
     },
     {
      "id": "media-type",
      "host": "dados.recife.pe.gov.br",
-     "n": 1085,
-     "of": 1085,
+     "n": 1074,
+     "of": 1074,
      "types": [
       "application/octet-stream"
      ]
@@ -1018,7 +1024,7 @@
    "name": "diario-oficial",
    "level": 0,
    "tables": 35,
-   "verifiable": 33,
+   "verifiable": 34,
    "conformant": 0,
    "l1_rate": 0.0
   },

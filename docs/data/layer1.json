@@ -5,8 +5,8 @@
    "name": "Recife",
    "title": "Recife open data portal (Dados Recife)"
   },
-  "generated_at": "2026-11-30T14:49:24+00:00",
-  "census_at": "2026-11-30T14:19:59+00:00",
+  "generated_at": "2026-12-07T15:53:53+00:00",
+  "census_at": "2026-12-07T15:23:37+00:00",
   "datasets": {
    "total": 223,
    "with_tables": 203,
@@ -23,20 +23,20 @@
    "by_level": {
     "0": 94,
     "1": 3,
-    "2": 162,
-    "3": 459,
+    "2": 163,
+    "3": 458,
     "4": 369
    },
-   "validated": 1086,
-   "validation_coverage": 0.9991,
-   "errors": 1,
+   "validated": 1075,
+   "validation_coverage": 0.989,
+   "errors": 12,
    "queue_remaining": 0,
-   "declared_gb": 42.8,
+   "declared_gb": 42.81,
    "size_unknown": 1,
    "by_format": {
     "csv": {
      "files": 1017,
-     "gb": 24.17,
+     "gb": 24.18,
      "size_unknown": 1
     },
     "zip": {
@@ -63,38 +63,38 @@
    "queue_gb": 0.0,
    "queue_largest": []
   },
-  "verifiable": 989,
+  "verifiable": 990,
   "conformant": 416,
-  "l1_rate": 0.4206,
+  "l1_rate": 0.4202,
   "l1_pass": false,
   "drift": {
    "observed": 16,
-   "declared": 59,
-   "files_with_baseline": 1083,
+   "declared": 60,
+   "files_with_baseline": 1072,
    "first_baseline_at": "2026-10-03T16:07:23+00:00",
-   "last_observed_at": "2026-11-30T14:47:14+00:00"
+   "last_observed_at": "2026-12-07T15:52:55+00:00"
   },
   "coverage": {
    "files": 1087,
-   "read": 1085,
+   "read": 1074,
    "empty": 0,
    "not_tabular": 1,
    "too_large": 0,
-   "not_downloaded": 1,
+   "not_downloaded": 12,
    "pending": 0,
    "not_downloaded_by_reason": {
-    "other": 1
+    "HTTP 404": 12
    },
    "not_downloaded_by_host": {
-    "other · dados.recife.pe.gov.br": 1
+    "HTTP 404 · dados.recife.pe.gov.br": 12
    },
    "read_without_schema": 96,
-   "checked": 989,
+   "checked": 978,
    "conform": 416,
-   "fail_missing_fields": 280,
-   "fail_undeclared_columns": 420,
-   "fail_cells_over_limit": 387,
-   "fail_only_cells": 141
+   "fail_missing_fields": 281,
+   "fail_undeclared_columns": 410,
+   "fail_cells_over_limit": 376,
+   "fail_only_cells": 140
   },
   "not_tables": {
    "count": 13,
@@ -196,34 +196,34 @@
   "network": {
    "total": {
     "files": 1087,
-    "failed_files": 1,
-    "gb": 42.77,
-    "minutes": 241.0,
-    "end_to_end_mb_s": 2.96,
-    "zip_download_mb_s": 10.2,
-    "first_byte_s_median": 0.76,
-    "network_share": 0.828,
-    "network_mb_s": 3.57,
+    "failed_files": 12,
+    "gb": 42.47,
+    "minutes": 102.9,
+    "end_to_end_mb_s": 6.88,
+    "zip_download_mb_s": 10.22,
+    "first_byte_s_median": 0.74,
+    "network_share": 0.577,
+    "network_mb_s": 11.92,
     "request_failures": {}
    },
    "by_host": {
     "dados.recife.pe.gov.br": {
      "files": 1087,
-     "failed_files": 1,
-     "gb": 42.77,
-     "minutes": 241.0,
-     "end_to_end_mb_s": 2.96,
-     "zip_download_mb_s": 10.2,
-     "first_byte_s_median": 0.76,
-     "network_share": 0.828,
-     "network_mb_s": 3.57,
+     "failed_files": 12,
+     "gb": 42.47,
+     "minutes": 102.9,
+     "end_to_end_mb_s": 6.88,
+     "zip_download_mb_s": 10.22,
+     "first_byte_s_median": 0.74,
+     "network_share": 0.577,
+     "network_mb_s": 11.92,
      "request_failures": {}
     }
    }
   },
   "schema_sources": {
    "datastore": 201,
-   "declared": 785,
+   "declared": 786,
    "extracted": 3
   },
   "conformance_by_source": {
@@ -233,9 +233,9 @@
     "l1_rate": 0.9005
    },
    "declared": {
-    "verifiable": 785,
+    "verifiable": 786,
     "conformant": 235,
-    "l1_rate": 0.2994
+    "l1_rate": 0.299
    },
    "extracted": {
     "verifiable": 3,
@@ -307,16 +307,16 @@
     "date_fields_with_declared_format": 0.0369
    },
    "files_vs_dictionaries": {
-    "checked": 989,
-    "with_declared_fields_missing": 280,
-    "with_undeclared_columns": 420,
+    "checked": 978,
+    "with_declared_fields_missing": 281,
+    "with_undeclared_columns": 410,
     "with_spelling_differences": 142,
     "with_similar_names": 172,
     "similar_names": 321,
-    "declared_fields_missing": 2394,
+    "declared_fields_missing": 2411,
     "formats_inferred_from_data": {
-     "format": 747,
-     "decimalChar": 364,
+     "format": 735,
+     "decimalChar": 366,
      "type": 22
     }
    },
@@ -330,33 +330,33 @@
     "results_copied": 0
    },
    "files": {
-    "validated": 1085,
+    "validated": 1074,
     "encodings": {
-     "utf-8": 1016,
+     "utf-8": 1005,
      "cp1252": 36,
      "utf-8-sig": 3
     },
     "delimiters": {
-     ";": 1010,
-     ",": 40,
+     ";": 998,
+     ",": 41,
      "\t": 6
     },
     "with_decode_errors": 7,
     "with_ragged_rows": 18,
-    "zips_with_several_headers": 55,
+    "zips_with_several_headers": 56,
     "with_columns_without_name": 37,
     "not_tabular": 1,
     "not_tables": 13,
     "formats": {
-     "csv": 1044,
+     "csv": 1033,
      "xlsx": 15,
-     "json": 12,
-     "xml": 16,
+     "json": 13,
+     "xml": 17,
      "ods": 3,
      "xls": 33
     },
     "unreachable_by_reason": {
-     "other": 1
+     "HTTP 404": 12
     }
    },
    "pdf_extraction": {
@@ -383,11 +383,11 @@
     }
    },
    "delivery": {
-    "probed_at": "2026-11-30T14:19:59+00:00",
+    "probed_at": "2026-12-07T15:23:37+00:00",
     "hosts": {
      "dados.recife.pe.gov.br": {
       "linked": 1087,
-      "files": 1085,
+      "files": 1074,
       "served_by": [
        "ckan-storage-download.app.emprel.gov.br"
       ],
@@ -398,36 +398,42 @@
       "range": "ignored",
       "with_etag": 0,
       "with_last_modified": 0,
-      "without_validator": 1085,
+      "without_validator": 1074,
       "without_length": 0,
-      "of": 1085,
-      "generic_type": 1085,
-      "typed": 1085,
+      "of": 1074,
+      "generic_type": 1074,
+      "typed": 1074,
       "content_types": {
-       "application/octet-stream": 1085
+       "application/octet-stream": 1074
       },
-      "broken_links": 0,
+      "broken_links": 12,
       "redirect_loops": 0
      }
     },
     "suggestions": [
      {
+      "id": "broken-links",
+      "host": "dados.recife.pe.gov.br",
+      "n": 12,
+      "of": 1087
+     },
+     {
       "id": "byte-ranges",
       "host": "dados.recife.pe.gov.br",
-      "n": 3,
-      "of": 3
+      "n": 1,
+      "of": 1
      },
      {
       "id": "validators",
       "host": "dados.recife.pe.gov.br",
-      "n": 1085,
-      "of": 1085
+      "n": 1074,
+      "of": 1074
      },
      {
       "id": "media-type",
       "host": "dados.recife.pe.gov.br",
-      "n": 1085,
-      "of": 1085,
+      "n": 1074,
+      "of": 1074,
       "types": [
        "application/octet-stream"
       ]
@@ -472,7 +478,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:08+00:00",
+     "validated_at": "2026-12-07T15:39:25+00:00",
      "rows": 17,
      "schema_kind": "datastore",
      "error": null,
@@ -540,7 +546,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/academia-recife/resource/8c73c077-1ea9-4950-b37d-1033b0fdab06"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:09+00:00",
+     "validated_at": "2026-12-07T15:39:26+00:00",
      "rows": 19,
      "schema_kind": "declared",
      "error": null,
@@ -613,7 +619,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/academias-da-cidade/resource/ffc1e418-fc33-43ed-bd92-068c32a692fe"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:10+00:00",
+     "validated_at": "2026-12-07T15:39:27+00:00",
      "rows": 42,
      "schema_kind": "declared",
      "error": null,
@@ -680,7 +686,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:10+00:00",
+     "validated_at": "2026-12-07T15:39:28+00:00",
      "rows": 82,
      "schema_kind": null,
      "error": null,
@@ -708,7 +714,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:11+00:00",
+     "validated_at": "2026-12-07T15:39:29+00:00",
      "rows": 21,
      "schema_kind": "datastore",
      "error": null,
@@ -776,7 +782,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-c-vitimas-2016/resource/1ce366cb-6fba-4366-bd26-d5806a75b359"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:13+00:00",
+     "validated_at": "2026-12-07T15:39:30+00:00",
      "rows": 1231,
      "schema_kind": "declared",
      "error": null,
@@ -864,7 +870,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-e-sem-vitimas/resource/a9be1241-5439-44ce-8650-87584213cee7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:15+00:00",
+     "validated_at": "2026-12-07T15:39:32+00:00",
      "rows": 5315,
      "schema_kind": "declared",
      "error": null,
@@ -976,7 +982,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-e-sem-vitimas/resource/a9be1241-5439-44ce-8650-87584213cee7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:16+00:00",
+     "validated_at": "2026-12-07T15:39:33+00:00",
      "rows": 4032,
      "schema_kind": "declared",
      "error": null,
@@ -1088,7 +1094,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-e-sem-vitimas/resource/a9be1241-5439-44ce-8650-87584213cee7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:17+00:00",
+     "validated_at": "2026-12-07T15:39:34+00:00",
      "rows": 2669,
      "schema_kind": "declared",
      "error": null,
@@ -1193,7 +1199,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:18+00:00",
+     "validated_at": "2026-12-07T15:39:35+00:00",
      "rows": 2380,
      "schema_kind": "datastore",
      "error": null,
@@ -1244,7 +1250,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-e-sem-vitimas/resource/a9be1241-5439-44ce-8650-87584213cee7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:19+00:00",
+     "validated_at": "2026-12-07T15:39:36+00:00",
      "rows": 4092,
      "schema_kind": "declared",
      "error": null,
@@ -1322,7 +1328,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:21+00:00",
+     "validated_at": "2026-12-07T15:39:37+00:00",
      "rows": 12062,
      "schema_kind": "datastore",
      "error": null,
@@ -1365,7 +1371,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:22+00:00",
+     "validated_at": "2026-12-07T15:39:39+00:00",
      "rows": 11411,
      "schema_kind": "datastore",
      "error": null,
@@ -1416,7 +1422,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-e-sem-vitimas/resource/a9be1241-5439-44ce-8650-87584213cee7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:24+00:00",
+     "validated_at": "2026-12-07T15:39:40+00:00",
      "rows": 11758,
      "schema_kind": "declared",
      "error": null,
@@ -1491,7 +1497,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-e-sem-vitimas/resource/a9be1241-5439-44ce-8650-87584213cee7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:25+00:00",
+     "validated_at": "2026-12-07T15:39:41+00:00",
      "rows": 11263,
      "schema_kind": "declared",
      "error": null,
@@ -1565,7 +1571,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-e-sem-vitimas/resource/a9be1241-5439-44ce-8650-87584213cee7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:26+00:00",
+     "validated_at": "2026-12-07T15:39:42+00:00",
      "rows": 7273,
      "schema_kind": "declared",
      "error": null,
@@ -1660,7 +1666,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-vitimas-2014/resource/4174e229-9365-47b3-ab79-b81b949b0f21"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:27+00:00",
+     "validated_at": "2026-12-07T15:39:43+00:00",
      "rows": 1734,
      "schema_kind": null,
      "error": null,
@@ -1717,7 +1723,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/acidentes-de-transito-com-vitimas-2015/resource/91751307-9b7e-44bc-842f-8a3ac589477e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:29+00:00",
+     "validated_at": "2026-12-07T15:39:44+00:00",
      "rows": 1369,
      "schema_kind": "declared",
      "error": null,
@@ -1774,7 +1780,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:30+00:00",
+     "validated_at": "2026-12-07T15:39:44+00:00",
      "rows": 184,
      "schema_kind": "datastore",
      "error": null,
@@ -1817,7 +1823,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:30+00:00",
+     "validated_at": "2026-12-07T15:39:45+00:00",
      "rows": 146,
      "schema_kind": "datastore",
      "error": null,
@@ -1870,7 +1876,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:31+00:00",
+     "validated_at": "2026-12-07T15:39:46+00:00",
      "rows": 12,
      "schema_kind": null,
      "error": null,
@@ -1898,7 +1904,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:32+00:00",
+     "validated_at": "2026-12-07T15:39:47+00:00",
      "rows": 12,
      "schema_kind": "datastore",
      "error": null,
@@ -1937,7 +1943,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:33+00:00",
+     "validated_at": "2026-12-07T15:39:48+00:00",
      "rows": 12,
      "schema_kind": "datastore",
      "error": null,
@@ -2015,7 +2021,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/agremiacoes-carnavalescas/resource/b885620b-b677-47e2-bc8b-9a970ea20fea"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:35+00:00",
+     "validated_at": "2026-12-07T15:39:49+00:00",
      "rows": 498,
      "schema_kind": "declared",
      "error": null,
@@ -2089,7 +2095,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:13:44+00:00",
+     "validated_at": "2026-12-07T15:39:52+00:00",
      "rows": 105702,
      "schema_kind": "datastore",
      "error": null,
@@ -2128,7 +2134,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:15:25+00:00",
+     "validated_at": "2026-12-07T15:39:54+00:00",
      "rows": 98231,
      "schema_kind": "datastore",
      "error": null,
@@ -2167,7 +2173,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:17:19+00:00",
+     "validated_at": "2026-12-07T15:39:56+00:00",
      "rows": 97260,
      "schema_kind": "datastore",
      "error": null,
@@ -2206,7 +2212,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:19:06+00:00",
+     "validated_at": "2026-12-07T15:39:58+00:00",
      "rows": 97023,
      "schema_kind": "datastore",
      "error": null,
@@ -2245,7 +2251,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:20:48+00:00",
+     "validated_at": "2026-12-07T15:40:01+00:00",
      "rows": 93827,
      "schema_kind": "datastore",
      "error": null,
@@ -2313,7 +2319,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/ambulatorios/resource/3c95769f-8480-4c74-97a3-e41a17fdb353"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:20:49+00:00",
+     "validated_at": "2026-12-07T15:40:02+00:00",
      "rows": 2,
      "schema_kind": "declared",
      "error": null,
@@ -2397,7 +2403,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/amostra-de-fluxo-de-veiculos-a-cada-15-minutos/resource/98016093-6a49-49cd-8a77-ad258506bc52"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:21:10+00:00",
+     "validated_at": "2026-12-07T15:40:04+00:00",
      "rows": 16794,
      "schema_kind": "declared",
      "error": null,
@@ -2709,7 +2715,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:21:11+00:00",
+     "validated_at": "2026-12-07T15:40:05+00:00",
      "rows": 94,
      "schema_kind": "datastore",
      "error": null,
@@ -2756,7 +2762,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/area-urbana/resource/44d512b3-fc47-4a86-b68f-5794def6cfa7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:21:21+00:00",
+     "validated_at": "2026-12-07T15:40:06+00:00",
      "rows": 11921,
      "schema_kind": "datastore",
      "error": null,
@@ -2803,7 +2809,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/area-urbana/resource/59ffe79c-dc6f-4e01-84e2-946bea78d0f5"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:25:02+00:00",
+     "validated_at": "2026-12-07T15:40:09+00:00",
      "rows": 54227,
      "schema_kind": "datastore",
      "error": null,
@@ -2842,7 +2848,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "not-tabular",
-     "validated_at": "2026-11-09T13:37:36+00:00",
+     "validated_at": "2026-12-07T15:40:19+00:00",
      "rows": null,
      "schema_kind": null,
      "error": "zip without tables (first entries: ['Edificacoes 3D.qmd', 'Edificacoes 3D.geojson'])",
@@ -2905,7 +2911,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/arvores-tombadas/resource/d5300f83-901c-4ae9-ba1f-85bbf6ee1c67"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:37:37+00:00",
+     "validated_at": "2026-12-07T15:40:20+00:00",
      "rows": 49,
      "schema_kind": "declared",
      "error": null,
@@ -2962,7 +2968,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:37:38+00:00",
+     "validated_at": "2026-12-07T15:40:21+00:00",
      "rows": 15,
      "schema_kind": "datastore",
      "error": null,
@@ -3041,7 +3047,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:37:39+00:00",
+     "validated_at": "2026-12-07T15:40:21+00:00",
      "rows": 292,
      "schema_kind": "datastore",
      "error": null,
@@ -3090,7 +3096,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:37:43+00:00",
+     "validated_at": "2026-12-07T15:40:23+00:00",
      "rows": 1294,
      "schema_kind": "datastore",
      "error": null,
@@ -3133,7 +3139,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:37:46+00:00",
+     "validated_at": "2026-12-07T15:40:24+00:00",
      "rows": 1027,
      "schema_kind": "datastore",
      "error": null,
@@ -3176,7 +3182,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:37:48+00:00",
+     "validated_at": "2026-12-07T15:40:25+00:00",
      "rows": 894,
      "schema_kind": "datastore",
      "error": null,
@@ -3258,7 +3264,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/bares-e-restaurantes/resource/ef9bd153-3255-4125-ae38-7da871e3cc5a"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:37:49+00:00",
+     "validated_at": "2026-12-07T15:40:26+00:00",
      "rows": 130,
      "schema_kind": "declared",
      "error": null,
@@ -3307,7 +3313,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:38+00:00",
+     "validated_at": "2026-12-07T15:40:29+00:00",
      "rows": 125948,
      "schema_kind": null,
      "error": null,
@@ -3345,7 +3351,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:46+00:00",
+     "validated_at": "2026-12-07T15:40:34+00:00",
      "rows": 82346,
      "schema_kind": null,
      "error": null,
@@ -3383,7 +3389,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:46+00:00",
+     "validated_at": "2026-12-07T15:40:35+00:00",
      "rows": 129,
      "schema_kind": null,
      "error": null,
@@ -3450,7 +3456,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/calcadas-dos-corredores-de-transporte-metropolitano/resource/22323176-d380-4bff-932c-00510333d4b3"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:47+00:00",
+     "validated_at": "2026-12-07T15:40:36+00:00",
      "rows": 159,
      "schema_kind": "datastore",
      "error": null,
@@ -3499,7 +3505,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:48+00:00",
+     "validated_at": "2026-12-07T15:40:37+00:00",
      "rows": 40,
      "schema_kind": "datastore",
      "error": null,
@@ -3602,7 +3608,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:49+00:00",
+     "validated_at": "2026-12-07T15:40:38+00:00",
      "rows": 152,
      "schema_kind": "datastore",
      "error": null,
@@ -3649,7 +3655,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/calendario-de-vacinacao/resource/cda21528-69bf-45c9-b948-486fdaa787c6"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:50+00:00",
+     "validated_at": "2026-12-07T15:40:39+00:00",
      "rows": 130,
      "schema_kind": "declared",
      "error": null,
@@ -3709,7 +3715,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/calendario-de-vacinacao/resource/cfe51ec6-5557-4549-a2e3-8432db9f8811"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:51+00:00",
+     "validated_at": "2026-12-07T15:40:40+00:00",
      "rows": 37,
      "schema_kind": "declared",
      "error": null,
@@ -3771,7 +3777,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/calendario-de-vacinacao/resource/cda21528-69bf-45c9-b948-486fdaa787c6"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:52+00:00",
+     "validated_at": "2026-12-07T15:40:41+00:00",
      "rows": 2,
      "schema_kind": "declared",
      "error": null,
@@ -3834,7 +3840,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/calendario-de-vacinacao/resource/cda21528-69bf-45c9-b948-486fdaa787c6"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:53+00:00",
+     "validated_at": "2026-12-07T15:40:41+00:00",
      "rows": 9,
      "schema_kind": "declared",
      "error": null,
@@ -3918,7 +3924,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/campanha-de-vacinacao-contra-a-influenza/resource/5ec4ff4f-0a6b-44a4-91bb-dc540f990019"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:54+00:00",
+     "validated_at": "2026-12-07T15:40:43+00:00",
      "rows": 132,
      "schema_kind": "declared",
      "error": null,
@@ -4000,7 +4006,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/campanha-de-vacinacao-contra-a-influenza-2021/resource/fc253459-5ccb-4c70-a69f-f23f45300e9a"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:55+00:00",
+     "validated_at": "2026-12-07T15:40:44+00:00",
      "rows": 157,
      "schema_kind": "declared",
      "error": null,
@@ -4084,7 +4090,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/campanha-de-vacinacao-covid-19/resource/49774861-28aa-432e-b878-fe6b85e39762"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:56+00:00",
+     "validated_at": "2026-12-07T15:40:45+00:00",
      "rows": 39,
      "schema_kind": "declared",
      "error": null,
@@ -4139,7 +4145,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/campanha-de-vacinacao-covid-19/resource/49774861-28aa-432e-b878-fe6b85e39762"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:57+00:00",
+     "validated_at": "2026-12-07T15:40:46+00:00",
      "rows": 36,
      "schema_kind": "declared",
      "error": null,
@@ -4215,7 +4221,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/canais-de-atendimento/resource/da753c12-9be4-4155-9896-41512de8acdc"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:38:58+00:00",
+     "validated_at": "2026-12-07T15:40:47+00:00",
      "rows": 87,
      "schema_kind": "declared",
      "error": null,
@@ -4384,7 +4390,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:00+00:00",
+     "validated_at": "2026-12-07T15:40:48+00:00",
      "rows": 1942,
      "schema_kind": "declared",
      "error": null,
@@ -4612,7 +4618,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:01+00:00",
+     "validated_at": "2026-12-07T15:40:49+00:00",
      "rows": 2481,
      "schema_kind": "declared",
      "error": null,
@@ -4838,7 +4844,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:02+00:00",
+     "validated_at": "2026-12-07T15:40:51+00:00",
      "rows": 1555,
      "schema_kind": "declared",
      "error": null,
@@ -5062,7 +5068,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:03+00:00",
+     "validated_at": "2026-12-07T15:40:52+00:00",
      "rows": 2110,
      "schema_kind": "declared",
      "error": null,
@@ -5285,7 +5291,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:05+00:00",
+     "validated_at": "2026-12-07T15:40:53+00:00",
      "rows": 17664,
      "schema_kind": "declared",
      "error": null,
@@ -5510,7 +5516,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:06+00:00",
+     "validated_at": "2026-12-07T15:40:54+00:00",
      "rows": 2803,
      "schema_kind": "declared",
      "error": null,
@@ -5634,7 +5640,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:07+00:00",
+     "validated_at": "2026-12-07T15:40:55+00:00",
      "rows": 1441,
      "schema_kind": "declared",
      "error": null,
@@ -5761,7 +5767,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:08+00:00",
+     "validated_at": "2026-12-07T15:40:56+00:00",
      "rows": 639,
      "schema_kind": "declared",
      "error": null,
@@ -5885,7 +5891,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:10+00:00",
+     "validated_at": "2026-12-07T15:40:58+00:00",
      "rows": 1037,
      "schema_kind": "declared",
      "error": null,
@@ -6005,7 +6011,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:12+00:00",
+     "validated_at": "2026-12-07T15:40:59+00:00",
      "rows": 11248,
      "schema_kind": "declared",
      "error": null,
@@ -6129,7 +6135,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:13+00:00",
+     "validated_at": "2026-12-07T15:41:00+00:00",
      "rows": 1804,
      "schema_kind": "declared",
      "error": null,
@@ -6253,7 +6259,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:13+00:00",
+     "validated_at": "2026-12-07T15:41:01+00:00",
      "rows": 821,
      "schema_kind": "declared",
      "error": null,
@@ -6398,7 +6404,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:15+00:00",
+     "validated_at": "2026-12-07T15:41:02+00:00",
      "rows": 475,
      "schema_kind": "declared",
      "error": null,
@@ -6543,7 +6549,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:15+00:00",
+     "validated_at": "2026-12-07T15:41:03+00:00",
      "rows": 226,
      "schema_kind": "declared",
      "error": null,
@@ -6689,7 +6695,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:17+00:00",
+     "validated_at": "2026-12-07T15:41:04+00:00",
      "rows": 216,
      "schema_kind": "declared",
      "error": null,
@@ -6835,7 +6841,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:20+00:00",
+     "validated_at": "2026-12-07T15:41:06+00:00",
      "rows": 17664,
      "schema_kind": "declared",
      "error": null,
@@ -7059,7 +7065,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:21+00:00",
+     "validated_at": "2026-12-07T15:41:07+00:00",
      "rows": 249,
      "schema_kind": "declared",
      "error": null,
@@ -7164,7 +7170,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:22+00:00",
+     "validated_at": "2026-12-07T15:41:08+00:00",
      "rows": 211,
      "schema_kind": "declared",
      "error": null,
@@ -7270,7 +7276,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:23+00:00",
+     "validated_at": "2026-12-07T15:41:09+00:00",
      "rows": 117,
      "schema_kind": "declared",
      "error": null,
@@ -7376,7 +7382,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:24+00:00",
+     "validated_at": "2026-12-07T15:41:10+00:00",
      "rows": 134,
      "schema_kind": "declared",
      "error": null,
@@ -7482,7 +7488,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:26+00:00",
+     "validated_at": "2026-12-07T15:41:12+00:00",
      "rows": 4284,
      "schema_kind": "declared",
      "error": null,
@@ -7588,7 +7594,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:27+00:00",
+     "validated_at": "2026-12-07T15:41:13+00:00",
      "rows": 447,
      "schema_kind": "declared",
      "error": null,
@@ -7694,7 +7700,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:29+00:00",
+     "validated_at": "2026-12-07T15:41:15+00:00",
      "rows": 9187,
      "schema_kind": "declared",
      "error": null,
@@ -7978,7 +7984,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:31+00:00",
+     "validated_at": "2026-12-07T15:41:16+00:00",
      "rows": 10548,
      "schema_kind": "declared",
      "error": null,
@@ -8262,7 +8268,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:32+00:00",
+     "validated_at": "2026-12-07T15:41:17+00:00",
      "rows": 3523,
      "schema_kind": "declared",
      "error": null,
@@ -8477,7 +8483,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:39:33+00:00",
+     "validated_at": "2026-12-07T15:41:18+00:00",
      "rows": 2906,
      "schema_kind": "declared",
      "error": null,
@@ -8759,7 +8765,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:40:01+00:00",
+     "validated_at": "2026-12-07T15:41:19+00:00",
      "rows": 10898,
      "schema_kind": "declared",
      "error": null,
@@ -9037,7 +9043,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:40:25+00:00",
+     "validated_at": "2026-12-07T15:41:20+00:00",
      "rows": 3540,
      "schema_kind": "declared",
      "error": null,
@@ -9168,7 +9174,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:40:50+00:00",
+     "validated_at": "2026-12-07T15:41:22+00:00",
      "rows": 7308,
      "schema_kind": "declared",
      "error": null,
@@ -9297,7 +9303,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/705f7da8-6d85-4fd6-9005-d5f168293d0b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:41:04+00:00",
+     "validated_at": "2026-12-07T15:41:23+00:00",
      "rows": 2687,
      "schema_kind": "declared",
      "error": null,
@@ -9419,7 +9425,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/705f7da8-6d85-4fd6-9005-d5f168293d0b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:41:15+00:00",
+     "validated_at": "2026-12-07T15:41:24+00:00",
      "rows": 2454,
      "schema_kind": "declared",
      "error": null,
@@ -9539,7 +9545,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:42:41+00:00",
+     "validated_at": "2026-12-07T15:41:26+00:00",
      "rows": 18612,
      "schema_kind": "declared",
      "error": null,
@@ -9669,7 +9675,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/3565cac5-0ac7-46cd-9c01-beb7b062a03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:44:13+00:00",
+     "validated_at": "2026-12-07T15:41:27+00:00",
      "rows": 34556,
      "schema_kind": "declared",
      "error": null,
@@ -9789,7 +9795,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:44:19+00:00",
+     "validated_at": "2026-12-07T15:41:28+00:00",
      "rows": 1192,
      "schema_kind": "declared",
      "error": null,
@@ -9900,7 +9906,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/2b62054a-6709-4678-b26d-595c92921a9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:44:31+00:00",
+     "validated_at": "2026-12-07T15:41:29+00:00",
      "rows": 3229,
      "schema_kind": "declared",
      "error": null,
@@ -10011,7 +10017,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/ccd9e7f9-9187-446e-9382-beacf487c9a1"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:44:32+00:00",
+     "validated_at": "2026-12-07T15:41:30+00:00",
      "rows": 95,
      "schema_kind": "declared",
      "error": null,
@@ -10059,7 +10065,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/bad8d38e-f41d-41d4-81fd-8f29bbb164f7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:44:32+00:00",
+     "validated_at": "2026-12-07T15:41:31+00:00",
      "rows": 6,
      "schema_kind": "declared",
      "error": null,
@@ -10111,7 +10117,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/54a8df9f-7bb2-405c-83c9-db5bd64ce1a9"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:44:33+00:00",
+     "validated_at": "2026-12-07T15:41:32+00:00",
      "rows": 7,
      "schema_kind": "declared",
      "error": null,
@@ -10158,7 +10164,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/6548c5a7-8470-4127-b662-1740b1998d17"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:44:34+00:00",
+     "validated_at": "2026-12-07T15:41:33+00:00",
      "rows": 186,
      "schema_kind": "declared",
      "error": null,
@@ -10212,7 +10218,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya/resource/76179f61-2b31-4401-b569-90f6c563c85c"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:44:35+00:00",
+     "validated_at": "2026-12-07T15:41:34+00:00",
      "rows": 27,
      "schema_kind": "declared",
      "error": null,
@@ -10283,7 +10289,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-graves-covid-19/resource/4d78d927-d114-40ec-9368-81a53c98c313"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:45:40+00:00",
+     "validated_at": "2026-12-07T15:41:36+00:00",
      "rows": 36435,
      "schema_kind": "datastore",
      "error": null,
@@ -10361,7 +10367,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-leves-covid-19/resource/5481473c-c013-4804-9e1b-cf0c8880a845"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:50:47+00:00",
+     "validated_at": "2026-12-07T15:41:38+00:00",
      "rows": 245956,
      "schema_kind": "datastore",
      "error": null,
@@ -10415,7 +10421,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-leves-covid-19/resource/5481473c-c013-4804-9e1b-cf0c8880a845"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:00:02+00:00",
+     "validated_at": "2026-12-07T15:41:42+00:00",
      "rows": 419918,
      "schema_kind": "datastore",
      "error": null,
@@ -10469,7 +10475,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/casos-leves-covid-19/resource/5481473c-c013-4804-9e1b-cf0c8880a845"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:05:01+00:00",
+     "validated_at": "2026-12-07T15:41:45+00:00",
      "rows": 223971,
      "schema_kind": "datastore",
      "error": null,
@@ -10544,7 +10550,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/cemiterios/resource/4e7dfd8e-1c88-4694-9725-894ea4b02a4b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:05:02+00:00",
+     "validated_at": "2026-12-07T15:41:46+00:00",
      "rows": 5,
      "schema_kind": "declared",
      "error": null,
@@ -10722,7 +10728,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2009/resource/78493c1e-22cd-488c-9d99-040a24b41de0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:05:04+00:00",
+     "validated_at": "2026-12-07T15:41:47+00:00",
      "rows": 321,
      "schema_kind": "declared",
      "error": null,
@@ -10797,7 +10803,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2009/resource/7d524a8a-6a65-4bb2-86af-14d7d2c21bca"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:05:18+00:00",
+     "validated_at": "2026-12-07T15:41:48+00:00",
      "rows": 5806,
      "schema_kind": "declared",
      "error": null,
@@ -10859,7 +10865,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2009/resource/0114ef37-9a46-43ec-a98c-07b72eb0674f"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:05:34+00:00",
+     "validated_at": "2026-12-07T15:41:50+00:00",
      "rows": 5863,
      "schema_kind": "declared",
      "error": null,
@@ -10921,7 +10927,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2009/resource/29fd736a-cd5e-4ab7-92ed-8ffa6e90919b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:09:47+00:00",
+     "validated_at": "2026-12-07T15:41:53+00:00",
      "rows": 112483,
      "schema_kind": "declared",
      "error": null,
@@ -10973,7 +10979,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2009/resource/c6357b39-aec2-4c5a-92d8-e6206b42b03e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:09:58+00:00",
+     "validated_at": "2026-12-07T15:41:54+00:00",
      "rows": 12462,
      "schema_kind": "declared",
      "error": null,
@@ -11027,7 +11033,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2009/resource/8964c92d-1e97-45d8-9e76-845286ca9736"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:11:02+00:00",
+     "validated_at": "2026-12-07T15:41:56+00:00",
      "rows": 138539,
      "schema_kind": "declared",
      "error": null,
@@ -11075,7 +11081,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2009/resource/b5f0849f-079f-4b22-885f-6999ac9b9c00"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:11:02+00:00",
+     "validated_at": "2026-12-07T15:41:56+00:00",
      "rows": 24,
      "schema_kind": "declared",
      "error": null,
@@ -11129,7 +11135,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2009/resource/a9002e55-9f06-4fc4-83e2-e17f9abbe74e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:11:03+00:00",
+     "validated_at": "2026-12-07T15:41:57+00:00",
      "rows": 65,
      "schema_kind": "declared",
      "error": null,
@@ -11187,7 +11193,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2009/resource/53996ebc-99d8-4d05-87b4-caf72c1c2223"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:11:11+00:00",
+     "validated_at": "2026-12-07T15:41:58+00:00",
      "rows": 5301,
      "schema_kind": "declared",
      "error": null,
@@ -11251,7 +11257,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2009/resource/92769a06-bf5b-493f-a583-aa28bd65916a"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:11:12+00:00",
+     "validated_at": "2026-12-07T15:41:59+00:00",
      "rows": 124,
      "schema_kind": "declared",
      "error": null,
@@ -11434,7 +11440,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2010/resource/c1df569a-2aed-4aab-a651-2b79ec690d44"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:11:15+00:00",
+     "validated_at": "2026-12-07T15:42:00+00:00",
      "rows": 311,
      "schema_kind": "declared",
      "error": null,
@@ -11509,7 +11515,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2010/resource/57ef9308-cc41-499b-b654-70d9a94ac1c3"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:11:30+00:00",
+     "validated_at": "2026-12-07T15:42:02+00:00",
      "rows": 5066,
      "schema_kind": "declared",
      "error": null,
@@ -11571,7 +11577,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2010/resource/577b372c-20de-471e-9dc0-71cbe12b5b33"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:11:49+00:00",
+     "validated_at": "2026-12-07T15:42:03+00:00",
      "rows": 5177,
      "schema_kind": "declared",
      "error": null,
@@ -11633,7 +11639,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2010/resource/9e988e8e-ee03-49ac-8aa3-59a878d2ee9a"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:15:52+00:00",
+     "validated_at": "2026-12-07T15:42:05+00:00",
      "rows": 105607,
      "schema_kind": "declared",
      "error": null,
@@ -11685,7 +11691,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2010/resource/605f1b75-f160-4644-8665-03ebc72bcf00"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:16:01+00:00",
+     "validated_at": "2026-12-07T15:42:06+00:00",
      "rows": 9291,
      "schema_kind": "declared",
      "error": null,
@@ -11739,7 +11745,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2010/resource/808c2c9e-8e4b-464d-a97b-408d86e35b9d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:16:35+00:00",
+     "validated_at": "2026-12-07T15:42:08+00:00",
      "rows": 112273,
      "schema_kind": "declared",
      "error": null,
@@ -11787,7 +11793,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2010/resource/67661d57-8ab4-49bf-a52f-74ca586d6f36"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:16:36+00:00",
+     "validated_at": "2026-12-07T15:42:09+00:00",
      "rows": 24,
      "schema_kind": "declared",
      "error": null,
@@ -11841,7 +11847,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2010/resource/7d06695e-4b1c-4667-9be3-4f602d31f914"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:16:37+00:00",
+     "validated_at": "2026-12-07T15:42:09+00:00",
      "rows": 65,
      "schema_kind": "declared",
      "error": null,
@@ -11899,7 +11905,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2010/resource/4b8874d2-1602-41ed-8b3a-781802bc9f58"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:16:42+00:00",
+     "validated_at": "2026-12-07T15:42:11+00:00",
      "rows": 5301,
      "schema_kind": "declared",
      "error": null,
@@ -11963,7 +11969,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2010/resource/62d5f83d-9910-48d5-9553-7d957bf99632"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:16:43+00:00",
+     "validated_at": "2026-12-07T15:42:12+00:00",
      "rows": 124,
      "schema_kind": "declared",
      "error": null,
@@ -12146,7 +12152,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2011/resource/2bbf2a40-ffe3-4fa0-ba34-467ab0974861"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:16:46+00:00",
+     "validated_at": "2026-12-07T15:42:13+00:00",
      "rows": 298,
      "schema_kind": "declared",
      "error": null,
@@ -12220,7 +12226,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2011/resource/a38f9874-a51b-4795-8af8-ae26cf606d23"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:17:00+00:00",
+     "validated_at": "2026-12-07T15:42:14+00:00",
      "rows": 4969,
      "schema_kind": "declared",
      "error": null,
@@ -12282,7 +12288,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2011/resource/6eff8233-50bf-4059-b4c6-e0377c7ec1f3"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:17:17+00:00",
+     "validated_at": "2026-12-07T15:42:15+00:00",
      "rows": 5344,
      "schema_kind": "declared",
      "error": null,
@@ -12344,7 +12350,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2011/resource/98a7b383-78c0-4588-b050-d73d4528407c"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:20:34+00:00",
+     "validated_at": "2026-12-07T15:42:18+00:00",
      "rows": 93722,
      "schema_kind": "declared",
      "error": null,
@@ -12396,7 +12402,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2011/resource/3b6e5681-f243-4171-9b8a-cf7d0880ef4b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:20:42+00:00",
+     "validated_at": "2026-12-07T15:42:19+00:00",
      "rows": 11802,
      "schema_kind": "declared",
      "error": null,
@@ -12450,7 +12456,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2011/resource/36842461-a840-4d0a-9afb-5b956dacdbc1"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:21:29+00:00",
+     "validated_at": "2026-12-07T15:42:20+00:00",
      "rows": 108226,
      "schema_kind": "declared",
      "error": null,
@@ -12498,7 +12504,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2011/resource/4fa7b9b3-38fc-4521-a912-9b851a37b709"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:21:31+00:00",
+     "validated_at": "2026-12-07T15:42:21+00:00",
      "rows": 26,
      "schema_kind": "declared",
      "error": null,
@@ -12552,7 +12558,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2011/resource/1513b0a4-7810-4285-adb3-4c1df48ce916"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:21:31+00:00",
+     "validated_at": "2026-12-07T15:42:22+00:00",
      "rows": 65,
      "schema_kind": "declared",
      "error": null,
@@ -12607,7 +12613,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2011/resource/07564208-75ce-46fb-af0c-6e3035afdcd4"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:21:37+00:00",
+     "validated_at": "2026-12-07T15:42:23+00:00",
      "rows": 5666,
      "schema_kind": "declared",
      "error": null,
@@ -12671,7 +12677,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2011/resource/4760920e-a8a5-4a1c-b0cc-4905a7c904fb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:21:38+00:00",
+     "validated_at": "2026-12-07T15:42:24+00:00",
      "rows": 255,
      "schema_kind": "declared",
      "error": null,
@@ -12850,7 +12856,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2012/resource/73182f24-f470-4e3f-8627-07764820ea62"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:21:41+00:00",
+     "validated_at": "2026-12-07T15:42:25+00:00",
      "rows": 307,
      "schema_kind": "declared",
      "error": null,
@@ -12925,7 +12931,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2012/resource/c7a7d205-97fc-4c52-9884-988e7bdacd0b"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:21:51+00:00",
+     "validated_at": "2026-12-07T15:42:27+00:00",
      "rows": 5608,
      "schema_kind": "declared",
      "error": null,
@@ -12987,7 +12993,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2012/resource/2437046d-266c-4651-a4dc-257fb8c2c782"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:22:16+00:00",
+     "validated_at": "2026-12-07T15:42:28+00:00",
      "rows": 7138,
      "schema_kind": "declared",
      "error": null,
@@ -13049,7 +13055,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2012/resource/35f2deea-20bb-4787-a2e8-4e64fb1f6957"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:25:42+00:00",
+     "validated_at": "2026-12-07T15:42:31+00:00",
      "rows": 96669,
      "schema_kind": "declared",
      "error": null,
@@ -13101,7 +13107,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2012/resource/2b346366-5b1f-4f24-a15d-7a4956b32325"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:25:54+00:00",
+     "validated_at": "2026-12-07T15:42:31+00:00",
      "rows": 15208,
      "schema_kind": "declared",
      "error": null,
@@ -13155,7 +13161,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2012/resource/c6b7cb58-9824-4328-a226-91c16d1a3780"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:26:47+00:00",
+     "validated_at": "2026-12-07T15:42:33+00:00",
      "rows": 116723,
      "schema_kind": "declared",
      "error": null,
@@ -13203,7 +13209,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2012/resource/3410e5b5-5e34-4072-be43-5912cc80dd19"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:26:48+00:00",
+     "validated_at": "2026-12-07T15:42:33+00:00",
      "rows": 26,
      "schema_kind": "declared",
      "error": null,
@@ -13257,7 +13263,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2012/resource/37efdda4-026e-4704-9380-b39dc67a25c2"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:26:49+00:00",
+     "validated_at": "2026-12-07T15:42:34+00:00",
      "rows": 65,
      "schema_kind": "declared",
      "error": null,
@@ -13312,7 +13318,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2012/resource/940e37ee-7c8e-40df-813e-844ab2586306"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:26:54+00:00",
+     "validated_at": "2026-12-07T15:42:36+00:00",
      "rows": 5666,
      "schema_kind": "declared",
      "error": null,
@@ -13376,7 +13382,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2012/resource/2d836557-1e00-4af3-b06e-0ed0add2fcc9"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:26:55+00:00",
+     "validated_at": "2026-12-07T15:42:37+00:00",
      "rows": 255,
      "schema_kind": "declared",
      "error": null,
@@ -13555,7 +13561,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2013/resource/625340e0-2d6e-42bf-8cc7-eb879d881a0f"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:26:57+00:00",
+     "validated_at": "2026-12-07T15:42:38+00:00",
      "rows": 319,
      "schema_kind": "declared",
      "error": null,
@@ -13630,7 +13636,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2013/resource/c2910b29-69ba-4870-9afb-4d27d8297471"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:27:06+00:00",
+     "validated_at": "2026-12-07T15:42:40+00:00",
      "rows": 5696,
      "schema_kind": "declared",
      "error": null,
@@ -13692,7 +13698,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2013/resource/a3fe37a3-5a9c-4d12-9700-cc4c7db0dbc8"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:27:20+00:00",
+     "validated_at": "2026-12-07T15:42:41+00:00",
      "rows": 6727,
      "schema_kind": "declared",
      "error": null,
@@ -13757,7 +13763,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2013/resource/d63c4e20-6688-440f-82b1-4b8ed0540026"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:30:58+00:00",
+     "validated_at": "2026-12-07T15:42:43+00:00",
      "rows": 92105,
      "schema_kind": "declared",
      "error": null,
@@ -13809,7 +13815,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2013/resource/db30d858-92bd-49ca-bb1c-c7dda73ca616"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:31:07+00:00",
+     "validated_at": "2026-12-07T15:42:44+00:00",
      "rows": 13753,
      "schema_kind": "declared",
      "error": null,
@@ -13864,7 +13870,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2013/resource/bf0f0d66-3175-4cf2-9d10-759db66e634d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:31:48+00:00",
+     "validated_at": "2026-12-07T15:42:45+00:00",
      "rows": 107952,
      "schema_kind": "declared",
      "error": null,
@@ -13912,7 +13918,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2013/resource/67ef5775-6715-4a39-acee-3c8ad1c67288"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:31:49+00:00",
+     "validated_at": "2026-12-07T15:42:46+00:00",
      "rows": 26,
      "schema_kind": "declared",
      "error": null,
@@ -13966,7 +13972,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2013/resource/fc6cf891-e389-49b1-93fe-681f5e09a8d0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:31:49+00:00",
+     "validated_at": "2026-12-07T15:42:47+00:00",
      "rows": 65,
      "schema_kind": "declared",
      "error": null,
@@ -14021,7 +14027,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2013/resource/ae6c2e03-6e47-4364-ae09-044d353963ea"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:31:56+00:00",
+     "validated_at": "2026-12-07T15:42:48+00:00",
      "rows": 5666,
      "schema_kind": "declared",
      "error": null,
@@ -14085,7 +14091,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2013/resource/170f498a-02b9-4049-95e6-9d5b9b1ed1f3"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:31:57+00:00",
+     "validated_at": "2026-12-07T15:42:49+00:00",
      "rows": 255,
      "schema_kind": "declared",
      "error": null,
@@ -14264,7 +14270,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2014/resource/9f74d95b-5484-4116-b78d-0a4a128dcdb7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:31:59+00:00",
+     "validated_at": "2026-12-07T15:42:51+00:00",
      "rows": 330,
      "schema_kind": "declared",
      "error": null,
@@ -14339,7 +14345,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2014/resource/92ab2242-297d-4385-af8a-192841545d57"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:32:06+00:00",
+     "validated_at": "2026-12-07T15:42:52+00:00",
      "rows": 5331,
      "schema_kind": "declared",
      "error": null,
@@ -14401,7 +14407,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2014/resource/93912e81-c039-4097-a522-569455e291eb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:32:22+00:00",
+     "validated_at": "2026-12-07T15:42:54+00:00",
      "rows": 6373,
      "schema_kind": "declared",
      "error": null,
@@ -14458,7 +14464,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2014/resource/782c4e5f-eeb2-467c-bd55-8a4cbcd70271"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:35:32+00:00",
+     "validated_at": "2026-12-07T15:42:57+00:00",
      "rows": 91164,
      "schema_kind": "declared",
      "error": null,
@@ -14510,7 +14516,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2014/resource/6a65e286-d8a3-47d2-bac2-7ac331226573"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:35:39+00:00",
+     "validated_at": "2026-12-07T15:42:58+00:00",
      "rows": 12311,
      "schema_kind": "declared",
      "error": null,
@@ -14565,7 +14571,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2014/resource/f170c3ae-a3e0-4e13-b8de-a04d5ca40ec2"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:36:21+00:00",
+     "validated_at": "2026-12-07T15:42:59+00:00",
      "rows": 107414,
      "schema_kind": "declared",
      "error": null,
@@ -14613,7 +14619,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2014/resource/03f9623f-4dca-45f6-853a-4a0a622543ad"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:36:22+00:00",
+     "validated_at": "2026-12-07T15:43:00+00:00",
      "rows": 26,
      "schema_kind": "declared",
      "error": null,
@@ -14661,7 +14667,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2014/resource/7ae383c1-0a4e-4b7e-9750-aed9d60f1f74"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:36:23+00:00",
+     "validated_at": "2026-12-07T15:43:01+00:00",
      "rows": 93,
      "schema_kind": "declared",
      "error": null,
@@ -14718,7 +14724,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2014/resource/a35b6a85-49aa-431c-9e39-84b723a1fdc7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:36:31+00:00",
+     "validated_at": "2026-12-07T15:43:02+00:00",
      "rows": 5707,
      "schema_kind": "declared",
      "error": null,
@@ -14774,7 +14780,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2014/resource/58787c18-0cd5-4931-9afd-d5cbbefd0c50"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:36:32+00:00",
+     "validated_at": "2026-12-07T15:43:04+00:00",
      "rows": 255,
      "schema_kind": "declared",
      "error": null,
@@ -15127,7 +15133,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2015/resource/feb1fcf8-c36f-45ac-a094-bd314a81b8f0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:36:36+00:00",
+     "validated_at": "2026-12-07T15:43:05+00:00",
      "rows": 317,
      "schema_kind": "declared",
      "error": null,
@@ -15241,7 +15247,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2015/resource/4cb8a456-9aa5-42c3-99f5-49c8a2f5936f"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:36:48+00:00",
+     "validated_at": "2026-12-07T15:43:07+00:00",
      "rows": 5038,
      "schema_kind": "declared",
      "error": null,
@@ -15303,7 +15309,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2015/resource/ee1757cc-b405-4e58-8c28-bd07bca81d4d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:36:57+00:00",
+     "validated_at": "2026-12-07T15:43:16+00:00",
      "rows": 4957,
      "schema_kind": "declared",
      "error": null,
@@ -15374,7 +15380,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2015/resource/31360928-7706-489a-8e89-9a8b17aeaf7a"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:39:56+00:00",
+     "validated_at": "2026-12-07T15:43:23+00:00",
      "rows": 88785,
      "schema_kind": "declared",
      "error": null,
@@ -15447,7 +15453,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2015/resource/3569702d-842d-4872-9da8-ab38b3f19994"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:40:04+00:00",
+     "validated_at": "2026-12-07T15:43:24+00:00",
      "rows": 10096,
      "schema_kind": "declared",
      "error": null,
@@ -15503,7 +15509,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2015/resource/5a3a879e-783b-4d24-9bb7-a35b35145c62"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:40:48+00:00",
+     "validated_at": "2026-12-07T15:43:26+00:00",
      "rows": 98497,
      "schema_kind": "declared",
      "error": null,
@@ -15557,7 +15563,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2015/resource/59db1fd4-f7c6-462a-94c3-2cafa146e172"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:40:48+00:00",
+     "validated_at": "2026-12-07T15:43:27+00:00",
      "rows": 26,
      "schema_kind": "declared",
      "error": null,
@@ -15605,7 +15611,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2015/resource/041a5230-b51e-429b-9ecc-35b6d39013e7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:40:49+00:00",
+     "validated_at": "2026-12-07T15:43:27+00:00",
      "rows": 93,
      "schema_kind": "declared",
      "error": null,
@@ -15663,7 +15669,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2015/resource/677fb056-d76b-4101-a038-d9d79ec55d6c"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:40:56+00:00",
+     "validated_at": "2026-12-07T15:43:29+00:00",
      "rows": 5749,
      "schema_kind": "declared",
      "error": null,
@@ -15719,7 +15725,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2015/resource/20ffc83e-940c-4532-b9e7-5317c8f58cca"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:40:57+00:00",
+     "validated_at": "2026-12-07T15:43:30+00:00",
      "rows": 255,
      "schema_kind": "declared",
      "error": null,
@@ -15771,7 +15777,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2015/resource/26830361-9311-40e0-bda6-5c8741405009"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:40:58+00:00",
+     "validated_at": "2026-12-07T15:43:31+00:00",
      "rows": 52,
      "schema_kind": "declared",
      "error": null,
@@ -15914,7 +15920,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2016/resource/2c612697-ece1-4472-a3ca-1dfe95947bde"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:41:09+00:00",
+     "validated_at": "2026-12-07T15:43:33+00:00",
      "rows": 1698,
      "schema_kind": "declared",
      "error": null,
@@ -15969,7 +15975,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2016/resource/2c612697-ece1-4472-a3ca-1dfe95947bde"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:41:20+00:00",
+     "validated_at": "2026-12-07T15:43:34+00:00",
      "rows": 1698,
      "schema_kind": "declared",
      "error": null,
@@ -16024,7 +16030,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2016/resource/32338225-58a5-4ecc-bd5b-6a86ba0bc4eb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:42:15+00:00",
+     "validated_at": "2026-12-07T15:43:36+00:00",
      "rows": 16482,
      "schema_kind": "declared",
      "error": null,
@@ -16082,7 +16088,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2016/resource/32338225-58a5-4ecc-bd5b-6a86ba0bc4eb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:43:15+00:00",
+     "validated_at": "2026-12-07T15:43:38+00:00",
      "rows": 16482,
      "schema_kind": "declared",
      "error": null,
@@ -16140,7 +16146,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2016/resource/2c612697-ece1-4472-a3ca-1dfe95947bde"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:48:54+00:00",
+     "validated_at": "2026-12-07T15:43:42+00:00",
      "rows": 72942,
      "schema_kind": "declared",
      "error": null,
@@ -16195,7 +16201,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2016/resource/2c612697-ece1-4472-a3ca-1dfe95947bde"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T14:54:48+00:00",
+     "validated_at": "2026-12-07T15:43:46+00:00",
      "rows": 72942,
      "schema_kind": "declared",
      "error": null,
@@ -16308,7 +16314,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2016/resource/2c612697-ece1-4472-a3ca-1dfe95947bde"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:20+00:00",
+     "validated_at": "2026-12-07T15:43:58+00:00",
      "rows": 372636,
      "schema_kind": "declared",
      "error": null,
@@ -16357,7 +16363,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:21+00:00",
+     "validated_at": "2026-12-07T15:43:58+00:00",
      "rows": 322,
      "schema_kind": "datastore",
      "error": null,
@@ -16396,7 +16402,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:22+00:00",
+     "validated_at": "2026-12-07T15:43:59+00:00",
      "rows": 322,
      "schema_kind": null,
      "error": null,
@@ -16424,7 +16430,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:23+00:00",
+     "validated_at": "2026-12-07T15:44:00+00:00",
      "rows": 240,
      "schema_kind": "datastore",
      "error": null,
@@ -16463,7 +16469,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:24+00:00",
+     "validated_at": "2026-12-07T15:44:01+00:00",
      "rows": 90,
      "schema_kind": "datastore",
      "error": null,
@@ -16502,7 +16508,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:25+00:00",
+     "validated_at": "2026-12-07T15:44:02+00:00",
      "rows": 90,
      "schema_kind": "datastore",
      "error": null,
@@ -16541,7 +16547,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:25+00:00",
+     "validated_at": "2026-12-07T15:44:03+00:00",
      "rows": 243,
      "schema_kind": "datastore",
      "error": null,
@@ -16580,7 +16586,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:26+00:00",
+     "validated_at": "2026-12-07T15:44:04+00:00",
      "rows": 243,
      "schema_kind": "datastore",
      "error": null,
@@ -16619,7 +16625,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:27+00:00",
+     "validated_at": "2026-12-07T15:44:05+00:00",
      "rows": 255,
      "schema_kind": "datastore",
      "error": null,
@@ -16658,7 +16664,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:29+00:00",
+     "validated_at": "2026-12-07T15:44:07+00:00",
      "rows": 5552,
      "schema_kind": "datastore",
      "error": null,
@@ -16697,7 +16703,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:30+00:00",
+     "validated_at": "2026-12-07T15:44:08+00:00",
      "rows": 5552,
      "schema_kind": "datastore",
      "error": null,
@@ -16736,7 +16742,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:31+00:00",
+     "validated_at": "2026-12-07T15:44:09+00:00",
      "rows": 26,
      "schema_kind": "datastore",
      "error": null,
@@ -16775,7 +16781,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:32+00:00",
+     "validated_at": "2026-12-07T15:44:10+00:00",
      "rows": 26,
      "schema_kind": "datastore",
      "error": null,
@@ -16814,7 +16820,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:33+00:00",
+     "validated_at": "2026-12-07T15:44:10+00:00",
      "rows": 30,
      "schema_kind": "datastore",
      "error": null,
@@ -16853,7 +16859,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:34+00:00",
+     "validated_at": "2026-12-07T15:44:11+00:00",
      "rows": 30,
      "schema_kind": "datastore",
      "error": null,
@@ -16892,7 +16898,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:35+00:00",
+     "validated_at": "2026-12-07T15:44:12+00:00",
      "rows": 52,
      "schema_kind": "datastore",
      "error": null,
@@ -16931,7 +16937,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:35+00:00",
+     "validated_at": "2026-12-07T15:44:13+00:00",
      "rows": 52,
      "schema_kind": "datastore",
      "error": null,
@@ -16970,7 +16976,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:36+00:00",
+     "validated_at": "2026-12-07T15:44:14+00:00",
      "rows": 52,
      "schema_kind": "datastore",
      "error": null,
@@ -17009,7 +17015,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:37+00:00",
+     "validated_at": "2026-12-07T15:44:15+00:00",
      "rows": 52,
      "schema_kind": "datastore",
      "error": null,
@@ -17077,7 +17083,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2017/resource/aed915bc-f617-4828-b116-f54983238ecc"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:39+00:00",
+     "validated_at": "2026-12-07T15:44:16+00:00",
      "rows": 1809,
      "schema_kind": "declared",
      "error": null,
@@ -17138,7 +17144,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2017/resource/aed915bc-f617-4828-b116-f54983238ecc"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:40+00:00",
+     "validated_at": "2026-12-07T15:44:18+00:00",
      "rows": 17309,
      "schema_kind": "declared",
      "error": null,
@@ -17247,7 +17253,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2017/resource/aed915bc-f617-4828-b116-f54983238ecc"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:44+00:00",
+     "validated_at": "2026-12-07T15:44:22+00:00",
      "rows": 76977,
      "schema_kind": "declared",
      "error": null,
@@ -17383,7 +17389,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2017/resource/aed915bc-f617-4828-b116-f54983238ecc"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:58+00:00",
+     "validated_at": "2026-12-07T15:44:32+00:00",
      "rows": 396117,
      "schema_kind": "declared",
      "error": null,
@@ -17462,7 +17468,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2018/resource/f867fd2d-5234-438e-b2b3-0ece810cb3a7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:08:59+00:00",
+     "validated_at": "2026-12-07T15:44:33+00:00",
      "rows": 1852,
      "schema_kind": "declared",
      "error": null,
@@ -17526,7 +17532,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2018/resource/f867fd2d-5234-438e-b2b3-0ece810cb3a7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:09:00+00:00",
+     "validated_at": "2026-12-07T15:44:35+00:00",
      "rows": 16342,
      "schema_kind": "declared",
      "error": null,
@@ -17574,7 +17580,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2018/resource/f867fd2d-5234-438e-b2b3-0ece810cb3a7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:09:05+00:00",
+     "validated_at": "2026-12-07T15:44:39+00:00",
      "rows": 73489,
      "schema_kind": "declared",
      "error": null,
@@ -17695,7 +17701,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2018/resource/f867fd2d-5234-438e-b2b3-0ece810cb3a7"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:09:17+00:00",
+     "validated_at": "2026-12-07T15:44:50+00:00",
      "rows": 372682,
      "schema_kind": "declared",
      "error": null,
@@ -17770,7 +17776,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2019/resource/49217844-eaec-4c21-8087-bf41893e4a40"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:09:18+00:00",
+     "validated_at": "2026-12-07T15:44:51+00:00",
      "rows": 1517,
      "schema_kind": "declared",
      "error": null,
@@ -17864,7 +17870,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2019/resource/49217844-eaec-4c21-8087-bf41893e4a40"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:09:20+00:00",
+     "validated_at": "2026-12-07T15:44:52+00:00",
      "rows": 1088,
      "schema_kind": "declared",
      "error": null,
@@ -17918,7 +17924,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2019/resource/49217844-eaec-4c21-8087-bf41893e4a40"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:09:26+00:00",
+     "validated_at": "2026-12-07T15:44:56+00:00",
      "rows": 71590,
      "schema_kind": "declared",
      "error": null,
@@ -17981,7 +17987,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2019/resource/49217844-eaec-4c21-8087-bf41893e4a40"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:09:28+00:00",
+     "validated_at": "2026-12-07T15:45:00+00:00",
      "rows": 16407,
      "schema_kind": "declared",
      "error": null,
@@ -18044,7 +18050,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2019/resource/49217844-eaec-4c21-8087-bf41893e4a40"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:09:52+00:00",
+     "validated_at": "2026-12-07T15:45:11+00:00",
      "rows": 379539,
      "schema_kind": "declared",
      "error": null,
@@ -18185,7 +18191,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:09:53+00:00",
+     "validated_at": "2026-12-07T15:45:12+00:00",
      "rows": 1517,
      "schema_kind": "datastore",
      "error": null,
@@ -18231,7 +18237,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:09:54+00:00",
+     "validated_at": "2026-12-07T15:45:13+00:00",
      "rows": 1517,
      "schema_kind": "datastore",
      "error": null,
@@ -18277,7 +18283,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:09:59+00:00",
+     "validated_at": "2026-12-07T15:45:18+00:00",
      "rows": 1517,
      "schema_kind": "datastore",
      "error": null,
@@ -18323,7 +18329,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:01+00:00",
+     "validated_at": "2026-12-07T15:45:24+00:00",
      "rows": 1517,
      "schema_kind": "datastore",
      "error": null,
@@ -18369,7 +18375,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:04+00:00",
+     "validated_at": "2026-12-07T15:45:27+00:00",
      "rows": 1517,
      "schema_kind": "datastore",
      "error": null,
@@ -18415,7 +18421,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:06+00:00",
+     "validated_at": "2026-12-07T15:45:31+00:00",
      "rows": 1517,
      "schema_kind": "datastore",
      "error": null,
@@ -18461,7 +18467,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:07+00:00",
+     "validated_at": "2026-12-07T15:45:33+00:00",
      "rows": 1517,
      "schema_kind": "datastore",
      "error": null,
@@ -18507,7 +18513,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:10+00:00",
+     "validated_at": "2026-12-07T15:45:35+00:00",
      "rows": 1517,
      "schema_kind": "datastore",
      "error": null,
@@ -18561,7 +18567,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:13+00:00",
+     "validated_at": "2026-12-07T15:45:39+00:00",
      "rows": 15446,
      "schema_kind": "declared",
      "error": null,
@@ -18632,7 +18638,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:14+00:00",
+     "validated_at": "2026-12-07T15:45:41+00:00",
      "rows": 15446,
      "schema_kind": "declared",
      "error": null,
@@ -18703,7 +18709,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:19+00:00",
+     "validated_at": "2026-12-07T15:45:43+00:00",
      "rows": 15446,
      "schema_kind": "declared",
      "error": null,
@@ -18774,7 +18780,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:20+00:00",
+     "validated_at": "2026-12-07T15:45:44+00:00",
      "rows": 15446,
      "schema_kind": "declared",
      "error": null,
@@ -18845,7 +18851,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:22+00:00",
+     "validated_at": "2026-12-07T15:45:46+00:00",
      "rows": 15446,
      "schema_kind": "declared",
      "error": null,
@@ -18916,7 +18922,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:23+00:00",
+     "validated_at": "2026-12-07T15:45:48+00:00",
      "rows": 15446,
      "schema_kind": "declared",
      "error": null,
@@ -18987,7 +18993,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:26+00:00",
+     "validated_at": "2026-12-07T15:45:49+00:00",
      "rows": 15446,
      "schema_kind": "declared",
      "error": null,
@@ -19058,7 +19064,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:28+00:00",
+     "validated_at": "2026-12-07T15:45:51+00:00",
      "rows": 15446,
      "schema_kind": "declared",
      "error": null,
@@ -19129,7 +19135,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:33+00:00",
+     "validated_at": "2026-12-07T15:45:57+00:00",
      "rows": 69467,
      "schema_kind": "declared",
      "error": null,
@@ -19205,7 +19211,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:39+00:00",
+     "validated_at": "2026-12-07T15:46:03+00:00",
      "rows": 69467,
      "schema_kind": "declared",
      "error": null,
@@ -19281,7 +19287,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:44+00:00",
+     "validated_at": "2026-12-07T15:46:09+00:00",
      "rows": 69467,
      "schema_kind": "declared",
      "error": null,
@@ -19357,7 +19363,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:49+00:00",
+     "validated_at": "2026-12-07T15:46:13+00:00",
      "rows": 69467,
      "schema_kind": "declared",
      "error": null,
@@ -19433,7 +19439,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:50+00:00",
+     "validated_at": "2026-12-07T15:46:14+00:00",
      "rows": 1050,
      "schema_kind": "declared",
      "error": null,
@@ -19550,7 +19556,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:51+00:00",
+     "validated_at": "2026-12-07T15:46:16+00:00",
      "rows": 1050,
      "schema_kind": "declared",
      "error": null,
@@ -19667,7 +19673,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:52+00:00",
+     "validated_at": "2026-12-07T15:46:17+00:00",
      "rows": 1050,
      "schema_kind": "declared",
      "error": null,
@@ -19784,7 +19790,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:10:53+00:00",
+     "validated_at": "2026-12-07T15:46:18+00:00",
      "rows": 1050,
      "schema_kind": "declared",
      "error": null,
@@ -19901,7 +19907,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:11:09+00:00",
+     "validated_at": "2026-12-07T15:46:29+00:00",
      "rows": 371059,
      "schema_kind": "declared",
      "error": null,
@@ -20022,7 +20028,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:11:23+00:00",
+     "validated_at": "2026-12-07T15:46:38+00:00",
      "rows": 371059,
      "schema_kind": "declared",
      "error": null,
@@ -20143,7 +20149,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-escolar-2020/resource/6efec6ab-a1a6-4b12-99fc-96e1a9bb7d90"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:11:38+00:00",
+     "validated_at": "2026-12-07T15:46:47+00:00",
      "rows": 371059,
      "schema_kind": "declared",
      "error": null,
@@ -20942,7 +20948,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/8c249c5c-2930-46a1-b222-57350030ce83"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:04+00:00",
+     "validated_at": "2026-12-07T15:46:48+00:00",
      "rows": 184,
      "schema_kind": "datastore",
      "error": null,
@@ -21003,7 +21009,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/ea3a44e3-f39c-418f-91d7-478a3b40a2f6"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:05+00:00",
+     "validated_at": "2026-12-07T15:46:49+00:00",
      "rows": 16,
      "schema_kind": "declared",
      "error": null,
@@ -21062,7 +21068,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/ea3a44e3-f39c-418f-91d7-478a3b40a2f6"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:07+00:00",
+     "validated_at": "2026-12-07T15:46:51+00:00",
      "rows": 298,
      "schema_kind": "declared",
      "error": null,
@@ -21110,7 +21116,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/27c18853-c3d9-4cad-9a48-39c6b7659366"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:08+00:00",
+     "validated_at": "2026-12-07T15:46:53+00:00",
      "rows": 173,
      "schema_kind": "declared",
      "error": null,
@@ -21169,7 +21175,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/27c18853-c3d9-4cad-9a48-39c6b7659366"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:09+00:00",
+     "validated_at": "2026-12-07T15:46:55+00:00",
      "rows": 7,
      "schema_kind": "declared",
      "error": null,
@@ -21232,7 +21238,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/5f42e32f-0833-480f-81cc-6ff44387fa9f"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:10+00:00",
+     "validated_at": "2026-12-07T15:46:55+00:00",
      "rows": 3,
      "schema_kind": "declared",
      "error": null,
@@ -21280,7 +21286,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/5f42e32f-0833-480f-81cc-6ff44387fa9f"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:11+00:00",
+     "validated_at": "2026-12-07T15:46:56+00:00",
      "rows": 3,
      "schema_kind": "declared",
      "error": null,
@@ -21325,7 +21331,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/5f42e32f-0833-480f-81cc-6ff44387fa9f"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:12+00:00",
+     "validated_at": "2026-12-07T15:46:57+00:00",
      "rows": 1,
      "schema_kind": "declared",
      "error": null,
@@ -21469,7 +21475,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/1cd6d111-3fd6-4f37-b382-74bc619015e0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:15+00:00",
+     "validated_at": "2026-12-07T15:46:59+00:00",
      "rows": 129,
      "schema_kind": "declared",
      "error": null,
@@ -21517,7 +21523,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/1cd6d111-3fd6-4f37-b382-74bc619015e0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:16+00:00",
+     "validated_at": "2026-12-07T15:46:59+00:00",
      "rows": 1,
      "schema_kind": "declared",
      "error": null,
@@ -21567,7 +21573,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/97be40a1-abfe-4960-a0b9-e9ce9957ae72"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:17+00:00",
+     "validated_at": "2026-12-07T15:47:00+00:00",
      "rows": 38,
      "schema_kind": "declared",
      "error": null,
@@ -21639,7 +21645,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/97be40a1-abfe-4960-a0b9-e9ce9957ae72"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:18+00:00",
+     "validated_at": "2026-12-07T15:47:01+00:00",
      "rows": 1,
      "schema_kind": "declared",
      "error": null,
@@ -21713,7 +21719,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/2977ce24-bed4-49f7-86c5-6418c557ec0c"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:19+00:00",
+     "validated_at": "2026-12-07T15:47:03+00:00",
      "rows": 706,
      "schema_kind": "declared",
      "error": null,
@@ -21761,7 +21767,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024/resource/2977ce24-bed4-49f7-86c5-6418c557ec0c"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:20+00:00",
+     "validated_at": "2026-12-07T15:47:04+00:00",
      "rows": 20,
      "schema_kind": "declared",
      "error": null,
@@ -21927,7 +21933,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:22+00:00",
+     "validated_at": "2026-12-07T15:47:06+00:00",
      "rows": 61225,
      "schema_kind": "declared",
      "error": null,
@@ -21988,7 +21994,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:26+00:00",
+     "validated_at": "2026-12-07T15:47:08+00:00",
      "rows": 86966,
      "schema_kind": "declared",
      "error": null,
@@ -22049,7 +22055,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:28+00:00",
+     "validated_at": "2026-12-07T15:47:10+00:00",
      "rows": 114653,
      "schema_kind": "declared",
      "error": null,
@@ -22110,7 +22116,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:31+00:00",
+     "validated_at": "2026-12-07T15:47:12+00:00",
      "rows": 108082,
      "schema_kind": "declared",
      "error": null,
@@ -22171,7 +22177,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:33+00:00",
+     "validated_at": "2026-12-07T15:47:13+00:00",
      "rows": 108082,
      "schema_kind": "declared",
      "error": null,
@@ -22232,7 +22238,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:36+00:00",
+     "validated_at": "2026-12-07T15:47:16+00:00",
      "rows": 93555,
      "schema_kind": "declared",
      "error": null,
@@ -22293,7 +22299,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:38+00:00",
+     "validated_at": "2026-12-07T15:47:18+00:00",
      "rows": 96633,
      "schema_kind": "declared",
      "error": null,
@@ -22351,7 +22357,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:44+00:00",
+     "validated_at": "2026-12-07T15:47:20+00:00",
      "rows": 96633,
      "schema_kind": "declared",
      "error": null,
@@ -22409,7 +22415,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:47+00:00",
+     "validated_at": "2026-12-07T15:47:22+00:00",
      "rows": 99079,
      "schema_kind": "declared",
      "error": null,
@@ -22467,7 +22473,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:50+00:00",
+     "validated_at": "2026-12-07T15:47:24+00:00",
      "rows": 88511,
      "schema_kind": "declared",
      "error": null,
@@ -22525,7 +22531,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:53+00:00",
+     "validated_at": "2026-12-07T15:47:27+00:00",
      "rows": 95643,
      "schema_kind": "declared",
      "error": null,
@@ -22583,7 +22589,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:57+00:00",
+     "validated_at": "2026-12-07T15:47:29+00:00",
      "rows": 95643,
      "schema_kind": "declared",
      "error": null,
@@ -22641,7 +22647,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:12:59+00:00",
+     "validated_at": "2026-12-07T15:47:31+00:00",
      "rows": 86489,
      "schema_kind": "declared",
      "error": null,
@@ -22699,7 +22705,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:03+00:00",
+     "validated_at": "2026-12-07T15:47:33+00:00",
      "rows": 87126,
      "schema_kind": "declared",
      "error": null,
@@ -22757,7 +22763,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:06+00:00",
+     "validated_at": "2026-12-07T15:47:36+00:00",
      "rows": 87126,
      "schema_kind": "declared",
      "error": null,
@@ -22815,7 +22821,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:09+00:00",
+     "validated_at": "2026-12-07T15:47:38+00:00",
      "rows": 79912,
      "schema_kind": "declared",
      "error": null,
@@ -22873,7 +22879,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:13+00:00",
+     "validated_at": "2026-12-07T15:47:40+00:00",
      "rows": 79912,
      "schema_kind": "declared",
      "error": null,
@@ -22931,7 +22937,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:17+00:00",
+     "validated_at": "2026-12-07T15:47:41+00:00",
      "rows": 82340,
      "schema_kind": "declared",
      "error": null,
@@ -22989,7 +22995,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:22+00:00",
+     "validated_at": "2026-12-07T15:47:44+00:00",
      "rows": 82340,
      "schema_kind": "declared",
      "error": null,
@@ -23047,7 +23053,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:24+00:00",
+     "validated_at": "2026-12-07T15:47:45+00:00",
      "rows": 89831,
      "schema_kind": "declared",
      "error": null,
@@ -23102,7 +23108,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:27+00:00",
+     "validated_at": "2026-12-07T15:47:46+00:00",
      "rows": 89831,
      "schema_kind": "declared",
      "error": null,
@@ -23157,7 +23163,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:29+00:00",
+     "validated_at": "2026-12-07T15:47:48+00:00",
      "rows": 100341,
      "schema_kind": "declared",
      "error": null,
@@ -23212,7 +23218,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:32+00:00",
+     "validated_at": "2026-12-07T15:47:50+00:00",
      "rows": 98355,
      "schema_kind": "declared",
      "error": null,
@@ -23267,7 +23273,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/central-de-atendimento-de-servicos-da-emlurb-156/resource/dd958bdb-3685-42b6-bb64-f5bca260196d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:34+00:00",
+     "validated_at": "2026-12-07T15:47:51+00:00",
      "rows": 98355,
      "schema_kind": "declared",
      "error": null,
@@ -23343,7 +23349,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/centro-comunitario-da-paz-compaz/resource/30e12b5b-7e6f-4d4c-971d-9c4c68b36042"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:35+00:00",
+     "validated_at": "2026-12-07T15:47:52+00:00",
      "rows": 6,
      "schema_kind": "declared",
      "error": null,
@@ -23414,7 +23420,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/centro-de-atencao-psicossocial-caps/resource/8aa92056-1c91-432c-a1c8-95faa9758328"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:36+00:00",
+     "validated_at": "2026-12-07T15:47:53+00:00",
      "rows": 16,
      "schema_kind": "declared",
      "error": null,
@@ -23498,7 +23504,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/centro-de-testagem-e-aconselhamento-em-ist-aids/resource/730e1581-be2b-406e-a4a9-bc47d7d2187e"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:36+00:00",
+     "validated_at": "2026-12-07T15:47:54+00:00",
      "rows": 100,
      "schema_kind": "declared",
      "error": null,
@@ -23592,7 +23598,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/centros-de-especialidades-odontologicas/resource/9acd70a5-e552-4145-ba05-62bb1aea1d08"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:37+00:00",
+     "validated_at": "2026-12-07T15:47:55+00:00",
      "rows": 9,
      "schema_kind": "declared",
      "error": null,
@@ -23658,7 +23664,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/centros-de-especialidades-odontologicas/resource/9acd70a5-e552-4145-ba05-62bb1aea1d08"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:38+00:00",
+     "validated_at": "2026-12-07T15:47:56+00:00",
      "rows": 1,
      "schema_kind": "declared",
      "error": null,
@@ -23739,7 +23745,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/centros-de-referencias/resource/8ca94aa2-f86c-4b31-b1f6-f1781fe52243"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:39+00:00",
+     "validated_at": "2026-12-07T15:47:57+00:00",
      "rows": 4,
      "schema_kind": "declared",
      "error": null,
@@ -23826,7 +23832,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/ciclovias-ciclofaixas-estacoes-de-aluguel-de-bikes-e-rotas/resource/97852268-14a6-45a2-9750-3d550276bf22"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:40+00:00",
+     "validated_at": "2026-12-07T15:47:58+00:00",
      "rows": 90,
      "schema_kind": "declared",
      "error": null,
@@ -23901,7 +23907,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/classificacao-nacional-de-atividades-economicas-cnae/resource/e3b14255-613e-400e-8473-ec7ea2044e53"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:42+00:00",
+     "validated_at": "2026-12-07T15:47:59+00:00",
      "rows": 822,
      "schema_kind": "declared",
      "error": null,
@@ -23996,7 +24002,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/conecta-recife/resource/699f6f20-ca05-4df7-88ec-415eabea4026"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:43+00:00",
+     "validated_at": "2026-12-07T15:48:00+00:00",
      "rows": 472,
      "schema_kind": "declared",
      "error": null,
@@ -24056,7 +24062,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/conecta-recife/resource/84f36c5e-8ba2-4e12-92fa-96727681c833"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:11:07+00:00",
+     "validated_at": "2026-12-07T15:39:25+00:00",
      "rows": 4247,
      "schema_kind": "declared",
      "error": null,
@@ -24208,7 +24214,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:44+00:00",
+     "validated_at": "2026-12-07T15:48:01+00:00",
      "rows": 19,
      "schema_kind": "datastore",
      "error": null,
@@ -24257,7 +24263,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:46+00:00",
+     "validated_at": "2026-12-07T15:48:02+00:00",
      "rows": 536,
      "schema_kind": "datastore",
      "error": null,
@@ -24296,7 +24302,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:46+00:00",
+     "validated_at": "2026-12-07T15:48:03+00:00",
      "rows": 441,
      "schema_kind": "datastore",
      "error": null,
@@ -24335,7 +24341,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:47+00:00",
+     "validated_at": "2026-12-07T15:48:04+00:00",
      "rows": 441,
      "schema_kind": "datastore",
      "error": null,
@@ -24374,7 +24380,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:48+00:00",
+     "validated_at": "2026-12-07T15:48:05+00:00",
      "rows": 433,
      "schema_kind": "datastore",
      "error": null,
@@ -24413,7 +24419,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:49+00:00",
+     "validated_at": "2026-12-07T15:48:06+00:00",
      "rows": 433,
      "schema_kind": "datastore",
      "error": null,
@@ -24481,7 +24487,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/consultorio-na-rua/resource/6cc208bb-d361-4d29-864a-44252e4d9675"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:50+00:00",
+     "validated_at": "2026-12-07T15:48:07+00:00",
      "rows": 2,
      "schema_kind": "declared",
      "error": null,
@@ -24640,7 +24646,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/contratos/resource/10eba1cb-55c6-4a2e-8761-aca521b8fdff"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:53+00:00",
+     "validated_at": "2026-12-07T15:48:09+00:00",
      "rows": 13390,
      "schema_kind": "datastore",
      "error": null,
@@ -24795,7 +24801,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/contratos-de-gestao/resource/f2b05290-7f19-41ae-a471-92594cb3a460"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:53+00:00",
+     "validated_at": "2026-12-07T15:48:10+00:00",
      "rows": 12,
      "schema_kind": "declared",
      "error": null,
@@ -24842,7 +24848,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:54+00:00",
+     "validated_at": "2026-12-07T15:48:10+00:00",
      "rows": 31,
      "schema_kind": null,
      "error": null,
@@ -24929,7 +24935,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/conviva-feiras-e-mercados/resource/3f0d94c5-a9be-4a9e-8525-424c8217805c"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:55+00:00",
+     "validated_at": "2026-12-07T15:48:11+00:00",
      "rows": 17,
      "schema_kind": "declared",
      "error": null,
@@ -24988,7 +24994,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/conviva-feiras-e-mercados/resource/f2f17211-b119-438c-a4d2-9360bf997f84"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:56+00:00",
+     "validated_at": "2026-12-07T15:48:12+00:00",
      "rows": 6,
      "schema_kind": "declared",
      "error": null,
@@ -25064,7 +25070,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/cuidados-integra/resource/1188316e-a9f9-4f74-9f9c-6895daced6a4"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:57+00:00",
+     "validated_at": "2026-12-07T15:48:13+00:00",
      "rows": 2,
      "schema_kind": "declared",
      "error": null,
@@ -25161,7 +25167,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/defesa-civil/resource/bb0c4134-cac8-4588-88be-97fed5a11759"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:13:58+00:00",
+     "validated_at": "2026-12-07T15:48:14+00:00",
      "rows": 401,
      "schema_kind": "declared",
      "error": null,
@@ -25214,7 +25220,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:00+00:00",
+     "validated_at": "2026-12-07T15:48:15+00:00",
      "rows": 1452,
      "schema_kind": "datastore",
      "error": null,
@@ -25404,7 +25410,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:01+00:00",
+     "validated_at": "2026-12-07T15:48:16+00:00",
      "rows": 41,
      "schema_kind": null,
      "error": null,
@@ -25432,7 +25438,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:02+00:00",
+     "validated_at": "2026-12-07T15:48:17+00:00",
      "rows": 41,
      "schema_kind": null,
      "error": null,
@@ -25468,7 +25474,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/demandas-dos-cidadaos-e-servicos-dados-vivos-recife/resource/928eacb9-c44d-4cfc-9916-da58521c5ec2"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:03+00:00",
+     "validated_at": "2026-12-07T15:48:18+00:00",
      "rows": 103,
      "schema_kind": "declared",
      "error": null,
@@ -25526,7 +25532,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/demandas-dos-cidadaos-e-servicos-dados-vivos-recife/resource/928eacb9-c44d-4cfc-9916-da58521c5ec2"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:04+00:00",
+     "validated_at": "2026-12-07T15:48:19+00:00",
      "rows": 103,
      "schema_kind": "declared",
      "error": null,
@@ -25584,7 +25590,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/demandas-dos-cidadaos-e-servicos-dados-vivos-recife/resource/f0f7601f-6048-49a7-895d-9933bebd9f25"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:05+00:00",
+     "validated_at": "2026-12-07T15:48:20+00:00",
      "rows": 173,
      "schema_kind": "declared",
      "error": null,
@@ -25645,7 +25651,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/demandas-dos-cidadaos-e-servicos-dados-vivos-recife/resource/f0f7601f-6048-49a7-895d-9933bebd9f25"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:06+00:00",
+     "validated_at": "2026-12-07T15:48:21+00:00",
      "rows": 173,
      "schema_kind": "declared",
      "error": null,
@@ -25706,7 +25712,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/demandas-dos-cidadaos-e-servicos-dados-vivos-recife/resource/70ba74a8-9d49-4449-8a11-6edc5b60ab2c"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:07+00:00",
+     "validated_at": "2026-12-07T15:48:22+00:00",
      "rows": 1,
      "schema_kind": "declared",
      "error": null,
@@ -25764,7 +25770,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/demandas-dos-cidadaos-e-servicos-dados-vivos-recife/resource/70ba74a8-9d49-4449-8a11-6edc5b60ab2c"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:08+00:00",
+     "validated_at": "2026-12-07T15:48:23+00:00",
      "rows": 1,
      "schema_kind": "declared",
      "error": null,
@@ -25903,7 +25909,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:18+00:00",
+     "validated_at": "2026-12-07T15:48:29+00:00",
      "rows": 111364,
      "schema_kind": "declared",
      "error": null,
@@ -25971,7 +25977,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:25+00:00",
+     "validated_at": "2026-12-07T15:48:33+00:00",
      "rows": 101373,
      "schema_kind": "declared",
      "error": null,
@@ -26026,7 +26032,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:32+00:00",
+     "validated_at": "2026-12-07T15:48:38+00:00",
      "rows": 103990,
      "schema_kind": "declared",
      "error": null,
@@ -26081,7 +26087,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:37+00:00",
+     "validated_at": "2026-12-07T15:48:42+00:00",
      "rows": 95430,
      "schema_kind": "declared",
      "error": null,
@@ -26136,7 +26142,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:46+00:00",
+     "validated_at": "2026-12-07T15:48:48+00:00",
      "rows": 113502,
      "schema_kind": "declared",
      "error": null,
@@ -26191,7 +26197,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:14:55+00:00",
+     "validated_at": "2026-12-07T15:48:53+00:00",
      "rows": 112112,
      "schema_kind": "declared",
      "error": null,
@@ -26246,7 +26252,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:15:03+00:00",
+     "validated_at": "2026-12-07T15:48:58+00:00",
      "rows": 116321,
      "schema_kind": "declared",
      "error": null,
@@ -26301,7 +26307,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:15:09+00:00",
+     "validated_at": "2026-12-07T15:49:04+00:00",
      "rows": 106775,
      "schema_kind": "declared",
      "error": null,
@@ -26356,7 +26362,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:15:16+00:00",
+     "validated_at": "2026-12-07T15:49:09+00:00",
      "rows": 104260,
      "schema_kind": "declared",
      "error": null,
@@ -26411,7 +26417,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:15:26+00:00",
+     "validated_at": "2026-12-07T15:49:13+00:00",
      "rows": 99446,
      "schema_kind": "declared",
      "error": null,
@@ -26466,7 +26472,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:15:34+00:00",
+     "validated_at": "2026-12-07T15:49:18+00:00",
      "rows": 96334,
      "schema_kind": "declared",
      "error": null,
@@ -26521,7 +26527,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:15:40+00:00",
+     "validated_at": "2026-12-07T15:49:21+00:00",
      "rows": 87167,
      "schema_kind": "declared",
      "error": null,
@@ -26576,7 +26582,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:15:45+00:00",
+     "validated_at": "2026-12-07T15:49:25+00:00",
      "rows": 92047,
      "schema_kind": "declared",
      "error": null,
@@ -26631,7 +26637,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:15:52+00:00",
+     "validated_at": "2026-12-07T15:49:28+00:00",
      "rows": 102992,
      "schema_kind": "declared",
      "error": null,
@@ -26689,7 +26695,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:15:59+00:00",
+     "validated_at": "2026-12-07T15:49:32+00:00",
      "rows": 92306,
      "schema_kind": "declared",
      "error": null,
@@ -26757,7 +26763,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:06+00:00",
+     "validated_at": "2026-12-07T15:49:35+00:00",
      "rows": 94178,
      "schema_kind": "declared",
      "error": null,
@@ -26825,7 +26831,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:12+00:00",
+     "validated_at": "2026-12-07T15:49:40+00:00",
      "rows": 106164,
      "schema_kind": "declared",
      "error": null,
@@ -26893,7 +26899,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:21+00:00",
+     "validated_at": "2026-12-07T15:49:46+00:00",
      "rows": 117323,
      "schema_kind": "declared",
      "error": null,
@@ -26961,7 +26967,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:30+00:00",
+     "validated_at": "2026-12-07T15:49:50+00:00",
      "rows": 102699,
      "schema_kind": "declared",
      "error": null,
@@ -27029,7 +27035,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:37+00:00",
+     "validated_at": "2026-12-07T15:49:55+00:00",
      "rows": 97368,
      "schema_kind": "declared",
      "error": null,
@@ -27096,7 +27102,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:39+00:00",
+     "validated_at": "2026-12-07T15:49:56+00:00",
      "rows": 1685,
      "schema_kind": "declared",
      "error": null,
@@ -27164,7 +27170,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/39289967-8445-41aa-8748-4ba6bcc6e197"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:48+00:00",
+     "validated_at": "2026-12-07T15:50:01+00:00",
      "rows": 127119,
      "schema_kind": "declared",
      "error": null,
@@ -27231,7 +27237,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/22c8d560-21f0-4f62-a462-da050ebd3625"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:49+00:00",
+     "validated_at": "2026-12-07T15:50:02+00:00",
      "rows": 1871,
      "schema_kind": "declared",
      "error": null,
@@ -27279,7 +27285,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/d3c73ee0-cb0e-466e-af4a-c0179252aac1"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:50+00:00",
+     "validated_at": "2026-12-07T15:50:04+00:00",
      "rows": 4479,
      "schema_kind": "declared",
      "error": null,
@@ -27326,7 +27332,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/fcc19504-c185-4a8e-b1ff-646727e3ece0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:54+00:00",
+     "validated_at": "2026-12-07T15:50:08+00:00",
      "rows": 47003,
      "schema_kind": "declared",
      "error": null,
@@ -27386,7 +27392,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/5c002ab6-f3b5-4277-bbd9-620f738239ea"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:56+00:00",
+     "validated_at": "2026-12-07T15:50:09+00:00",
      "rows": 12091,
      "schema_kind": "declared",
      "error": null,
@@ -27439,7 +27445,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/22c8d560-21f0-4f62-a462-da050ebd3625"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:57+00:00",
+     "validated_at": "2026-12-07T15:50:10+00:00",
      "rows": 2010,
      "schema_kind": "declared",
      "error": null,
@@ -27487,7 +27493,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/d3c73ee0-cb0e-466e-af4a-c0179252aac1"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:16:58+00:00",
+     "validated_at": "2026-12-07T15:50:11+00:00",
      "rows": 4210,
      "schema_kind": "declared",
      "error": null,
@@ -27535,7 +27541,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/fcc19504-c185-4a8e-b1ff-646727e3ece0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:17:03+00:00",
+     "validated_at": "2026-12-07T15:50:15+00:00",
      "rows": 45225,
      "schema_kind": "declared",
      "error": null,
@@ -27595,7 +27601,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/5c002ab6-f3b5-4277-bbd9-620f738239ea"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:17:04+00:00",
+     "validated_at": "2026-12-07T15:50:16+00:00",
      "rows": 11267,
      "schema_kind": "declared",
      "error": null,
@@ -27649,7 +27655,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/6d6a50fa-2e87-47ee-89c5-af1a8e4c95bf"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:17:06+00:00",
+     "validated_at": "2026-12-07T15:50:18+00:00",
      "rows": 4248,
      "schema_kind": "declared",
      "error": null,
@@ -27717,7 +27723,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/22c8d560-21f0-4f62-a462-da050ebd3625"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:17:07+00:00",
+     "validated_at": "2026-12-07T15:50:19+00:00",
      "rows": 824,
      "schema_kind": "declared",
      "error": null,
@@ -27765,7 +27771,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/d3c73ee0-cb0e-466e-af4a-c0179252aac1"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:17:08+00:00",
+     "validated_at": "2026-12-07T15:50:20+00:00",
      "rows": 1794,
      "schema_kind": "declared",
      "error": null,
@@ -27813,7 +27819,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/5c002ab6-f3b5-4277-bbd9-620f738239ea"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:17:09+00:00",
+     "validated_at": "2026-12-07T15:50:21+00:00",
      "rows": 4524,
      "schema_kind": "declared",
      "error": null,
@@ -27865,7 +27871,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/6d6a50fa-2e87-47ee-89c5-af1a8e4c95bf"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:17:11+00:00",
+     "validated_at": "2026-12-07T15:50:22+00:00",
      "rows": 1588,
      "schema_kind": "declared",
      "error": null,
@@ -27933,7 +27939,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias/resource/fcc19504-c185-4a8e-b1ff-646727e3ece0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:17:12+00:00",
+     "validated_at": "2026-12-07T15:50:24+00:00",
      "rows": 21223,
      "schema_kind": "declared",
      "error": null,
@@ -28009,7 +28015,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/destinacao-de-residuos-solidos/resource/1d421094-25c5-4c56-ac7a-3241e11970aa"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:17:13+00:00",
+     "validated_at": "2026-12-07T15:50:24+00:00",
      "rows": 79,
      "schema_kind": "declared",
      "error": null,
@@ -28106,8 +28112,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:59+00:00",
-     "rows": 137,
+     "validated_at": "2026-12-07T15:38:15+00:00",
+     "rows": 142,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -28116,18 +28122,16 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [],
-      "undeclared": [
-       "edicao"
-      ],
+      "undeclared": [],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 137
+        "maxLength": 142
        }
       }
      },
@@ -28160,8 +28164,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:47:04+00:00",
-     "rows": 139,
+     "validated_at": "2026-12-07T15:38:20+00:00",
+     "rows": 144,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -28170,11 +28174,12 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [
        "ano",
        "dataEdicao",
        "download",
+       "edicao",
        "file",
        "id",
        "nome"
@@ -28183,17 +28188,16 @@
        "content",
        "contentType",
        "doc",
-       "edicao",
        "int",
        "lst"
       ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
-        "maxLength": 137
+        "maxLength": 142
        }
       }
      },
@@ -28225,7 +28229,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:15+00:00",
+     "validated_at": "2026-12-07T15:37:33+00:00",
      "rows": 165,
      "schema_kind": "declared",
      "error": null,
@@ -28235,14 +28239,12 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [],
-      "undeclared": [
-       "edicao"
-      ],
+      "undeclared": [],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28279,7 +28281,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:20+00:00",
+     "validated_at": "2026-12-07T15:37:37+00:00",
      "rows": 167,
      "schema_kind": "declared",
      "error": null,
@@ -28289,11 +28291,12 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [
        "ano",
        "dataEdicao",
        "download",
+       "edicao",
        "file",
        "id",
        "nome"
@@ -28302,13 +28305,12 @@
        "content",
        "contentType",
        "doc",
-       "edicao",
        "int",
        "lst"
       ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28344,7 +28346,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:21+00:00",
+     "validated_at": "2026-12-07T15:37:38+00:00",
      "rows": 182,
      "schema_kind": "declared",
      "error": null,
@@ -28354,14 +28356,12 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [],
-      "undeclared": [
-       "edicao"
-      ],
+      "undeclared": [],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28398,7 +28398,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:25+00:00",
+     "validated_at": "2026-12-07T15:37:41+00:00",
      "rows": 184,
      "schema_kind": "declared",
      "error": null,
@@ -28408,11 +28408,12 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [
        "ano",
        "dataEdicao",
        "download",
+       "edicao",
        "file",
        "id",
        "nome"
@@ -28421,13 +28422,12 @@
        "content",
        "contentType",
        "doc",
-       "edicao",
        "int",
        "lst"
       ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28463,7 +28463,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:28+00:00",
+     "validated_at": "2026-12-07T15:37:42+00:00",
      "rows": 171,
      "schema_kind": "declared",
      "error": null,
@@ -28473,14 +28473,12 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [],
-      "undeclared": [
-       "edicao"
-      ],
+      "undeclared": [],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28517,7 +28515,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:32+00:00",
+     "validated_at": "2026-12-07T15:37:47+00:00",
      "rows": 173,
      "schema_kind": "declared",
      "error": null,
@@ -28527,11 +28525,12 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [
        "ano",
        "dataEdicao",
        "download",
+       "edicao",
        "file",
        "id",
        "nome"
@@ -28540,13 +28539,12 @@
        "content",
        "contentType",
        "doc",
-       "edicao",
        "int",
        "lst"
       ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28582,7 +28580,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:33+00:00",
+     "validated_at": "2026-12-07T15:37:48+00:00",
      "rows": 194,
      "schema_kind": "declared",
      "error": null,
@@ -28592,14 +28590,12 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [],
-      "undeclared": [
-       "edicao"
-      ],
+      "undeclared": [],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28636,7 +28632,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:39+00:00",
+     "validated_at": "2026-12-07T15:37:55+00:00",
      "rows": 196,
      "schema_kind": "declared",
      "error": null,
@@ -28646,11 +28642,12 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [
        "ano",
        "dataEdicao",
        "download",
+       "edicao",
        "file",
        "id",
        "nome"
@@ -28659,13 +28656,12 @@
        "content",
        "contentType",
        "doc",
-       "edicao",
        "int",
        "lst"
       ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28701,7 +28697,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:40+00:00",
+     "validated_at": "2026-12-07T15:37:56+00:00",
      "rows": 172,
      "schema_kind": "declared",
      "error": null,
@@ -28711,14 +28707,12 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [],
-      "undeclared": [
-       "edicao"
-      ],
+      "undeclared": [],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28755,7 +28749,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:45+00:00",
+     "validated_at": "2026-12-07T15:38:02+00:00",
      "rows": 174,
      "schema_kind": "declared",
      "error": null,
@@ -28765,11 +28759,12 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [
        "ano",
        "dataEdicao",
        "download",
+       "edicao",
        "file",
        "id",
        "nome"
@@ -28778,13 +28773,12 @@
        "content",
        "contentType",
        "doc",
-       "edicao",
        "int",
        "lst"
       ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28820,7 +28814,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:46+00:00",
+     "validated_at": "2026-12-07T15:38:03+00:00",
      "rows": 168,
      "schema_kind": "declared",
      "error": null,
@@ -28830,14 +28824,12 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.167659,
+      "error_rate": 0.143707,
       "missing": [],
-      "undeclared": [
-       "edicao"
-      ],
+      "undeclared": [],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28877,7 +28869,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:52+00:00",
+     "validated_at": "2026-12-07T15:38:08+00:00",
      "rows": 170,
      "schema_kind": "declared",
      "error": null,
@@ -28887,11 +28879,12 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.167659,
+      "error_rate": 0.143707,
       "missing": [
        "ano",
        "dataEdicao",
        "download",
+       "edicao",
        "file",
        "id",
        "nome"
@@ -28900,13 +28893,12 @@
        "content",
        "contentType",
        "doc",
-       "edicao",
        "int",
        "lst"
       ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28945,7 +28937,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:52+00:00",
+     "validated_at": "2026-12-07T15:38:09+00:00",
      "rows": 155,
      "schema_kind": "declared",
      "error": null,
@@ -28955,14 +28947,12 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [],
-      "undeclared": [
-       "edicao"
-      ],
+      "undeclared": [],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -28999,7 +28989,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:58+00:00",
+     "validated_at": "2026-12-07T15:38:15+00:00",
      "rows": 157,
      "schema_kind": "declared",
      "error": null,
@@ -29009,11 +28999,12 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [
        "ano",
        "dataEdicao",
        "download",
+       "edicao",
        "file",
        "id",
        "nome"
@@ -29022,13 +29013,12 @@
        "content",
        "contentType",
        "doc",
-       "edicao",
        "int",
        "lst"
       ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -29064,7 +29054,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:47:05+00:00",
+     "validated_at": "2026-12-07T15:38:21+00:00",
      "rows": 145,
      "schema_kind": "declared",
      "error": null,
@@ -29074,14 +29064,12 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [],
-      "undeclared": [
-       "edicao"
-      ],
+      "undeclared": [],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -29118,7 +29106,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:00+00:00",
+     "validated_at": "2026-12-07T15:37:32+00:00",
      "rows": 147,
      "schema_kind": "declared",
      "error": null,
@@ -29128,11 +29116,12 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [
        "ano",
        "dataEdicao",
        "download",
+       "edicao",
        "file",
        "id",
        "nome"
@@ -29141,13 +29130,12 @@
        "content",
        "contentType",
        "doc",
-       "edicao",
        "int",
        "lst"
       ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -29183,7 +29171,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:47:06+00:00",
+     "validated_at": "2026-12-07T15:38:22+00:00",
      "rows": 148,
      "schema_kind": "declared",
      "error": null,
@@ -29193,14 +29181,12 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [],
-      "undeclared": [
-       "edicao"
-      ],
+      "undeclared": [],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -29237,7 +29223,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:45:56+00:00",
+     "validated_at": "2026-12-07T15:37:29+00:00",
      "rows": 150,
      "schema_kind": "declared",
      "error": null,
@@ -29247,11 +29233,12 @@
      "distinct_headers": 3,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [
        "ano",
        "dataEdicao",
        "download",
+       "edicao",
        "file",
        "id",
        "nome"
@@ -29260,13 +29247,12 @@
        "content",
        "contentType",
        "doc",
-       "edicao",
        "int",
        "lst"
       ],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -29302,7 +29288,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:38:54+00:00",
+     "validated_at": "2026-12-07T15:37:26+00:00",
      "rows": 146,
      "schema_kind": "declared",
      "error": null,
@@ -29312,14 +29298,12 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.166667,
+      "error_rate": 0.142857,
       "missing": [],
-      "undeclared": [
-       "edicao"
-      ],
+      "undeclared": [],
       "spelling": {},
       "similar_names": {},
-      "declared_fields": 6,
+      "declared_fields": 7,
       "inferred_formats": {},
       "errors_by_field": {
        "download": {
@@ -29355,19 +29339,50 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227"
      },
-     "status": "error",
-     "validated_at": null,
-     "rows": null,
+     "status": "ok",
+     "validated_at": "2026-12-07T15:37:25+00:00",
+     "rows": 148,
      "schema_kind": "declared",
-     "error": "ProtocolError: (…, IncompleteRead(22953446 bytes read, 2907346 more expected))",
-     "encodings": null,
-     "distinct_headers": null,
-     "conformance": null,
+     "error": null,
+     "encodings": [
+      "utf-8"
+     ],
+     "distinct_headers": 3,
+     "conformance": {
+      "pass": false,
+      "error_rate": 0.142857,
+      "missing": [
+       "ano",
+       "dataEdicao",
+       "download",
+       "edicao",
+       "file",
+       "id",
+       "nome"
+      ],
+      "undeclared": [
+       "content",
+       "contentType",
+       "doc",
+       "int",
+       "lst"
+      ],
+      "spelling": {},
+      "similar_names": {},
+      "declared_fields": 7,
+      "inferred_formats": {},
+      "errors_by_field": {
+       "download": {
+        "maxLength": 146
+       }
+      }
+     },
      "drift_events": 0,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
-      "declared": "schemas/diario-oficial/e2c0277d-7b74-4807-b614-fbcbbeba7597.declared.json"
+      "declared": "schemas/diario-oficial/e2c0277d-7b74-4807-b614-fbcbbeba7597.declared.json",
+      "observed": "schemas/diario-oficial/e2c0277d-7b74-4807-b614-fbcbbeba7597.observed.json"
      }
     },
     {
@@ -29389,11 +29404,11 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-11-16T12:11:10+00:00",
      "rows": 7475,
      "schema_kind": "declared",
-     "error": null,
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/8ab1e248-e5b6-4321-8484-ee2f12e7111c/download/diario-oficial-2015.csv",
      "encodings": [
       "utf-8"
      ],
@@ -29451,11 +29466,11 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-11-16T12:11:13+00:00",
      "rows": 6581,
      "schema_kind": "declared",
-     "error": null,
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/90183a08-0247-4f86-be00-b8c709057e7f/download/diario-oficial-2014.csv",
      "encodings": [
       "utf-8"
      ],
@@ -29513,11 +29528,11 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-11-16T12:11:35+00:00",
      "rows": 5982,
      "schema_kind": "declared",
-     "error": null,
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/a645e96d-8ec1-41f1-b09c-c092b8d53ae0/download/diario-oficial-2013.csv",
      "encodings": [
       "utf-8"
      ],
@@ -29575,11 +29590,11 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-11-16T12:11:16+00:00",
      "rows": 5859,
      "schema_kind": "declared",
-     "error": null,
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/86830258-6e6e-4bcc-a47f-d98d705a4174/download/diario-oficial-2012.csv",
      "encodings": [
       "utf-8"
      ],
@@ -29634,11 +29649,11 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-11-16T12:11:18+00:00",
      "rows": 5578,
      "schema_kind": "declared",
-     "error": null,
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/e09a63d9-421e-43b6-b9ff-8341556dee9a/download/diario-oficial-2011.csv",
      "encodings": [
       "utf-8"
      ],
@@ -29693,11 +29708,11 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-11-16T12:11:20+00:00",
      "rows": 4989,
      "schema_kind": "declared",
-     "error": null,
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/076593d3-c103-414c-b9f1-30f254a7503a/download/diario-oficial-2010.csv",
      "encodings": [
       "utf-8"
      ],
@@ -29755,11 +29770,11 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-11-16T12:11:22+00:00",
      "rows": 5144,
      "schema_kind": "declared",
-     "error": null,
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/70fb3e0f-7aec-4256-adfe-b714b1eb57d3/download/diario-oficial-2009.csv",
      "encodings": [
       "utf-8"
      ],
@@ -29817,11 +29832,11 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-11-16T12:11:24+00:00",
      "rows": 5809,
      "schema_kind": "declared",
-     "error": null,
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/b4725b1b-a19a-4338-8401-f7f0f29703a1/download/diario-oficial-2008.csv",
      "encodings": [
       "utf-8"
      ],
@@ -29879,11 +29894,11 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-11-16T12:11:27+00:00",
      "rows": 6365,
      "schema_kind": "declared",
-     "error": null,
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/924216b5-0b2b-4085-b70f-32d76e682eac/download/diario-oficial-2007.csv",
      "encodings": [
       "utf-8"
      ],
@@ -29941,11 +29956,11 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-11-16T12:11:29+00:00",
      "rows": 5435,
      "schema_kind": "declared",
-     "error": null,
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/5f8abfed-6978-4fa3-890a-7ec51075f66a/download/diario-oficial-2006.csv",
      "encodings": [
       "utf-8"
      ],
@@ -30003,11 +30018,11 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-11-16T12:11:31+00:00",
      "rows": 5089,
      "schema_kind": "declared",
-     "error": null,
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/7d7714ad-bf14-4ef2-8a61-96e6df568dec/download/diario-oficial-2005.csv",
      "encodings": [
       "utf-8"
      ],
@@ -30065,11 +30080,11 @@
       "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/6583b691-63de-463f-be9f-af14a41a0a36/download/dicionario-de-dados-do-diario-oficial-ate-2015.json",
       "page": "https://dados.recife.pe.gov.br/dataset/diario-oficial/resource/6583b691-63de-463f-be9f-af14a41a0a36"
      },
-     "status": "ok",
+     "status": "error",
      "validated_at": "2026-11-16T12:11:33+00:00",
      "rows": 4265,
      "schema_kind": "declared",
-     "error": null,
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/27861405-af21-4a6d-8ae8-52614eec01ae/download/diario-oficial-2004.csv",
      "encodings": [
       "utf-8"
      ],
@@ -30180,7 +30195,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/distritos-sanitarios/resource/aa1150f1-4a7f-45ca-a9aa-7379c470de6a"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:23+00:00",
+     "validated_at": "2026-12-07T15:50:25+00:00",
      "rows": 94,
      "schema_kind": "declared",
      "error": null,
@@ -30256,7 +30271,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/efetivo/resource/522859d1-76c2-4904-aa70-d89178e1cb0f"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:24+00:00",
+     "validated_at": "2026-12-07T15:50:26+00:00",
      "rows": 1767,
      "schema_kind": "declared",
      "error": null,
@@ -30305,7 +30320,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:25+00:00",
+     "validated_at": "2026-12-07T15:50:28+00:00",
      "rows": 391,
      "schema_kind": "datastore",
      "error": null,
@@ -30354,7 +30369,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:26+00:00",
+     "validated_at": "2026-12-07T15:50:29+00:00",
      "rows": 558,
      "schema_kind": "datastore",
      "error": null,
@@ -30393,7 +30408,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:27+00:00",
+     "validated_at": "2026-12-07T15:50:30+00:00",
      "rows": 6787,
      "schema_kind": "datastore",
      "error": null,
@@ -30446,7 +30461,7 @@
      "name": "Empresa Inativas da Cidade do Recife",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/3442510c-c85a-4271-bd2d-49cdff392459/resource/e080550e-7238-444b-a821-8f5acfd82df2/download/empresasinativender.csv",
-     "size": 115181288,
+     "size": 122323033,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -30461,8 +30476,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/empresas-da-cidade-do-recife/resource/68ed40b0-5121-42ad-be12-14a081cfafa9"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T12:20:29+00:00",
-     "rows": 421722,
+     "validated_at": "2026-12-07T15:38:32+00:00",
+     "rows": 424226,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -30514,7 +30529,7 @@
      "name": "Empresas Ativas  do Recife",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/3442510c-c85a-4271-bd2d-49cdff392459/resource/6d5e72aa-3f4b-4dc3-817c-0e0305cef538/download/empresasativender.csv",
-     "size": 124167791,
+     "size": 124402066,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -30529,8 +30544,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/empresas-da-cidade-do-recife/resource/68ed40b0-5121-42ad-be12-14a081cfafa9"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T12:36:55+00:00",
-     "rows": 439905,
+     "validated_at": "2026-12-07T15:38:40+00:00",
+     "rows": 445228,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -30555,7 +30570,14 @@
       "spelling": {},
       "similar_names": {},
       "declared_fields": 22,
-      "inferred_formats": {},
+      "inferred_formats": {
+       "latitude": {
+        "decimalChar": ","
+       },
+       "longitude": {
+        "decimalChar": ","
+       }
+      },
       "errors_by_field": {}
      },
      "drift_events": 0,
@@ -30610,7 +30632,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:28+00:00",
+     "validated_at": "2026-12-07T15:50:31+00:00",
      "rows": 68,
      "schema_kind": "datastore",
      "error": null,
@@ -30649,7 +30671,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:29+00:00",
+     "validated_at": "2026-12-07T15:50:32+00:00",
      "rows": 22,
      "schema_kind": null,
      "error": null,
@@ -30716,7 +30738,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/equipamentos-de-monitoramento-e-fiscalizacao-de-transito/resource/3e2ad9c3-349f-444a-84ab-ed823d86a5f5"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:30+00:00",
+     "validated_at": "2026-12-07T15:50:33+00:00",
      "rows": 87,
      "schema_kind": "declared",
      "error": null,
@@ -30783,7 +30805,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/equipamentos-de-monitoramento-e-fiscalizacao-de-transito/resource/5543f643-6bc1-4089-9a27-bf1611589302"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:30+00:00",
+     "validated_at": "2026-12-07T15:50:34+00:00",
      "rows": 51,
      "schema_kind": "declared",
      "error": null,
@@ -30852,7 +30874,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/equipamentos-esportivos/resource/1cc62479-aaf4-426d-9875-77d059d501d5"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:32+00:00",
+     "validated_at": "2026-12-07T15:50:35+00:00",
      "rows": 35,
      "schema_kind": "declared",
      "error": null,
@@ -30961,7 +30983,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:33+00:00",
+     "validated_at": "2026-12-07T15:50:36+00:00",
      "rows": 537,
      "schema_kind": "datastore",
      "error": null,
@@ -31038,7 +31060,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estacoes-de-reparo-de-bike-projeto-salva-bike/resource/8ee84d64-ed2e-4ea1-bc58-025ebebd7bdd"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:33+00:00",
+     "validated_at": "2026-12-07T15:50:36+00:00",
      "rows": 10,
      "schema_kind": "declared",
      "error": null,
@@ -31111,7 +31133,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:47:08+00:00",
+     "validated_at": "2026-12-07T15:39:19+00:00",
      "rows": 4604,
      "schema_kind": "declared",
      "error": null,
@@ -31170,7 +31192,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:47:08+00:00",
+     "validated_at": "2026-12-07T15:39:19+00:00",
      "rows": 5141,
      "schema_kind": "declared",
      "error": null,
@@ -31229,7 +31251,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:47:09+00:00",
+     "validated_at": "2026-12-07T15:39:20+00:00",
      "rows": 4305,
      "schema_kind": "declared",
      "error": null,
@@ -31288,7 +31310,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:47:10+00:00",
+     "validated_at": "2026-12-07T15:39:21+00:00",
      "rows": 5720,
      "schema_kind": "declared",
      "error": null,
@@ -31347,7 +31369,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:47:11+00:00",
+     "validated_at": "2026-12-07T15:39:22+00:00",
      "rows": 6277,
      "schema_kind": "declared",
      "error": null,
@@ -31406,7 +31428,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:47:12+00:00",
+     "validated_at": "2026-12-07T15:39:22+00:00",
      "rows": 4457,
      "schema_kind": "declared",
      "error": null,
@@ -31465,7 +31487,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:47:12+00:00",
+     "validated_at": "2026-12-07T15:39:23+00:00",
      "rows": 5801,
      "schema_kind": "declared",
      "error": null,
@@ -31524,7 +31546,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude/resource/7925291c-4876-49e0-9ff6-d19a1cbcc4ca"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:47:14+00:00",
+     "validated_at": "2026-12-07T15:39:24+00:00",
      "rows": 6511,
      "schema_kind": "declared",
      "error": null,
@@ -31624,7 +31646,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/faixas-e-corredores-de-onibus/resource/e342ba41-e306-4213-bf11-b15f79581c48"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:34+00:00",
+     "validated_at": "2026-12-07T15:50:37+00:00",
      "rows": 9,
      "schema_kind": "declared",
      "error": null,
@@ -31704,7 +31726,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/farmacias-da-familia/resource/d1c847ed-b16d-4b1b-89f6-11c5cac30102"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:35+00:00",
+     "validated_at": "2026-12-07T15:50:38+00:00",
      "rows": 11,
      "schema_kind": "declared",
      "error": null,
@@ -31769,7 +31791,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:36+00:00",
+     "validated_at": "2026-12-07T15:50:39+00:00",
      "rows": 246,
      "schema_kind": "datastore",
      "error": null,
@@ -31808,7 +31830,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:37+00:00",
+     "validated_at": "2026-12-07T15:50:40+00:00",
      "rows": 251,
      "schema_kind": "datastore",
      "error": null,
@@ -31847,7 +31869,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:38+00:00",
+     "validated_at": "2026-12-07T15:50:42+00:00",
      "rows": 173,
      "schema_kind": "datastore",
      "error": null,
@@ -31915,7 +31937,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/fluxo-de-veiculo-por-hora/resource/5841b996-92a4-494a-b845-6977fc7466f0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:39+00:00",
+     "validated_at": "2026-12-07T15:50:43+00:00",
      "rows": 672,
      "schema_kind": "declared",
      "error": null,
@@ -32007,7 +32029,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/fluxo-de-veiculo-por-hora/resource/5841b996-92a4-494a-b845-6977fc7466f0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:41+00:00",
+     "validated_at": "2026-12-07T15:50:44+00:00",
      "rows": 720,
      "schema_kind": "declared",
      "error": null,
@@ -32099,7 +32121,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/fluxo-de-veiculo-por-hora/resource/5841b996-92a4-494a-b845-6977fc7466f0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:41+00:00",
+     "validated_at": "2026-12-07T15:50:45+00:00",
      "rows": 672,
      "schema_kind": "declared",
      "error": null,
@@ -32191,7 +32213,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/fluxo-de-veiculo-por-hora/resource/5841b996-92a4-494a-b845-6977fc7466f0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:43+00:00",
+     "validated_at": "2026-12-07T15:50:46+00:00",
      "rows": 672,
      "schema_kind": "declared",
      "error": null,
@@ -32283,7 +32305,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/fluxo-de-veiculo-por-hora/resource/5841b996-92a4-494a-b845-6977fc7466f0"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:44+00:00",
+     "validated_at": "2026-12-07T15:50:47+00:00",
      "rows": 1344,
      "schema_kind": "declared",
      "error": null,
@@ -32388,7 +32410,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:45+00:00",
+     "validated_at": "2026-12-07T15:50:48+00:00",
      "rows": 4,
      "schema_kind": "datastore",
      "error": null,
@@ -32434,7 +32456,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:46+00:00",
+     "validated_at": "2026-12-07T15:50:49+00:00",
      "rows": 183,
      "schema_kind": "datastore",
      "error": null,
@@ -32506,7 +32528,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/gabpe-processos-de-aquisicoes-de-bens-e-servicos-oriundos-de-dispensas-ou-inexigibilidades-covid-19/resource/44072699-94a7-4280-9462-b80ddd052b30"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:47+00:00",
+     "validated_at": "2026-12-07T15:50:49+00:00",
      "rows": 5,
      "schema_kind": "extracted",
      "error": null,
@@ -32599,7 +32621,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/gerencia-de-promocao-e-defesa-dos-direitos-humanos-divisao-da-pessoa-com-deficiencia/resource/c0cd4f5d-80f9-4c24-a030-bcf8a065089a"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:48+00:00",
+     "validated_at": "2026-12-07T15:50:50+00:00",
      "rows": 23,
      "schema_kind": "declared",
      "error": null,
@@ -32660,7 +32682,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/gerencia-de-promocao-e-defesa-dos-direitos-humanos-divisao-da-pessoa-com-deficiencia/resource/efdfaada-abb8-49b6-9b19-30fef1461653"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:49+00:00",
+     "validated_at": "2026-12-07T15:50:51+00:00",
      "rows": 10,
      "schema_kind": "declared",
      "error": null,
@@ -32772,7 +32794,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/guia-de-politicas-publicas-de-juventude/resource/3e2df04e-ffae-4927-9216-6fbead95ef2d"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:50+00:00",
+     "validated_at": "2026-12-07T15:50:53+00:00",
      "rows": 149,
      "schema_kind": "datastore",
      "error": null,
@@ -32840,7 +32862,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/hospitais/resource/af90428d-3d83-48ea-862a-c0d07f72263a"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:51+00:00",
+     "validated_at": "2026-12-07T15:50:53+00:00",
      "rows": 6,
      "schema_kind": "declared",
      "error": null,
@@ -32934,7 +32956,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/hoteis/resource/8caede76-3043-4fc6-9719-b15fb5a5759c"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:52+00:00",
+     "validated_at": "2026-12-07T15:50:54+00:00",
      "rows": 39,
      "schema_kind": "declared",
      "error": null,
@@ -33003,7 +33025,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/imoveis-da-administracao-publica-municipal/resource/94cd55cd-ebf8-4597-8975-f8ddd76b6f47"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:54+00:00",
+     "validated_at": "2026-12-07T15:50:56+00:00",
      "rows": 5613,
      "schema_kind": "declared",
      "error": null,
@@ -33082,7 +33104,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-09T15:19:55+00:00",
+     "validated_at": "2026-12-07T15:50:57+00:00",
      "rows": 259,
      "schema_kind": "datastore",
      "error": null,
@@ -33170,7 +33192,7 @@
      "name": "IPTU - 2026",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/4a82b8b9-66a1-441c-aece-dfdf1dbbf994/resource/9a847338-92a6-4b74-b3e8-c8f8b57aff2d/download/iptu_2026.csv",
-     "size": 128444783,
+     "size": 128421615,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -33185,8 +33207,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu/resource/ccbe03c4-6241-45a5-a081-53ec7e45badb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T12:54:58+00:00",
-     "rows": 422910,
+     "validated_at": "2026-12-07T15:38:48+00:00",
+     "rows": 422832,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -33195,7 +33217,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.034081,
+      "error_rate": 0.034082,
       "missing": [
        "Regime de Tributação IPTU",
        "Regime de Tributação TRSD",
@@ -33244,13 +33266,13 @@
       },
       "errors_by_field": {
        "data do cadastramento": {
-        "maxLength": 422910
+        "maxLength": 422832
        },
        "logradouro": {
-        "maxLength": 637
+        "maxLength": 640
        },
        "bairro": {
-        "maxLength": 8851
+        "maxLength": 8855
        },
        "complemento": {
         "maxLength": 1
@@ -33286,7 +33308,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu/resource/ccbe03c4-6241-45a5-a081-53ec7e45badb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:20:10+00:00",
+     "validated_at": "2026-12-07T15:51:05+00:00",
      "rows": 427419,
      "schema_kind": "declared",
      "error": null,
@@ -33387,7 +33409,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu/resource/ccbe03c4-6241-45a5-a081-53ec7e45badb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:20:23+00:00",
+     "validated_at": "2026-12-07T15:51:11+00:00",
      "rows": 423654,
      "schema_kind": "declared",
      "error": null,
@@ -33485,7 +33507,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu/resource/ccbe03c4-6241-45a5-a081-53ec7e45badb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:20:53+00:00",
+     "validated_at": "2026-12-07T15:51:29+00:00",
      "rows": 417958,
      "schema_kind": "declared",
      "error": null,
@@ -33595,7 +33617,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu/resource/ccbe03c4-6241-45a5-a081-53ec7e45badb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:21:21+00:00",
+     "validated_at": "2026-12-07T15:51:47+00:00",
      "rows": 413999,
      "schema_kind": "declared",
      "error": null,
@@ -33702,7 +33724,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu/resource/ccbe03c4-6241-45a5-a081-53ec7e45badb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:21:50+00:00",
+     "validated_at": "2026-12-07T15:52:04+00:00",
      "rows": 410077,
      "schema_kind": "declared",
      "error": null,
@@ -33809,7 +33831,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu/resource/ccbe03c4-6241-45a5-a081-53ec7e45badb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:22:20+00:00",
+     "validated_at": "2026-12-07T15:52:20+00:00",
      "rows": 406747,
      "schema_kind": "declared",
      "error": null,
@@ -33922,7 +33944,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu/resource/ccbe03c4-6241-45a5-a081-53ec7e45badb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:22:49+00:00",
+     "validated_at": "2026-12-07T15:52:34+00:00",
      "rows": 404326,
      "schema_kind": "declared",
      "error": null,
@@ -34036,7 +34058,7 @@
       "page": "https://dados.recife.pe.gov.br/dataset/imposto-predial-e-territorial-urbano-iptu/resource/ccbe03c4-6241-45a5-a081-53ec7e45badb"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T15:23:15+00:00",
+     "validated_at": "2026-12-07T15:52:55+00:00",
      "rows": 399117,
      "schema_kind": "declared",
      "error": null,
@@ -35481,7 +35503,7 @@
      "name": "ITBI 2026 - Imposto sobre a Transmissão de Bens Imóveis",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/ae32808e-ab98-4fe4-bacf-a72b2ac14551/resource/fc95e204-a121-4b7a-94b2-e4420539c0d1/download/itbi_2026.csv",
-     "size": 3211008,
+     "size": 3581364,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -35496,8 +35518,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/imposto-sobre-transmissao-de-bens-imoveis-itbi/resource/e829c92b-a1b1-47f9-af69-91f584bdc98f"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T12:55:34+00:00",
-     "rows": 15078,
+     "validated_at": "2026-12-07T15:38:49+00:00",
+     "rows": 16842,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -35506,7 +35528,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.000311,
+      "error_rate": 0.000327,
       "missing": [
        "ESTADO",
        "SEQUENCIAL",
@@ -35556,7 +35578,7 @@
       },
       "errors_by_field": {
        "LOGRADOURO": {
-        "maxLength": 75
+        "maxLength": 88
        }
       }
      },
@@ -36849,7 +36871,7 @@
      "name": "Licenciamento Ambiental",
      "level": 4,
      "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/licenciamento_ambiental.csv",
-     "size": 36400838,
+     "size": 36604206,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -36864,8 +36886,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental/resource/46451d7a-412b-40ad-b8d7-31932d6a2c8c"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:08:21+00:00",
-     "rows": 54573,
+     "validated_at": "2026-12-07T15:39:11+00:00",
+     "rows": 54877,
      "schema_kind": "datastore",
      "error": null,
      "encodings": [
@@ -36935,7 +36957,7 @@
      "name": "Licenciamento Sanitário",
      "level": 4,
      "url": "https://dados.recife.pe.gov.br:443/dataset/8535916b-588f-4006-bb1a-5d9c587a92d7/resource/d09900c8-14f2-4dc4-a128-b73a514ec791/download/licenciamento_sanitario.csv",
-     "size": 22807670,
+     "size": 22971561,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -36950,8 +36972,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario/resource/23543184-6785-48f2-bc36-7783865b1f48"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:08:23+00:00",
-     "rows": 37632,
+     "validated_at": "2026-12-07T15:39:14+00:00",
+     "rows": 37904,
      "schema_kind": "datastore",
      "error": null,
      "encodings": [
@@ -37018,7 +37040,7 @@
      "name": "Licenciamento Urbanístico",
      "level": 4,
      "url": "https://dados.recife.pe.gov.br:443/dataset/f79dbcdf-ec99-4f4c-9b84-b33175c35528/resource/39927a3d-3235-436a-9dc8-df7f4ea3b720/download/licenciamento_urbanistico.csv",
-     "size": 65821347,
+     "size": 66125103,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -37033,8 +37055,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico/resource/f6f8b7e4-c13c-429b-af6c-b41f26cab505"
      },
      "status": "ok",
-     "validated_at": "2026-11-23T14:08:27+00:00",
-     "rows": 119891,
+     "validated_at": "2026-12-07T15:39:18+00:00",
+     "rows": 120448,
      "schema_kind": "datastore",
      "error": null,
      "encodings": [
@@ -51526,7 +51548,7 @@
     {
      "id": "f818f1ca-645c-4d47-a7c7-ca289ca8fc89",
      "name": "Registro de Monitoramento das vias",
-     "level": 3,
+     "level": 2,
      "url": "https://dados.recife.pe.gov.br:443/dataset/8a159282-2ee4-4fe7-be99-07aa3cd8ca94/resource/f818f1ca-645c-4d47-a7c7-ca289ca8fc89/download/registro-de-monitoramento-das-vias.csv",
      "size": 9934,
      "queued": false,
@@ -51568,12 +51590,11 @@
       "inferred_formats": {},
       "errors_by_field": {}
      },
-     "drift_events": 0,
+     "drift_events": 1,
      "not_a_table": false,
      "distributions": [],
      "schema_files": {
       "declared": "schemas/registro-de-velocidade-das-vias/f818f1ca-645c-4d47-a7c7-ca289ca8fc89.declared.json",
-      "datastore": "schemas/registro-de-velocidade-das-vias/f818f1ca-645c-4d47-a7c7-ca289ca8fc89.datastore.json",
       "observed": "schemas/registro-de-velocidade-das-vias/f818f1ca-645c-4d47-a7c7-ca289ca8fc89.observed.json"
      }
     }
@@ -55742,7 +55763,7 @@
      "name": "Solicitações de Atendimento 2026",
      "level": 3,
      "url": "https://dados.recife.pe.gov.br:443/dataset/dca76666-842e-48cb-b005-6670d7212b46/resource/d6f586c3-34c5-4414-9804-6fdfbd75c7db/download/solicitacoes-de-atendimento-2026.csv",
-     "size": 26014850,
+     "size": 28768048,
      "queued": false,
      "copy_of": null,
      "copy_failed": false,
@@ -55757,8 +55778,8 @@
       "page": "https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2026/resource/22e276d8-4f82-4df4-9afa-c140e11cfcd1"
      },
      "status": "ok",
-     "validated_at": "2026-11-09T13:10:44+00:00",
-     "rows": 162523,
+     "validated_at": "2026-12-07T15:38:51+00:00",
+     "rows": 179998,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -55767,7 +55788,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.170032,
+      "error_rate": 0.171157,
       "missing": [],
       "undeclared": [],
       "spelling": {},
@@ -55780,16 +55801,16 @@
       },
       "errors_by_field": {
        "hora_minuto": {
-        "type": 162523
+        "type": 179998
        },
        "motivo_desfecho": {
-        "maxLength": 162330
+        "maxLength": 179790
        },
        "subtipo": {
-        "maxLength": 1402
+        "maxLength": 1548
        },
        "motivo_finalizacao": {
-        "maxLength": 5355
+        "maxLength": 8358
        }
       }
      },
@@ -71079,13 +71100,134 @@
   {
    "dataset": "diario-oficial",
    "title": "Diário Oficial",
-   "file": "Diário Oficial 2016 Completo",
-   "id": "e2c0277d-7b74-4807-b614-fbcbbeba7597",
-   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/e2c0277d-7b74-4807-b614-fbcbbeba7597/download/diario-oficial-2016-completo.zip",
+   "file": "Diário Oficial 2015",
+   "id": "8ab1e248-e5b6-4321-8484-ee2f12e7111c",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/8ab1e248-e5b6-4321-8484-ee2f12e7111c/download/diario-oficial-2015.csv",
    "host": "dados.recife.pe.gov.br",
    "status": "error",
-   "reason": "other",
-   "detail": "ProtocolError: (…, IncompleteRead(22953446 bytes read, 2907346 more expected))"
+   "reason": "HTTP 404",
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/8ab1e248-e5b6-4321-8484-ee2f12e7111c/download/diario-oficial-20"
+  },
+  {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial 2014",
+   "id": "90183a08-0247-4f86-be00-b8c709057e7f",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/90183a08-0247-4f86-be00-b8c709057e7f/download/diario-oficial-2014.csv",
+   "host": "dados.recife.pe.gov.br",
+   "status": "error",
+   "reason": "HTTP 404",
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/90183a08-0247-4f86-be00-b8c709057e7f/download/diario-oficial-20"
+  },
+  {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial  2013",
+   "id": "a645e96d-8ec1-41f1-b09c-c092b8d53ae0",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/a645e96d-8ec1-41f1-b09c-c092b8d53ae0/download/diario-oficial-2013.csv",
+   "host": "dados.recife.pe.gov.br",
+   "status": "error",
+   "reason": "HTTP 404",
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/a645e96d-8ec1-41f1-b09c-c092b8d53ae0/download/diario-oficial-20"
+  },
+  {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial 2012",
+   "id": "86830258-6e6e-4bcc-a47f-d98d705a4174",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/86830258-6e6e-4bcc-a47f-d98d705a4174/download/diario-oficial-2012.csv",
+   "host": "dados.recife.pe.gov.br",
+   "status": "error",
+   "reason": "HTTP 404",
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/86830258-6e6e-4bcc-a47f-d98d705a4174/download/diario-oficial-20"
+  },
+  {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial 2011",
+   "id": "e09a63d9-421e-43b6-b9ff-8341556dee9a",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/e09a63d9-421e-43b6-b9ff-8341556dee9a/download/diario-oficial-2011.csv",
+   "host": "dados.recife.pe.gov.br",
+   "status": "error",
+   "reason": "HTTP 404",
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/e09a63d9-421e-43b6-b9ff-8341556dee9a/download/diario-oficial-20"
+  },
+  {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial 2010",
+   "id": "076593d3-c103-414c-b9f1-30f254a7503a",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/076593d3-c103-414c-b9f1-30f254a7503a/download/diario-oficial-2010.csv",
+   "host": "dados.recife.pe.gov.br",
+   "status": "error",
+   "reason": "HTTP 404",
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/076593d3-c103-414c-b9f1-30f254a7503a/download/diario-oficial-20"
+  },
+  {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial 2009",
+   "id": "70fb3e0f-7aec-4256-adfe-b714b1eb57d3",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/70fb3e0f-7aec-4256-adfe-b714b1eb57d3/download/diario-oficial-2009.csv",
+   "host": "dados.recife.pe.gov.br",
+   "status": "error",
+   "reason": "HTTP 404",
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/70fb3e0f-7aec-4256-adfe-b714b1eb57d3/download/diario-oficial-20"
+  },
+  {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial 2008",
+   "id": "b4725b1b-a19a-4338-8401-f7f0f29703a1",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/b4725b1b-a19a-4338-8401-f7f0f29703a1/download/diario-oficial-2008.csv",
+   "host": "dados.recife.pe.gov.br",
+   "status": "error",
+   "reason": "HTTP 404",
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/b4725b1b-a19a-4338-8401-f7f0f29703a1/download/diario-oficial-20"
+  },
+  {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial 2007",
+   "id": "924216b5-0b2b-4085-b70f-32d76e682eac",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/924216b5-0b2b-4085-b70f-32d76e682eac/download/diario-oficial-2007.csv",
+   "host": "dados.recife.pe.gov.br",
+   "status": "error",
+   "reason": "HTTP 404",
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/924216b5-0b2b-4085-b70f-32d76e682eac/download/diario-oficial-20"
+  },
+  {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial 2006",
+   "id": "5f8abfed-6978-4fa3-890a-7ec51075f66a",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/5f8abfed-6978-4fa3-890a-7ec51075f66a/download/diario-oficial-2006.csv",
+   "host": "dados.recife.pe.gov.br",
+   "status": "error",
+   "reason": "HTTP 404",
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/5f8abfed-6978-4fa3-890a-7ec51075f66a/download/diario-oficial-20"
+  },
+  {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial 2005",
+   "id": "7d7714ad-bf14-4ef2-8a61-96e6df568dec",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/7d7714ad-bf14-4ef2-8a61-96e6df568dec/download/diario-oficial-2005.csv",
+   "host": "dados.recife.pe.gov.br",
+   "status": "error",
+   "reason": "HTTP 404",
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/7d7714ad-bf14-4ef2-8a61-96e6df568dec/download/diario-oficial-20"
+  },
+  {
+   "dataset": "diario-oficial",
+   "title": "Diário Oficial",
+   "file": "Diário Oficial 2004",
+   "id": "27861405-af21-4a6d-8ae8-52614eec01ae",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/27861405-af21-4a6d-8ae8-52614eec01ae/download/diario-oficial-2004.csv",
+   "host": "dados.recife.pe.gov.br",
+   "status": "error",
+   "reason": "HTTP 404",
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/27861405-af21-4a6d-8ae8-52614eec01ae/download/diario-oficial-20"
   },
   {
    "dataset": "diario-oficial",
@@ -72384,6 +72526,17 @@
    "at": "2026-11-30T14:46:58+00:00",
    "changes": [
     "columns_added"
+   ]
+  },
+  {
+   "kind": "declared",
+   "dataset": "registro-de-velocidade-das-vias",
+   "resource_id": "f818f1ca-645c-4d47-a7c7-ca289ca8fc89",
+   "file": "Registro de Monitoramento das vias",
+   "at": null,
+   "changes": [
+    "fields_removed",
+    "schema_removed"
    ]
   }
  ],
@@ -75855,6 +76008,38 @@
    "gone_total": 2,
    "drift_observed": 16,
    "drift_declared": 59
+  },
+  {
+   "at": "2026-12-07T15:23:37+00:00",
+   "report_at": "2026-12-07T15:53:53+00:00",
+   "commit": "0169e40",
+   "files": 1087,
+   "read": 1074,
+   "checked": 978,
+   "conform": 416,
+   "l1_rate": 0.4202,
+   "not_downloaded": 12,
+   "levels": [
+    94,
+    3,
+    163,
+    458,
+    369
+   ],
+   "dataset_levels": [
+    23,
+    3,
+    39,
+    82,
+    56
+   ],
+   "fixed": 0,
+   "broken": 0,
+   "new_files": 0,
+   "gone_files": 0,
+   "gone_total": 2,
+   "drift_observed": 16,
+   "drift_declared": 60
   }
  ]
 }

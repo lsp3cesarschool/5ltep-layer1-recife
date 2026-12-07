@@ -18,24 +18,24 @@
   {
    "name": "categoria_empreendimento",
    "type": "string",
-   "sampleEmptyShare": 0.037
+   "sampleEmptyShare": 0.0376
   },
   {
    "name": "cnpj",
    "type": "string",
-   "sampleEmptyShare": 0.0704
+   "sampleEmptyShare": 0.0702
   },
   {
    "name": "data_conclusao",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.011
+   "sampleEmptyShare": 0.0132
   },
   {
    "name": "data_emissao_licenca",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.72
+   "sampleEmptyShare": 0.7214
   },
   {
    "name": "data_entrada",
@@ -47,18 +47,18 @@
    "name": "data_pagamento",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.6992
+   "sampleEmptyShare": 0.699
   },
   {
    "name": "data_validade_licenca",
    "type": "date",
    "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.72
+   "sampleEmptyShare": 0.7214
   },
   {
    "name": "dsqfl",
    "type": "string",
-   "sampleEmptyShare": 0.0022
+   "sampleEmptyShare": 0.0024
   },
   {
    "name": "empreendimento_de_impacto",
@@ -73,37 +73,37 @@
   {
    "name": "inscricao_mercantil",
    "type": "integer",
-   "sampleEmptyShare": 0.0712
+   "sampleEmptyShare": 0.071
   },
   {
    "name": "licenciamento_ambiental",
    "type": "string",
-   "sampleEmptyShare": 0.0066
+   "sampleEmptyShare": 0.0068
   },
   {
    "name": "licenciamento_sanitario",
    "type": "string",
-   "sampleEmptyShare": 0.0066
+   "sampleEmptyShare": 0.0068
   },
   {
    "name": "licenciamento_urbanistico",
    "type": "string",
-   "sampleEmptyShare": 0.0066
+   "sampleEmptyShare": 0.0068
   },
   {
    "name": "razao_social",
    "type": "string",
-   "sampleEmptyShare": 0.0704
+   "sampleEmptyShare": 0.0702
   },
   {
    "name": "razao_social_mercantil",
    "type": "string",
-   "sampleEmptyShare": 0.0712
+   "sampleEmptyShare": 0.071
   },
   {
    "name": "num_licenca",
    "type": "integer",
-   "sampleEmptyShare": 0.72
+   "sampleEmptyShare": 0.7214
   },
   {
    "name": "num_processo",
@@ -113,12 +113,12 @@
   {
    "name": "porte_empreendimento",
    "type": "string",
-   "sampleEmptyShare": 0.3918
+   "sampleEmptyShare": 0.3914
   },
   {
    "name": "potencial_empreendimento",
    "type": "string",
-   "sampleEmptyShare": 0.308
+   "sampleEmptyShare": 0.3084
   },
   {
    "name": "processo_automatizado",
@@ -154,13 +154,13 @@
    "name": "valor_taxa",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.6992
+   "sampleEmptyShare": 0.699
   },
   {
    "name": "valor_pago",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.6992
+   "sampleEmptyShare": 0.699
   },
   {
    "name": "latitude",
@@ -175,8 +175,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T14:08:21+00:00",
-  "sha256": "aa1d45e1fdf0007d0f33913945ce8179c98590a0be5adedb2faa5f98c2cd637b",
+  "observed_at": "2026-12-07T15:39:11+00:00",
+  "sha256": "d1c6340ba3876779c68d66111de7e4536d3827c99a620bb92a463f76f99eb583",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,
