@@ -1,22 +1,37 @@
 {
  "fields": [
   {
-   "name": "CODIGO",
+   "name": "id",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "dataEdicao",
    "type": "string",
    "declaredType": "text"
   },
   {
-   "name": "LOCAL",
+   "name": "ano",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "nome",
    "type": "string",
    "declaredType": "text"
   },
   {
-   "name": "SENTIDO",
+   "name": "file",
    "type": "string",
    "declaredType": "text"
   },
   {
-   "name": "FAIXA",
+   "name": "download",
+   "type": "string",
+   "declaredType": "text"
+  },
+  {
+   "name": "edicao",
    "type": "number",
    "declaredType": "numeric"
   }

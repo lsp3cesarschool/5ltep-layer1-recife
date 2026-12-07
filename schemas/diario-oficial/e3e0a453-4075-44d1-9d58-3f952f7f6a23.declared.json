@@ -53,6 +53,13 @@
    },
    "declaredType": "Char",
    "declaredSize": 80
+  },
+  {
+   "name": "edicao",
+   "type": "number",
+   "description": "Número da Edição do Diário Oficial",
+   "declaredType": "Num",
+   "declaredSize": 3
   }
  ],
  "x5ltep": {
@@ -60,9 +67,9 @@
   "source": {
    "kind": "dictionary",
    "dictionary_id": "3dfee877-f92a-4d0b-81f3-9f68fca9b227",
-   "dictionary_name": "Dicionário de Dados do Diário Oficial a partir de 2016",
-   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial-a-partir-de-2016.json",
-   "sha256": "2ed72bccd08293d33417c3a3055ca8b1826498bd4dfda78cc9c522f074b2b224",
+   "dictionary_name": "Dicionário de Dados do Diário Oficial",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988/resource/3dfee877-f92a-4d0b-81f3-9f68fca9b227/download/dicionario-de-dados-do-diario-oficial.json",
+   "sha256": "6b28d8a1e85fb6c7ee6a90a0702dfc3a5b9e726418738297d6a5eedd6f821cbe",
    "reader": "json",
    "part": "metadados.campos",
    "link_method": "declared-id"

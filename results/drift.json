@@ -1509,5 +1509,22 @@
     "content"
    ]
   }
+ },
+ {
+  "id": "f06fcf3dbab9aec3",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "registro-de-velocidade-das-vias",
+  "resource_id": "f818f1ca-645c-4d47-a7c7-ca289ca8fc89",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "CODIGO",
+    "LOCAL",
+    "SENTIDO",
+    "FAIXA"
+   ],
+   "schema_removed": true
+  }
  }
 ]
