@@ -1552,5 +1552,53 @@
     }
    }
   }
+ },
+ {
+  "id": "d9dd22af240bbe59",
+  "kind": "observed",
+  "dataset": "licenciamento-sanitario",
+  "resource_id": "d09900c8-14f2-4dc4-a128-b73a514ec791",
+  "resource_name": "Licenciamento Sanitário",
+  "at": "2026-12-21T13:04:25+00:00",
+  "before_sha256": "46d9336ff005d36096d998d27f747ffa7abec7cb72461369f37fd3731e39b14b",
+  "after_sha256": "e7b972bd35de8799944d153782b8cca78ccdc3bab740d75a8af1ba16f1e59d4f",
+  "changes": {
+   "encoding": {
+    "before": "utf-8",
+    "after": "utf-8-sig"
+   }
+  }
+ },
+ {
+  "id": "59ec437394a5e682",
+  "kind": "observed",
+  "dataset": "licenciamento-urbanistico",
+  "resource_id": "39927a3d-3235-436a-9dc8-df7f4ea3b720",
+  "resource_name": "Licenciamento Urbanístico",
+  "at": "2026-12-21T13:04:30+00:00",
+  "before_sha256": "1ce4422b6fcbb27e6d17c7aeda325133f809968621ee88d6068989736a7859f6",
+  "after_sha256": "e077e8660869184dc8056c7bd22472a90465d600f37f4d501c17fe8ee71a5c0e",
+  "changes": {
+   "encoding": {
+    "before": "utf-8",
+    "after": "utf-8-sig"
+   }
+  }
+ },
+ {
+  "id": "dc27417b43d15a6b",
+  "kind": "observed",
+  "dataset": "licenciamento-ambiental",
+  "resource_id": "982d6c85-906a-4ea8-90e0-31f55eac63f9",
+  "resource_name": "Licenciamento Ambiental",
+  "at": "2026-12-21T13:04:45+00:00",
+  "before_sha256": "d1c6340ba3876779c68d66111de7e4536d3827c99a620bb92a463f76f99eb583",
+  "after_sha256": "bdb565da787956815e1e387fabc83c58d0d9b8faf9dd821d41ae1fce81b097fb",
+  "changes": {
+   "encoding": {
+    "before": "utf-8",
+    "after": "utf-8-sig"
+   }
+  }
  }
 ]
