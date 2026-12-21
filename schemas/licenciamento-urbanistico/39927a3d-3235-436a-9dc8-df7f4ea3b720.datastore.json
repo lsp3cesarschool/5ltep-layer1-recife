@@ -1,7 +1,7 @@
 {
  "fields": [
   {
-   "name": "﻿areatotalconstruida",
+   "name": "areatotalconstruida",
    "type": "string",
    "declaredType": "text"
   },
@@ -147,23 +147,23 @@
   },
   {
    "name": "valor_taxa",
-   "type": "string",
-   "declaredType": "text"
+   "type": "number",
+   "declaredType": "numeric"
   },
   {
    "name": "valor_pago",
+   "type": "number",
+   "declaredType": "numeric"
+  },
+  {
+   "name": "latitude",
    "type": "string",
    "declaredType": "text"
   },
   {
-   "name": "latitude",
-   "type": "number",
-   "declaredType": "numeric"
-  },
-  {
    "name": "longitude",
-   "type": "number",
-   "declaredType": "numeric"
+   "type": "string",
+   "declaredType": "text"
   }
  ],
  "x5ltep": {

@@ -72,7 +72,7 @@
    "sha256": "6b28d8a1e85fb6c7ee6a90a0702dfc3a5b9e726418738297d6a5eedd6f821cbe",
    "reader": "json",
    "part": "metadados.campos",
-   "link_method": "header"
+   "link_method": "name"
   }
  }
 }

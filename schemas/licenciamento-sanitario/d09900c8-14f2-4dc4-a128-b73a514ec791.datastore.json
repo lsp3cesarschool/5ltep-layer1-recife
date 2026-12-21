@@ -1,7 +1,7 @@
 {
  "fields": [
   {
-   "name": "﻿areatotalconstruida",
+   "name": "areatotalconstruida",
    "type": "string",
    "declaredType": "text"
   },
@@ -157,13 +157,13 @@
   },
   {
    "name": "latitude",
-   "type": "number",
-   "declaredType": "numeric"
+   "type": "string",
+   "declaredType": "text"
   },
   {
    "name": "longitude",
-   "type": "number",
-   "declaredType": "numeric"
+   "type": "string",
+   "declaredType": "text"
   }
  ],
  "x5ltep": {

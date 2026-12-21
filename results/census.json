@@ -4,7 +4,7 @@
   "name": "Recife",
   "title": "Recife open data portal (Dados Recife)"
  },
- "generated_at": "2026-12-07T15:23:37+00:00",
+ "generated_at": "2026-12-21T12:44:12+00:00",
  "datasets": [
   {
    "name": "abrigos-temporarios-disponiveis",
@@ -16708,10 +16708,11 @@
    "level": 0,
    "kept_from": "2026-11-30T14:19:59+00:00",
    "unreachable": [
-    "f246e825-d0d6-4d31-8965-eb8747eb8b2d",
-    "6c807410-1562-4962-960e-9e10998a3498",
-    "c7d57830-37ea-4d51-9c6a-ee8a0fdaa5b6",
-    "fc501071-7f60-421e-847a-556449ec27b9"
+    "842da98b-7572-4591-98eb-8a76c452134a",
+    "fcfb16e9-dff8-4efd-8c32-53944d04ebb0",
+    "664cabec-063d-45fb-8a9a-64d0808a8850",
+    "fc501071-7f60-421e-847a-556449ec27b9",
+    "91c5a76f-3ea3-48b0-9923-a20a0f2dddc0"
    ]
   },
   {
@@ -17573,7 +17574,7 @@
    "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
    "organization": "Secretaria de Saúde",
    "url": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-   "metadata_modified": "2026-12-07T10:02:56.648873",
+   "metadata_modified": "2026-12-21T10:03:15.840380",
    "resources_total": 9,
    "dictionaries": [
     {
@@ -17629,7 +17630,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/537f0b95-4eb7-4912-9d7c-32caf9fd68ac/download/medicamentos_distrito01.csv",
      "candidate": "csv",
-     "last_modified": "2026-12-07T10:02:24.145251",
+     "last_modified": "2026-12-21T10:02:47.262683",
      "size": 569374,
      "attached": false,
      "datastore": {
@@ -17651,7 +17652,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/30e87813-b5a3-4cbd-b35e-b09156f52698/download/medicamentos_distrito02.csv",
      "candidate": "csv",
-     "last_modified": "2026-12-07T10:02:29.881499",
+     "last_modified": "2026-12-21T10:02:50.609119",
      "size": 663068,
      "attached": false,
      "datastore": {
@@ -17673,7 +17674,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/832ae42d-0163-45e8-82c1-a4e00a5ec1b6/download/medicamentos_distrito03.csv",
      "candidate": "csv",
-     "last_modified": "2026-12-07T10:02:32.174193",
+     "last_modified": "2026-12-21T10:02:54.869532",
      "size": 548559,
      "attached": false,
      "datastore": {
@@ -17695,7 +17696,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/a4d419a8-4355-4ae9-b116-9cc35b914f50/download/medicamentos_distrito04.csv",
      "candidate": "csv",
-     "last_modified": "2026-12-07T10:02:35.292262",
+     "last_modified": "2026-12-21T10:02:59.512623",
      "size": 702390,
      "attached": false,
      "datastore": {
@@ -17717,7 +17718,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/77040c32-2a39-4416-ba93-5c7386b46dcb/download/medicamentos_distrito05.csv",
      "candidate": "csv",
-     "last_modified": "2026-12-07T10:02:38.041238",
+     "last_modified": "2026-12-21T10:03:02.582411",
      "size": 781370,
      "attached": false,
      "datastore": {
@@ -17739,7 +17740,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/ac869f94-a655-4388-871b-9957b0a642a4/download/medicamentos_distrito06.csv",
      "candidate": "csv",
-     "last_modified": "2026-12-07T10:02:43.285040",
+     "last_modified": "2026-12-21T10:03:08.412993",
      "size": 552013,
      "attached": false,
      "datastore": {
@@ -17761,7 +17762,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/97109f18-a189-4084-acaf-b3aff6e65d51/download/medicamentos_distrito07.csv",
      "candidate": "csv",
-     "last_modified": "2026-12-07T10:02:49.268666",
+     "last_modified": "2026-12-21T10:03:12.062938",
      "size": 723432,
      "attached": false,
      "datastore": {
@@ -17783,7 +17784,7 @@
      "format": "CSV",
      "url": "https://dados.recife.pe.gov.br:443/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37/resource/2e411ebc-0bef-4e03-ae34-2b792b5468c2/download/medicamentos_distrito08.csv",
      "candidate": "csv",
-     "last_modified": "2026-12-07T10:02:56.633863",
+     "last_modified": "2026-12-21T10:03:15.799189",
      "size": 810465,
      "attached": false,
      "datastore": {
@@ -19905,7 +19906,7 @@
    "title": "Licenciamento Ambiental",
    "organization": "Secretaria de Desenvolvimento Urbano e Licenciamento - SEDUL",
    "url": "https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental",
-   "metadata_modified": "2026-12-04T14:44:23.841034",
+   "metadata_modified": "2026-12-11T22:00:22.703872",
    "resources_total": 2,
    "dictionaries": [
     {
@@ -19926,10 +19927,10 @@
      "id": "982d6c85-906a-4ea8-90e0-31f55eac63f9",
      "name": "Licenciamento Ambiental",
      "format": "CSV",
-     "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/licenciamento_ambiental.csv",
+     "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/ambiental.csv",
      "candidate": "csv",
-     "last_modified": "2026-12-04T14:44:23.827574",
-     "size": 36604206,
+     "last_modified": "2026-12-11T22:00:22.661001",
+     "size": 35245064,
      "attached": false,
      "datastore": {
       "fields": 33,
@@ -19952,7 +19953,7 @@
    "title": "Licenciamento Sanitário",
    "organization": "Secretaria de Saúde",
    "url": "https://dados.recife.pe.gov.br/dataset/licenciamento-sanitario",
-   "metadata_modified": "2026-12-04T16:02:02.778879",
+   "metadata_modified": "2026-12-11T22:05:09.513966",
    "resources_total": 2,
    "dictionaries": [
     {
@@ -19973,10 +19974,10 @@
      "id": "d09900c8-14f2-4dc4-a128-b73a514ec791",
      "name": "Licenciamento Sanitário",
      "format": "CSV",
-     "url": "https://dados.recife.pe.gov.br:443/dataset/8535916b-588f-4006-bb1a-5d9c587a92d7/resource/d09900c8-14f2-4dc4-a128-b73a514ec791/download/licenciamento_sanitario.csv",
+     "url": "https://dados.recife.pe.gov.br:443/dataset/8535916b-588f-4006-bb1a-5d9c587a92d7/resource/d09900c8-14f2-4dc4-a128-b73a514ec791/download/sanitario.csv",
      "candidate": "csv",
-     "last_modified": "2026-12-04T16:02:02.765440",
-     "size": 22971561,
+     "last_modified": "2026-12-11T22:05:09.499270",
+     "size": 21440091,
      "attached": false,
      "datastore": {
       "fields": 33,
@@ -19999,7 +20000,7 @@
    "title": "Licenciamento Urbanístico",
    "organization": "Secretaria de Desenvolvimento Urbano e Licenciamento - SEDUL",
    "url": "https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico",
-   "metadata_modified": "2026-12-04T16:08:23.470373",
+   "metadata_modified": "2026-12-11T22:04:36.814725",
    "resources_total": 2,
    "dictionaries": [
     {
@@ -20020,10 +20021,10 @@
      "id": "39927a3d-3235-436a-9dc8-df7f4ea3b720",
      "name": "Licenciamento Urbanístico",
      "format": "CSV",
-     "url": "https://dados.recife.pe.gov.br:443/dataset/f79dbcdf-ec99-4f4c-9b84-b33175c35528/resource/39927a3d-3235-436a-9dc8-df7f4ea3b720/download/licenciamento_urbanistico.csv",
+     "url": "https://dados.recife.pe.gov.br:443/dataset/f79dbcdf-ec99-4f4c-9b84-b33175c35528/resource/39927a3d-3235-436a-9dc8-df7f4ea3b720/download/urbanistico.csv",
      "candidate": "csv",
-     "last_modified": "2026-12-04T16:08:23.447371",
-     "size": 66125103,
+     "last_modified": "2026-12-11T22:04:36.776703",
+     "size": 56345312,
      "attached": false,
      "datastore": {
       "fields": 33,
@@ -27505,7 +27506,10 @@
      "last_modified": "2026-03-05T13:08:29.285708",
      "size": 13130752,
      "attached": false,
-     "datastore": null,
+     "datastore": {
+      "fields": 16,
+      "typed": false
+     },
      "described": 0,
      "link": null,
      "level": 0
@@ -27553,7 +27557,10 @@
      "last_modified": "2026-03-05T13:09:10.238748",
      "size": 13777577,
      "attached": false,
-     "datastore": null,
+     "datastore": {
+      "fields": 16,
+      "typed": false
+     },
      "described": 0,
      "link": null,
      "level": 0
@@ -28029,7 +28036,10 @@
      "last_modified": "2026-03-06T18:25:15.720739",
      "size": 24897406,
      "attached": false,
-     "datastore": null,
+     "datastore": {
+      "fields": 23,
+      "typed": false
+     },
      "described": 0,
      "link": {
       "dictionary": "09a874c4-b8c5-4b74-98aa-bac8831b235d",
@@ -28086,7 +28096,10 @@
      "last_modified": "2026-03-06T18:26:01.947506",
      "size": 9934,
      "attached": false,
-     "datastore": null,
+     "datastore": {
+      "fields": 4,
+      "typed": true
+     },
      "described": 0,
      "link": {
       "dictionary": "8a955711-9944-4749-842b-0dae6874ad02",
@@ -28094,7 +28107,7 @@
       "method": "header",
       "score": 0.75
      },
-     "level": 2
+     "level": 3
     }
    ],
    "level": 2
@@ -28183,7 +28196,10 @@
      "last_modified": "2026-03-06T18:31:57.752419",
      "size": 53500374,
      "attached": false,
-     "datastore": null,
+     "datastore": {
+      "fields": 9,
+      "typed": false
+     },
      "described": 0,
      "link": {
       "dictionary": "69804fb7-5b15-4d50-9e7a-9ab2f37b91ca",
@@ -39373,7 +39389,7 @@
   }
  ],
  "delivery": {
-  "probed_at": "2026-12-07T15:23:37+00:00",
+  "probed_at": "2026-12-21T12:44:12+00:00",
   "by_host": {
    "dados.recife.pe.gov.br": [
     {
@@ -39384,14 +39400,7 @@
     {
      "id": "db9cfac3-a78b-43d5-9f5e-0fb26220364e",
      "candidate": "csv",
-     "status": 200,
-     "served_by": "ckan-storage-download.app.emprel.gov.br",
-     "server": "istio-envoy",
-     "accept_ranges": null,
-     "etag": false,
-     "last_modified": false,
-     "content_length": true,
-     "content_type": "application/octet-stream"
+     "error": "ConnectTimeout"
     },
     {
      "id": "07a588bf-c199-474e-8f51-cf18cb46b708",

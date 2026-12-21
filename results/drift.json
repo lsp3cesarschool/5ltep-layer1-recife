@@ -1526,5 +1526,31 @@
    ],
    "schema_removed": true
   }
+ },
+ {
+  "id": "0fb21d9e818282a6",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "licenciamento-sanitario",
+  "resource_id": "d09900c8-14f2-4dc4-a128-b73a514ec791",
+  "resource_name": "Licenciamento Sanitário",
+  "changes": {
+   "fields_added": [
+    "areatotalconstruida"
+   ],
+   "fields_removed": [
+    "﻿areatotalconstruida"
+   ],
+   "types_changed": {
+    "latitude": {
+     "before": "number",
+     "after": "string"
+    },
+    "longitude": {
+     "before": "number",
+     "after": "string"
+    }
+   }
+  }
  }
 ]
