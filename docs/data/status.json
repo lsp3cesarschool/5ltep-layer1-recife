@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
  "label": "Layer 1",
- "message": "running · started 2026-12-28",
- "color": "blue"
+ "message": "done 2026-12-28 · 416/1008 files conform",
+ "color": "brightgreen"
 }
