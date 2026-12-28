@@ -1600,5 +1600,533 @@
     "after": "utf-8-sig"
    }
   }
+ },
+ {
+  "id": "21b727fb4beb5ae1",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "e09a63d9-421e-43b6-b9ff-8341556dee9a",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "aedd3e8e4ce72a40",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "a645e96d-8ec1-41f1-b09c-c092b8d53ae0",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "73baaaccd119284c",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "5f8abfed-6978-4fa3-890a-7ec51075f66a",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "f66eeeb9107b465a",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "70fb3e0f-7aec-4256-adfe-b714b1eb57d3",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "77572f8fd438d674",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "8ab1e248-e5b6-4321-8484-ee2f12e7111c",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "ed4f469a6f655a75",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "b4725b1b-a19a-4338-8401-f7f0f29703a1",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "f411a10c3108ee71",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "924216b5-0b2b-4085-b70f-32d76e682eac",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "26bef2001cfaf682",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "7d7714ad-bf14-4ef2-8a61-96e6df568dec",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "75209099f91a5840",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "27861405-af21-4a6d-8ae8-52614eec01ae",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "ede4095ada6f1f52",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "076593d3-c103-414c-b9f1-30f254a7503a",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "eedff552fa3e2305",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "86830258-6e6e-4bcc-a47f-d98d705a4174",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "0ff536d3eb5d2541",
+  "kind": "declared",
+  "schema_kind": "declared",
+  "dataset": "diario-oficial",
+  "resource_id": "90183a08-0247-4f86-be00-b8c709057e7f",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "fa59ecd2f627563d",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "7d7714ad-bf14-4ef2-8a61-96e6df568dec",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "31a5c7a0224416dd",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "b4725b1b-a19a-4338-8401-f7f0f29703a1",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "b90b20e4996c8aa0",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "076593d3-c103-414c-b9f1-30f254a7503a",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "03bb29dd46694a76",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "5f8abfed-6978-4fa3-890a-7ec51075f66a",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "159cea53a14fcfd0",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "a645e96d-8ec1-41f1-b09c-c092b8d53ae0",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "49abe14d7b71c913",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "86830258-6e6e-4bcc-a47f-d98d705a4174",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "00700c18d275625c",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "70fb3e0f-7aec-4256-adfe-b714b1eb57d3",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "987ec5b85016edd8",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "924216b5-0b2b-4085-b70f-32d76e682eac",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "5dd4ad5d0abf34fb",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "27861405-af21-4a6d-8ae8-52614eec01ae",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "375bf63cff9e7e8f",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "90183a08-0247-4f86-be00-b8c709057e7f",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "b0cfe0f54272311f",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "8ab1e248-e5b6-4321-8484-ee2f12e7111c",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "a9b7077eb5db6430",
+  "kind": "declared",
+  "schema_kind": "datastore",
+  "dataset": "diario-oficial",
+  "resource_id": "e09a63d9-421e-43b6-b9ff-8341556dee9a",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "ano",
+    "edicao",
+    "data",
+    "caderno",
+    "secao",
+    "responsavel",
+    "titulo",
+    "conteudo_ordem",
+    "conteudo"
+   ],
+   "schema_removed": true
+  }
  }
 ]
